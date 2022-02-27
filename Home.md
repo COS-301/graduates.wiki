@@ -1,5 +1,7 @@
 Welcome to the Graduates Portal Wiki!
 
+The Project Playbook can be found here: https://docs.google.com/spreadsheets/d/1M6AazCICk88GXJMFkF2hMaKvbThNPGLDghfaClwIEWg/edit?usp=sharing
+
 Graduates that worked on this project:
 * [Class of 2022](https://github.com/COS-301/graduates/wiki/Class-of-2022)
 
