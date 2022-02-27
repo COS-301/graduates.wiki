@@ -1,1 +1,20 @@
-Welcome to the graduates wiki!
+Welcome to the Graduates Portal Wiki!
+
+Graduates that worked on this project:
+* [Class of 2022](https://github.com/COS-301/graduates/wiki/Class-of-2022)
+
+Repository Documentation:
+* [Getting Started](https://github.com/COS-301/graduates/wiki/Getting-Started)
+* [Testing](https://github.com/COS-301/graduates/wiki/Testing)
+
+Hosting Documentation:
+* [Environments](https://github.com/COS-301/graduates/wiki/Environments)
+* [Deployment](https://github.com/COS-301/graduates/wiki/Deployment)
+
+Specifications:
+* [Requirements](https://github.com/COS-301/graduates/wiki/Requirements)
+* [Design](https://github.com/COS-301/graduates/wiki/Design)
+* [Architecture](https://github.com/COS-301/graduates/wiki/Architecture)
+
+Manuals:
+* [User Manual](https://github.com/COS-301/graduates/wiki/User-Manual)
