@@ -1,0 +1,1 @@
+Welcome to the Class of 2022 Wiki!
