@@ -18,12 +18,13 @@ Welcome to the Requirements Wiki!
     * Angular PWA: Angular PWA (https://angular.io/guide/service-worker-getting-started)
     * NGXS: For client side, global and feature state management (https://www.ngxs.io)
     * NestJS: Server-side framework (https://nestjs.com)
-    * Narwhal (Nx): Mono-repo management tool. (https://nx.dev)
+    * Narwhal (Nx): Mono-repo management tool. (https://nx.dev). Please take a look at: https://www.youtube.com/watch?v=2mYLe9Kp9VM&list=PLakNactNC1dH38AfqmwabvOszDmKriGco. Also follow the library conventions: https://nx.dev/structure/library-types. This means that all libraries with end with `-feature`, `-data-access`, `-ui`. Anything that needs to be shared is contained in a `shared` folder i.e. `libs/client/shared/components/navbar/feature`
     * Git Flow strategy: See (https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
     * Prisma: An ORM to interact with Postgres (https://www.prisma.io)
     * Postgres: Application database (https://www.google.com/search?client=safari&rls=en&q=postgres&ie=UTF-8&oe=UTF-8)
     * GraphQL: A graph-based API standard (https://graphql.org). Please follow NestJS's implementation using the code-first approach, but generate client side interfaces using the schema that is generated.
     * CQRS: Command and Query Request Segregation (https://docs.nestjs.com/recipes/cqrs). Please follow this NestJS implementation.
+    * Docker: Please "Dockerise" both the client and the api. (https://www.docker.com)
 * Most of these come directly from the NestJS documentation: https://docs.nestjs.com
 * Make the architecture client-server and implement a layered design. This means that there are layers for:
     * UI: This is the client, and even the client has a hierarchical feature structure, with layers for services, state, shared modules, etc.
@@ -33,3 +34,16 @@ Welcome to the Requirements Wiki!
     * DB: The application database itself.
 * All documentation to be added to the Wiki: https://github.com/COS-301/graduates/wiki
 * Project Boards used for planning and project management: https://github.com/COS-301/graduates/projects?type=beta
+* Please make use of the micro-lib approaches for Nx: https://nx.dev/structure/library-types. The clients need to be a think runner of the configured modules. i.e. the only load shell modules.
+* Please add a code-of-conduct, there are a lot of people working on this. Lets respect each other.
+
+# Challenges:
+
+* Doesn't have to be initial approach, but eventually we want students to log in with their CS account (LDAP). But find out and document how to do this.
+* Industry Members log in using traditional email/password authentication.
+* There has to be a GREAT user experience for both Students and Industry Members.
+* Integration with UP's systems are challenging. So something like retrieval of academic record would be challenging. At first, we can just allow students to upload a PDF of their academic record they downloaded themselves. But find out and document how to do this.
+* Degree verification by Blockchain is a challenge on its own. We do not expect a full implementation here, but something towards this goal of verifying the degree. Some up with something creative for this round (release 1.0.x). Nonetheless, a blockchain approach would be cool. At the very least find out and document how to do this.
+* Management: Managing 160 people working on a project is no easy task. Let's delegate this responsibility. Project Owners will work with Project Managers. These Project Managers will manage their own feature teams.
+* Communication: To ensure that there is clarity and good communication, use the GitHub features extensively. This include project boards, issues, discussion boards, teams etc.
+* Hosting: We have not figured out hosting as of yet. We do know that we will be using a containerised approach using Docker. Please investigate options for us. Consider UP requirements such as VPNs, Firewalls, etc.
