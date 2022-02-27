@@ -18,3 +18,6 @@ Specifications:
 
 Manuals:
 * [User Manual](https://github.com/COS-301/graduates/wiki/User-Manual)
+
+FAQ:
+* [FAQ](https://github.com/COS-301/graduates/wiki/FAQ)
