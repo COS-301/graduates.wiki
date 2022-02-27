@@ -39,6 +39,7 @@ Welcome to the Requirements Wiki!
 * Please make use of the micro-lib approaches for Nx: https://nx.dev/structure/library-types. The clients need to be a think runner of the configured modules. i.e. the only load shell modules.
 * Please add a code-of-conduct, there are a lot of people working on this. Lets respect each other.
 * For DevOps: Please follow: https://nx.dev/ci/monorepo-ci-github-actions
+* Please make use of forks, this is the only way feature PRs will be accepted.
 
 ## Challenges:
 
