@@ -60,13 +60,13 @@ Welcome to the Requirements Wiki!
 
 * Authorization (Domain: Identity, Role-Bases, Policy Driven):
     * Project Manager: Phumudzo Ndou      Featured Group: C++
-    * Once a user has logged in, the user will have permission to add a profile, edit their profile and delete their profile. User will not have permission to do the above mentioned to another user's profile.If company profile wants to view a students/graduates profile, the system will check if the account is authorized to do so(if the request to view the students profile has been accepted by the student/graduate). Admin rights will be given to admin users only.
+        * Once a user has logged in, the user will have permission to add a profile, edit their profile and delete their profile. User will not have permission to do the above mentioned to another user's profile.If company profile wants to view a students/graduates profile, the system will check if the account is authorized to do so(if the request to view the students profile has been accepted by the student/graduate). Admin rights will be given to admin users only.
 
 * Student Profiles (Domain: Students):
     * Project Manager: Adir Miller    Featured Group: Pascal
-    * The Profile Page is the user's display of personal information, accessible by other users and recruiters.
+        * The Profile Page is the user's display of personal information, accessible by other users and recruiters.
 This includes:
-        - User's name
+            - User's name
         - Contact information
         - Academic record
         - Qualifications
