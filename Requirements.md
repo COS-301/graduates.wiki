@@ -93,3 +93,10 @@ Company representatives will also be able to access graduate profiles when in ne
     * Project Manager: Thabo Chesane
     * Featured Group: R
         * Notifications will be used in different aspects such as signup and email validation through the use of emails. A notifications tab where students can view posts by other student profiles.(in-app) A cv request notification for when a company requests to view the profile of the student. An upload notification to confirm the success of an upload by a user for example a document, photo or post.
+
+* Mobile Feature (Progressive Web App):
+    * Project Manager: Andrey Omeltchenko
+    * Featured Group: JavaScript
+        * The mobile application feature will provide users with a pleasant user experience when interacting with the Graduates platform on a mobile device, as well as allowing users to access certain functions of the platform without requiring a constant internet connection (ie. offline activity).
+The 1.0 version release will be focused on implementing the UI and basic infrastructure of the application while keeping the key principles of a Progressive Web App (PWA) in mind.
+Consecutive release versions could focus on integrating the features that are not ready for a mobile release at the time of the 1.0 version release.
