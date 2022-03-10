@@ -59,12 +59,10 @@ Welcome to the Requirements Wiki!
     * Featured Group: Delphi 
     * Users will sign up and the program will ensure emails and passwords are valid. If valid, the email and passwords will be salted, hashed and stored to be used for log in. Logging in, the user will use their email and password to access the graduate portal, the program will check that the email is valid and the password is correct. Users will now have a cookie stored to validate that they have permission to access the portal. Users will be logged out after inactivity after a certain period of time or if they log out themselves.
 
-
 * Authorization (Domain: Identity, Role-Bases, Policy Driven):
     * Project Manager: Phumudzo Ndou
     * Featured Group: C++
         * Once a user has logged in, the user will have permission to add a profile, edit their profile and delete their profile. User will not have permission to do the above mentioned to another user's profile.If company profile wants to view a students/graduates profile, the system will check if the account is authorized to do so(if the request to view the students profile has been accepted by the student/graduate). Admin rights will be given to admin users only.
-
 
 * Student Profiles (Domain: Students):
     * Project Manager: Adir Miller
@@ -79,6 +77,10 @@ This includes:
             - Employment Preference 
             - COS 301 Project
 
+* Company Profiles:
+    * Project Manager: Thashil Naidoo
+    * Feature Group: SAS
+        * The graduate portal shall allow companies to register and create a profile page. This profile page should contain the relevant information pertaining to the company namely, the company name, logo, bio, office location as well as links to their website/recruitment page. The company page will be referenced on a company representative’s personal page. Company pages shall be made public access to the graduates. Company admins shall have rights to edit the company page and update any of the information as required.
 
 * Company Rep Profiles (Domain: Companies):
     * Project Manager: Isheanesu Joseph Dzingirai
@@ -91,4 +93,3 @@ Company representatives will also be able to access graduate profiles when in ne
     * Project Manager: Thabo Chesane
     * Featured Group: R
         * Notifications will be used in different aspects such as signup and email validation through the use of emails. A notifications tab where students can view posts by other student profiles.(in-app) A cv request notification for when a company requests to view the profile of the student. An upload notification to confirm the success of an upload by a user for example a document, photo or post.
-
