@@ -86,3 +86,9 @@ This includes:
         * Company representatives will sign up and have access to their profile where they are able to update and change the data they want on it.
 The goal is to create a company representative profile that will consist of a company page view, where the representative is able to upload media, profile information, company requirements, as well as have access to registration and login.
 Company representatives will also be able to access graduate profiles when in need to view a graduates information
+
+* Notifications (Email and Push, in-app and native?):
+    * Project Manager: Thabo Chesane
+    * Featured Group: R
+        * Notifications will be used in different aspects such as signup and email validation through the use of emails. A notifications tab where students can view posts by other student profiles.(in-app) A cv request notification for when a company requests to view the profile of the student. An upload notification to confirm the success of an upload by a user for example a document, photo or post.
+
