@@ -37,20 +37,20 @@ Reece Stephenson, Delphi
 Sboniso Masilela , BASIC
 
 # Featured teams (Sprint 1):
-* SAS Team
-    **Business Analyst – Stefan van Schoor**
+* SAS Team *
+    ** Business Analyst – Stefan van Schoor**
 
-    **API Engineer – Dylan Ku**
+    ** API Engineer – Dylan Ku**
 
-    **Data Engineer – Grant Bursnall**
+    ** Data Engineer – Grant Bursnall**
 
-    **Designer – Steven Schormann**
+    ** Designer – Steven Schormann**
 
-    **Developer Operations – Elphus Malope**
+    ** Developer Operations – Elphus Malope**
 
-    **Service Engineer – Steven Schormann**
+    ** Service Engineer – Steven Schormann**
 
-    **Tester – Sibusiso Mngomezulu**
+    ** Tester – Sibusiso Mngomezulu**
 
-    **UI Engineer – Chiara Goncalves**
+    ** UI Engineer – Chiara Goncalves**
 
