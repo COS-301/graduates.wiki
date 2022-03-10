@@ -143,5 +143,30 @@ The feed will also be self updating as the information of current students chang
 It defines the main structure of the project and how different elements communicate to each other in the most effective and efficient way.
 We are also responsible for the development, implementation, maintenance, support and changes of the project
 
+* Delivery is a feature :
+    * Project Manager: Sboniso Masilela
+    * Featured Group: Basic
+        * This feature is about making sure and taking responsibility of the overall hosting of the application, choosing the suitable platform for hosting and working closely with DevOps team for continuous deployments from development, staging to production.
+Document delivery process and manage the environments (development, QA and staging)
+
+* CI/CD (Go)
+    * Project Manager: Alexander Muendesi
+    * Featured Group: Go
+        * The main aspect of this feature is to do with continuous integration, continuous deployment and continuous delivery.
+Goal is to solve the problem of integrating new code into the repo by introducing automation scripts and maintaining and ensuring the health of the repo by monitoring Pull Requests and Merges.
+Automation scripts include those for testing code, building the code and releasing validated code to correct branch
+
+* Graduates Update/Integration of Stories Feature  
+    * Project Manager: Estian Nel
+    * Featured Group: The Radions
+        * This will be a "reel-like" feature where graduates can upload stories/images that other users can view.
+The user will have a space on there profile to add/remove stories/images that they want to share on the site.
+
+* Mobile
+    * Project Manager: Andrey Omeltchenko
+    * Featured Group: JavaScript
+        * 
+
+
 
 
