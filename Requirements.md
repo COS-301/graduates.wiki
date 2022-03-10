@@ -66,10 +66,10 @@ Welcome to the Requirements Wiki!
     * Project Manager: Adir Miller    Featured Group: Pascal
     * The Profile Page is the user's display of personal information, accessible by other users and recruiters.
 This includes:
-- User's name
-- Contact information
-- Academic record
-- Qualifications
-- Interests
-- Employment Preference 
-- COS 301 Project
+        - User's name
+        - Contact information
+        - Academic record
+        - Qualifications
+        - Interests
+        - Employment Preference 
+        - COS 301 Project
