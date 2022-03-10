@@ -1,41 +1,5 @@
 Welcome to the Class of 2022 Wiki!
 
-
-# Project Managers
-
-
-Phumudzo V. Ndou, C++
-
-Zoe Liebenberg, Fortran
-
-Andrey Omeltchenko, JavaScript
-
-Durandt Uys, Visual Basic
-
-Adir Miller, Pascal
-
-Thabo Chesane, R
-
-Alexander Muendesi, Go
-
-James Butler, C#
-
-Rina Rene du Toit, Cobol
-
-Thashil Naidoo, SAS
-
-Estian Nel, The Radions
-
-Rayden Logan Burger, Ruby
-
-Jonah Gasura, Java
-
-Isheanesu Joseph Dzingirai, Ada
-
-Reece Stephenson, Delphi
-
-Sboniso Masilela , BASIC
-
 # Featured teams (Sprint 1):
 * SAS Team 
 
@@ -59,18 +23,362 @@ Sboniso Masilela , BASIC
 
 * R 
 
-    * Business Analyst – Stefan van Schoor
+    * Project Manager - Thabo Chesane
 
-    * API Engineer – Dylan Ku
+    * Business Analyst – Thabo Chesane
 
-    * Data Engineer – Grant Bursnall
+    * API Engineer – James Lake
 
-    * Designer – Steven Schormann
+    * Data Engineer – Richard Lastrucci
 
-    * Developer Operations – Elphus Malope
+    * Designer – Aryan Ramnand
 
-    * Service Engineer – Steven Schormann
+    * Developer Operations – Anru Nel
 
-    * Tester – Sibusiso Mngomezulu
+    * Service Engineer – Thabo Maduna
 
-    * UI Engineer – Chiara Goncalves
+    * Tester – Ben Pietersen
+
+    * UI Engineer –  Hugo Esterhuyse
+
+* C++
+
+    * Project Manager - Phumudzo V. Ndou
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+* C
+
+    * Project Manager - Liam Burgess
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+* C#
+
+    * Project Manager - James Butler
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+
+* Fortran
+
+    * Project Manager - Zoe Liebenberg
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+* JavaScript
+
+    * Project Manager - Andrey Omeltchenko
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+* Visual Basic
+
+    * Project Manager - Durandt Uys
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+* Pascal
+
+    * Project Manager - Adir Miller
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+* Go
+
+    * Project Manager - Alexander Muendesi
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+* Cobol
+
+    * Project Manager - Rina Rene du Toit
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+* The Radions
+
+    * Project Manager - Estian Nel
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+* Ruby
+
+    * Project Manager - Rayden Logan Burger
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+* Java
+
+    * Project Manager - Jonah Gasura
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+* Ada
+
+    * Project Manager - Isheanesu Joseph Dzingirai
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+* Delphi
+
+    * Project Manager - Reece Stephenson
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+* BASIC
+
+    * Project Manager - Sboniso Masilela
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer – 
+
+* Php
+
+    * Project Manager - Sarah King
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer –
+
+* SQL
+
+    * Project Manager - Dhashin Reddy
+
+    * Business Analyst – 
+
+    * API Engineer – 
+
+    * Data Engineer – 
+
+    * Designer – 
+
+    * Developer Operations – 
+
+    * Service Engineer – 
+
+    * Tester – 
+
+    * UI Engineer –
+
