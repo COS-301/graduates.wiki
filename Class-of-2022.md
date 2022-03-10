@@ -36,14 +36,8 @@ Reece Stephenson, Delphi
 
 Sboniso Masilela , BASIC
 
-# Features
-## Company Profile Page - SAS Team
-The graduate portal shall allow companies to register and create a profile page. This profile page should contain the relevant information pertaining to the company namely, the company name, logo, bio, office location as well as links to their website/recruitment page. The company page will be referenced on a company representative’s personal page. Company pages shall be made public access to the graduates. Company admins shall have rights to edit the company page and update any of the information as required.
-### SPRINT 1 Roles:
-**Project Manager – Thashil Naidoo**
-* Organizing the team and team meetings
-* Feature brainstorming and selection.
-
+# Featured teams:
+ 
 **Business Analyst – Stefan van Schoor**
 
 **API Engineer – Dylan Ku**
