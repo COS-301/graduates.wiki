@@ -59,10 +59,12 @@ Welcome to the Requirements Wiki!
     * Featured Group: Delphi 
     * Users will sign up and the program will ensure emails and passwords are valid. If valid, the email and passwords will be salted, hashed and stored to be used for log in. Logging in, the user will use their email and password to access the graduate portal, the program will check that the email is valid and the password is correct. Users will now have a cookie stored to validate that they have permission to access the portal. Users will be logged out after inactivity after a certain period of time or if they log out themselves.
 
+
 * Authorization (Domain: Identity, Role-Bases, Policy Driven):
     * Project Manager: Phumudzo Ndou
     * Featured Group: C++
         * Once a user has logged in, the user will have permission to add a profile, edit their profile and delete their profile. User will not have permission to do the above mentioned to another user's profile.If company profile wants to view a students/graduates profile, the system will check if the account is authorized to do so(if the request to view the students profile has been accepted by the student/graduate). Admin rights will be given to admin users only.
+
 
 * Student Profiles (Domain: Students):
     * Project Manager: Adir Miller
@@ -76,3 +78,11 @@ This includes:
             - Interests
             - Employment Preference 
             - COS 301 Project
+
+
+* Company Rep Profiles (Domain: Companies):
+    * Project Manager: Isheanesu Joseph Dzingirai
+    * Featured Group: Ada
+        * Company representatives will sign up and have access to their profile where they are able to update and change the data they want on it.
+The goal is to create a company representative profile that will consist of a company page view, where the representative is able to upload media, profile information, company requirements, as well as have access to registration and login.
+Company representatives will also be able to access graduate profiles when in need to view a graduates information
