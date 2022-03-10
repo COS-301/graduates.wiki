@@ -38,6 +38,9 @@ Sboniso Masilela , BASIC
 
 # Featured teams (Sprint 1):
 * SAS Team 
+
+    * Project Manager - Thashil Naidoo
+
     * Business Analyst – Stefan van Schoor
 
     * API Engineer – Dylan Ku
@@ -54,3 +57,20 @@ Sboniso Masilela , BASIC
 
     * UI Engineer – Chiara Goncalves
 
+* R 
+
+    * Business Analyst – Stefan van Schoor
+
+    * API Engineer – Dylan Ku
+
+    * Data Engineer – Grant Bursnall
+
+    * Designer – Steven Schormann
+
+    * Developer Operations – Elphus Malope
+
+    * Service Engineer – Steven Schormann
+
+    * Tester – Sibusiso Mngomezulu
+
+    * UI Engineer – Chiara Goncalves
