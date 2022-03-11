@@ -206,21 +206,21 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Rina Rene du Toit
 
-    * Business Analyst – 
+    * Business Analyst – Robyn Hancock
 
-    * API Engineer – 
+    * API Engineer – Rina Rene du Toit
 
-    * Data Engineer – 
+    * Data Engineer – Ashleigh Govender
 
-    * Designer – 
+    * Designer – Charlotte van Zyl
 
-    * Developer Operations – 
+    * Developer Operations – Robyn Hancock
 
-    * Service Engineer – 
+    * Service Engineer – Isak van der Walt, Hanroe Geyser
 
-    * Tester – 
+    * Tester – Cornel Coetzee
 
-    * UI Engineer – 
+    * UI Engineer – Thivessh Jhugroo
 
 * The Radions
 
