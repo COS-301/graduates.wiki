@@ -326,21 +326,21 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Sboniso Masilela
 
-    * Business Analyst – 
+    * Business Analyst – Henri Van der Grijp
 
-    * API Engineer – 
+    * API Engineer – Taku Muguti
 
-    * Data Engineer – 
+    * Data Engineer – Luca Loubser
 
-    * Designer – 
+    * Designer – Musa Mabasa
 
-    * Developer Operations – 
+    * Developer Operations – Brandon Kruger 
 
-    * Service Engineer – 
+    * Service Engineer – Jonathan Enslin
 
-    * Tester – 
+    * Tester – Henri Van der Grijp
 
-    * UI Engineer – 
+    * UI Engineer – Sinothando Mabhena
 
 * Php
 
