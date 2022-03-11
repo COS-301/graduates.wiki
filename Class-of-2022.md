@@ -79,21 +79,21 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - James Butler
 
-    * Business Analyst – 
+    * Business Analyst – Ponalo Notwane
 
-    * API Engineer – 
+    * API Engineer – Gabriel Grobler
 
-    * Data Engineer – 
+    * Data Engineer – Philippa Dufana
 
-    * Designer – 
+    * Designer – Wesley Pachai
 
-    * Developer Operations – 
+    * Developer Operations – Brett du Plessis
 
-    * Service Engineer – 
+    * Service Engineer – Faresa Thangeni
 
-    * Tester – 
+    * Tester – Awelani Murovhi
 
-    * UI Engineer – 
+    * UI Engineer – Wesley Pachai
 
 
 * Fortran
