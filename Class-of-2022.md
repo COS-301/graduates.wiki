@@ -45,21 +45,15 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Phumudzo V. Ndou
 
-    * Business Analyst – 
+    * Business Analyst – Kudakwashe Chivunga
 
-    * API Engineer – 
+    * Data Engineer – Hamza Allimia, Raymond Boonzaier
 
-    * Data Engineer – 
+    * Developer Operations – Gift Monwa
 
-    * Designer – 
+    * Service Engineer – Khotso Bore, Gift Monwa
 
-    * Developer Operations – 
-
-    * Service Engineer – 
-
-    * Tester – 
-
-    * UI Engineer – 
+    * Tester – Phumudzo V. Ndou
 
 * C
 
