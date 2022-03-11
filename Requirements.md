@@ -165,7 +165,8 @@ The user will have a space on there profile to add/remove stories/images that th
 * Mobile
     * Project Manager: Andrey Omeltchenko
     * Featured Group: JavaScript
-        * 
+        * The mobile application feature will provide users with a pleasant user experience when interacting with the Graduates platform on a mobile device, as well as allowing users to access certain functions of the platform without requiring a constant internet connection.
+The 1.0 version release will be focused on implementing the UI and basic infrastructure of the application while keeping the key principles of a PWA in mind. Consecutive release versions could focus on integrating the features that are not ready for a mobile release at the time of the 1.0 version release.
 
 
 
