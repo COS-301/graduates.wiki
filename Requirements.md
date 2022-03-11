@@ -57,16 +57,19 @@ Welcome to the Requirements Wiki!
 * Authentication (Domain: Identity) : 
     * Project Manager: Reece Stephenson
     * Featured Group: Delphi 
-    * Users will sign up and the program will ensure emails and passwords are valid. If valid, the email and passwords will be salted, hashed and stored to be used for log in. Logging in, the user will use their email and password to access the graduate portal, the program will check that the email is valid and the password is correct. Users will now have a cookie stored to validate that they have permission to access the portal. Users will be logged out after inactivity after a certain period of time or if they log out themselves.
+    * Description:
+        * Users will sign up and the program will ensure emails and passwords are valid. If valid, the email and passwords will be salted, hashed and stored to be used for log in. Logging in, the user will use their email and password to access the graduate portal, the program will check that the email is valid and the password is correct. Users will now have a cookie stored to validate that they have permission to access the portal. Users will be logged out after inactivity after a certain period of time or if they log out themselves.
 
 * Authorization (Domain: Identity, Role-Bases, Policy Driven):
     * Project Manager: Phumudzo Ndou
     * Featured Group: C++
+    * Description:
         * Once a user has logged in, the user will have permission to add a profile, edit their profile and delete their profile. User will not have permission to do the above mentioned to another user's profile.If company profile wants to view a students/graduates profile, the system will check if the account is authorized to do so(if the request to view the students profile has been accepted by the student/graduate). Admin rights will be given to admin users only.
 
 * Student Profiles (Domain: Students):
     * Project Manager: Adir Miller
     * Featured Group: Pascal
+    * Description:
         * The Profile Page is the user's display of personal information, accessible by other users and recruiters.
 This includes:
             - User's name
@@ -80,11 +83,13 @@ This includes:
 * Company Profiles:
     * Project Manager: Thashil Naidoo
     * Feature Group: SAS
+    * Description:
         * The graduate portal shall allow companies to register and create a profile page. This profile page should contain the relevant information pertaining to the company namely, the company name, logo, bio, office location as well as links to their website/recruitment page. The company page will be referenced on a company representative’s personal page. Company pages shall be made public access to the graduates. Company admins shall have rights to edit the company page and update any of the information as required.
 
 * Company Rep Profiles (Domain: Companies):
     * Project Manager: Isheanesu Joseph Dzingirai
     * Featured Group: Ada
+    * Description:
         * Company representatives will sign up and have access to their profile where they are able to update and change the data they want on it.
 The goal is to create a company representative profile that will consist of a company page view, where the representative is able to upload media, profile information, company requirements, as well as have access to registration and login.
 Company representatives will also be able to access graduate profiles when in need to view a graduates information
@@ -92,17 +97,20 @@ Company representatives will also be able to access graduate profiles when in ne
 * Notifications (Email and Push, in-app and native?):
     * Project Manager: Thabo Chesane
     * Featured Group: R
+    * Description:
         * Notifications will be used in different aspects such as signup and email validation through the use of emails. A notifications tab where students can view posts by other student profiles.(in-app) A cv request notification for when a company requests to view the profile of the student. An upload notification to confirm the success of an upload by a user for example a document, photo or post.
 
 * UI Kit : 
     * Project Manager: Dhashin Reddy
     * Featured Group:  SQL
+    * Description:
         * The UI Kit is used to help improve design workflow. By creating and making use of recyclable components, new ones will not need to be created all the time. It will provide current and future designers with the ability to create and/or update user interfaces with more ease. The main goals of the UI kits are to save time, free up creative energy and resources to focus on essential design tasks, make the designs easier to change, and give everyone opportunities to learn.
 Essentially the UI Kit will provide a set of files that contain critical UI components like fonts, layered design files, icons, documentation, and HTML/CSS files. There are more components that will be discussed more formally within the group.
 
 * Students Explore :
     * Project Manager: Jonah Gasura
     * Featured Group: Java
+    * Description:
         * Companies will make use of this feature to scout for prospective employees.
 This feature will implement a page that displays a feed of relevant candidates that load continuously as the user scrolls down the page.
 They will be able to filter students based on some set of criteria (e.g top achievers in a module, work preference, availability). Search for a specific student using their name or student number and use of tags to find relevant students associated with that tag.
@@ -112,33 +120,39 @@ The feed will also be self updating as the information of current students chang
 * Company Explore :
     * Project Manager: Rina Rene du Toit
     * Featured Group: Cobol
+    * Description:
         * Students will make use of this feature to browse the companies that have signup on the system. They will be able to search for a specific company or filter the companies by certain categories to be determined, e.g. industry. This feature will have its own page on the site where a feed of all the companies will be displayed as well as the search and filter options. A default feed will be displayed after opening the page that will update routinely to display newly registered companies.
 
 
 * Admin Interface to Manage Site:
     * Project Manager: Sarah king
     * Featured Group: php
+    * Description:
         * The admin interface will be implemented to allow site administrators to manage the system through specialized admin accounts. Once an admin logs into such an account - they will have access to all content available on the website that other standard users can see. Additionally, they will have access to the admin toolbar. This will allow the admin user to create any standard user (student/business/business rep) account, create admin accounts, suspend/reactivate standard user accounts (in the case of misconduct), approve/reject the registration of standard user accounts, archive content from the website and edit the site settings. The admin will also be able to assist standard users with changing vital information on their profiles upon agreement with said standard user. Extensive security measures will be implemented to ensure the safe and ethical use of the admin interface.
 
 * Storage (for file uploads, organization etc):
     * Project Manager: Zoe Liebenberg
-    * Featured Group: Fortran 
+    * Featured Group: Fortran
+    * Description:
         * The user and web application will both need storage both locally and externally. Locally that would be the session storage and the latter would be server storage. These would be the two main storage functionalities that the web application would need to have to ensure good data capturing and file storage. Furthermore these storage functions should be able to store different types of data such as JPEG , PDF , TEXT , JSON and many types of data. While giving users the ability to upload , download, append and remove data and files uploaded to the web application.
 
 * UP Integrations (Academic Record, CS Login) :
     * Project Manager: James Butler
     * Featured Group: C#
+    * Description:
         * This feature will be responsible for the sharing of information between the graduate portal and the UP website. It will verify the cs email account of students at the University of Pretoria and will check if the academic record of the student is valid to prove that they are indeed graduates. This feature will also facilitate any other communication that needs to take place between the portal and UP, such as student details, etc. Lastly, once blockchain integration has occurred, this feature will retrieve the degrees from UP to be accessible through the portal.
 
 
 * Social Feature such as Student Stories or something:
     * Project Manager: Rayden Burger
     * Featured Group: Ruby
+    * Description:
         * The main goal of this graduate system is to provide a decentralized place for students to post their Computer Science achievements, awards and projects. All of this being verified via the blockchain. To keep this site user friendly and modern a social element will be implemented into the site. Some examples will be blogs of student successes, Tips for new students and recommendations of the broad spectrum of Computer Science. Through a modern "Twitter like" approach, this feature shall be implemented into version 1.0 of the 2022 program.
 
 * Architecture:
     * Project Manager: Durandt Uys
     * Featured Group: Visual Basic
+    * Description:
         * The Architecture feature defines the architecture of the project, meaning it defines where all the files and databases of all the other features are stored and how they are linked together.
 It defines the main structure of the project and how different elements communicate to each other in the most effective and efficient way.
 We are also responsible for the development, implementation, maintenance, support and changes of the project
@@ -146,12 +160,14 @@ We are also responsible for the development, implementation, maintenance, suppor
 * Delivery is a feature :
     * Project Manager: Sboniso Masilela
     * Featured Group: Basic
+    * Description:
         * This feature is about making sure and taking responsibility of the overall hosting of the application, choosing the suitable platform for hosting and working closely with DevOps team for continuous deployments from development, staging to production.
 Document delivery process and manage the environments (development, QA and staging)
 
 * CI/CD (Go)
     * Project Manager: Alexander Muendesi
     * Featured Group: Go
+    * Description:
         * The main aspect of this feature is to do with continuous integration, continuous deployment and continuous delivery.
 Goal is to solve the problem of integrating new code into the repo by introducing automation scripts and maintaining and ensuring the health of the repo by monitoring Pull Requests and Merges.
 Automation scripts include those for testing code, building the code and releasing validated code to correct branch
@@ -159,12 +175,14 @@ Automation scripts include those for testing code, building the code and releasi
 * Graduates Update/Integration of Stories Feature  
     * Project Manager: Estian Nel
     * Featured Group: The Radions
+    * Description:
         * This will be a "reel-like" feature where graduates can upload stories/images that other users can view.
 The user will have a space on there profile to add/remove stories/images that they want to share on the site.
 
 * Mobile
     * Project Manager: Andrey Omeltchenko
     * Featured Group: JavaScript
+    * Description:
         * The mobile application feature will provide users with a pleasant user experience when interacting with the Graduates platform on a mobile device, as well as allowing users to access certain functions of the platform without requiring a constant internet connection.
 The 1.0 version release will be focused on implementing the UI and basic infrastructure of the application while keeping the key principles of a PWA in mind. Consecutive release versions could focus on integrating the features that are not ready for a mobile release at the time of the 1.0 version release.
 
