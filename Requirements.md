@@ -269,17 +269,21 @@ Document delivery process and manage the environments (development, QA and stagi
     * Featured Group: Go
     * Description:
         * The main aspect of this feature is to do with continuous integration, continuous deployment and continuous delivery.
-Goal is to solve the problem of integrating new code into the repo by introducing automation scripts and maintaining and ensuring the health of the repo by monitoring Pull Requests and Merges.
-Automation scripts include those for testing code, building the code and releasing validated code to correct branch
+          Goal is to solve the problem of integrating new code into the repo by introducing automation scripts and maintaining and ensuring the health of 
+          the repo by monitoring Pull Requests and Merges.
+          Automation scripts include those for testing code, building the code and releasing validated code to correct branch
 
     * Functional requirements:
-        * FR1
-        * FR2
-        * FR3
+        * FR1: The implemented system needs to notify users if there are any issues during the integration of their changes.
+        * FR2: The system needs to be automated so that there is no manual intervention required from the user in terms of building,testing and 
+          deploying.
+        * FR3: The system should automatically integrate code/changes that have successfully passed the checks to the relevant repository.
+        * FR4: Continuous delivery should ensure that there is always a code base ready for deployment to a production environment.
+        * FR5: Each merge should trigger an automatic test and build sequence.
+
     * Non-functional requirements:
-        * NFR1
-        * NFR2
-        * NFR3
+        * NFR1: (Usability)The implemented system needs to give users an adequate description of any issues experienced through integration to ease the 
+          correction process.
 
 * Graduates Update/Integration of Stories Feature  
     * Project Manager: Estian Nel
