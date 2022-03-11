@@ -60,11 +60,30 @@ Welcome to the Requirements Wiki!
     * Description:
         * Users will sign up and the program will ensure emails and passwords are valid. If valid, the email and passwords will be salted, hashed and stored to be used for log in. Logging in, the user will use their email and password to access the graduate portal, the program will check that the email is valid and the password is correct. Users will now have a cookie stored to validate that they have permission to access the portal. Users will be logged out after inactivity after a certain period of time or if they log out themselves.
 
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
+
+
 * Authorization (Domain: Identity, Role-Bases, Policy Driven):
     * Project Manager: Phumudzo Ndou
     * Featured Group: C++
     * Description:
         * Once a user has logged in, the user will have permission to add a profile, edit their profile and delete their profile. User will not have permission to do the above mentioned to another user's profile.If company profile wants to view a students/graduates profile, the system will check if the account is authorized to do so(if the request to view the students profile has been accepted by the student/graduate). Admin rights will be given to admin users only.
+
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
 
 * Student Profiles (Domain: Students):
     * Project Manager: Adir Miller
@@ -80,11 +99,29 @@ This includes:
             - Employment Preference 
             - COS 301 Project
 
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
+
 * Company Profiles:
     * Project Manager: Thashil Naidoo
     * Feature Group: SAS
     * Description:
         * The graduate portal shall allow companies to register and create a profile page. This profile page should contain the relevant information pertaining to the company namely, the company name, logo, bio, office location as well as links to their website/recruitment page. The company page will be referenced on a company representative’s personal page. Company pages shall be made public access to the graduates. Company admins shall have rights to edit the company page and update any of the information as required.
+
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
 
 * Company Rep Profiles (Domain: Companies):
     * Project Manager: Isheanesu Joseph Dzingirai
@@ -123,6 +160,15 @@ The feed will also be self updating as the information of current students chang
     * Description:
         * Students will make use of this feature to browse the companies that have signup on the system. They will be able to search for a specific company or filter the companies by certain categories to be determined, e.g. industry. This feature will have its own page on the site where a feed of all the companies will be displayed as well as the search and filter options. A default feed will be displayed after opening the page that will update routinely to display newly registered companies.
 
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
+
 
 * Admin Interface to Manage Site:
     * Project Manager: Sarah king
@@ -130,11 +176,29 @@ The feed will also be self updating as the information of current students chang
     * Description:
         * The admin interface will be implemented to allow site administrators to manage the system through specialized admin accounts. Once an admin logs into such an account - they will have access to all content available on the website that other standard users can see. Additionally, they will have access to the admin toolbar. This will allow the admin user to create any standard user (student/business/business rep) account, create admin accounts, suspend/reactivate standard user accounts (in the case of misconduct), approve/reject the registration of standard user accounts, archive content from the website and edit the site settings. The admin will also be able to assist standard users with changing vital information on their profiles upon agreement with said standard user. Extensive security measures will be implemented to ensure the safe and ethical use of the admin interface.
 
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
+
 * Storage (for file uploads, organization etc):
     * Project Manager: Zoe Liebenberg
     * Featured Group: Fortran
     * Description:
         * The user and web application will both need storage both locally and externally. Locally that would be the session storage and the latter would be server storage. These would be the two main storage functionalities that the web application would need to have to ensure good data capturing and file storage. Furthermore these storage functions should be able to store different types of data such as JPEG , PDF , TEXT , JSON and many types of data. While giving users the ability to upload , download, append and remove data and files uploaded to the web application.
+
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
 
 * UP Integrations (Academic Record, CS Login) :
     * Project Manager: James Butler
@@ -142,12 +206,30 @@ The feed will also be self updating as the information of current students chang
     * Description:
         * This feature will be responsible for the sharing of information between the graduate portal and the UP website. It will verify the cs email account of students at the University of Pretoria and will check if the academic record of the student is valid to prove that they are indeed graduates. This feature will also facilitate any other communication that needs to take place between the portal and UP, such as student details, etc. Lastly, once blockchain integration has occurred, this feature will retrieve the degrees from UP to be accessible through the portal.
 
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
+
 
 * Social Feature such as Student Stories or something:
     * Project Manager: Rayden Burger
     * Featured Group: Ruby
     * Description:
         * The main goal of this graduate system is to provide a decentralized place for students to post their Computer Science achievements, awards and projects. All of this being verified via the blockchain. To keep this site user friendly and modern a social element will be implemented into the site. Some examples will be blogs of student successes, Tips for new students and recommendations of the broad spectrum of Computer Science. Through a modern "Twitter like" approach, this feature shall be implemented into version 1.0 of the 2022 program.
+
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
 
 * Architecture:
     * Project Manager: Durandt Uys
@@ -157,12 +239,30 @@ The feed will also be self updating as the information of current students chang
 It defines the main structure of the project and how different elements communicate to each other in the most effective and efficient way.
 We are also responsible for the development, implementation, maintenance, support and changes of the project
 
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
+
 * Delivery is a feature :
     * Project Manager: Sboniso Masilela
     * Featured Group: Basic
     * Description:
         * This feature is about making sure and taking responsibility of the overall hosting of the application, choosing the suitable platform for hosting and working closely with DevOps team for continuous deployments from development, staging to production.
 Document delivery process and manage the environments (development, QA and staging)
+
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
 
 * CI/CD (Go)
     * Project Manager: Alexander Muendesi
@@ -172,6 +272,15 @@ Document delivery process and manage the environments (development, QA and stagi
 Goal is to solve the problem of integrating new code into the repo by introducing automation scripts and maintaining and ensuring the health of the repo by monitoring Pull Requests and Merges.
 Automation scripts include those for testing code, building the code and releasing validated code to correct branch
 
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
+
 * Graduates Update/Integration of Stories Feature  
     * Project Manager: Estian Nel
     * Featured Group: The Radions
@@ -179,12 +288,30 @@ Automation scripts include those for testing code, building the code and releasi
         * This will be a "reel-like" feature where graduates can upload stories/images that other users can view.
 The user will have a space on there profile to add/remove stories/images that they want to share on the site.
 
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
+
 * Mobile
     * Project Manager: Andrey Omeltchenko
     * Featured Group: JavaScript
     * Description:
         * The mobile application feature will provide users with a pleasant user experience when interacting with the Graduates platform on a mobile device, as well as allowing users to access certain functions of the platform without requiring a constant internet connection.
 The 1.0 version release will be focused on implementing the UI and basic infrastructure of the application while keeping the key principles of a PWA in mind. Consecutive release versions could focus on integrating the features that are not ready for a mobile release at the time of the 1.0 version release.
+
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
 
 
 
