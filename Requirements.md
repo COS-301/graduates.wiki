@@ -282,7 +282,7 @@ Document delivery process and manage the environments (development, QA and stagi
         * FR5: Each merge should trigger an automatic test and build sequence.
 
     * Non-functional requirements:
-        * NFR1: (Usability)The implemented system needs to give users an adequate description of any issues experienced through integration to ease the 
+        * NFR1: (Usability) The implemented system needs to give users an adequate description of any issues experienced through integration to ease the 
           correction process.
 
 * Graduates Update/Integration of Stories Feature  
