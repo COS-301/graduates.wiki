@@ -313,20 +313,18 @@ The 1.0 version release will be focused on implementing the UI and basic infrast
         * NFR2
         * NFR3
 
-* Request for access (  
+* Request for access to information on student profile  
     * Project Manager: Liam Burgess
     * Featured Group: C
     * Description:
         * Firstly: A company's use of the graduates platform involves finding prospective employees for their bussiness (Company explore feature). When a company comes across a prospective employee (graduate) profile (Student profile feature), not all the information of such, may be available immediately to be viewed by the company. A request for access is required. This feature implements the request process from a request selection of what info, if not all, on the frontend to an api call and back end to reflect this request and what the requesting information is. The company request is acknowledged by the system and indicated to such company.  
         * Secondly (for if the above is completed quickly or for next year):The student has the ability to review companies interested in them. This interest indicated in the form of requesting information from the user and being notified of such (Notification feature). This feature can further implement a frontend where the student may view such requests, accept or deny, and send the decision through the API to the backend to be reflected. And the system acknowledges and notifies the user.    
 
-    * Functional requirements:
-        * FR1
-        * FR2
-        * FR3
+    * Functional requirements (high level):
+        * FR1 : The company is able request information of a prospective student for review
+        * FR2 : The student is able to review and confirm/deny such requests
     * Non-functional requirements:
-        * NFR1
-        * NFR2
-        * NFR3
+        * NFR1 : (Scalability) The information which can be requested can grow as new information sources are made available on profile
+        * NFR2 : (Usability) The interface to make such requests should be simple and responsive with acknowledgements of such requests
 
 
