@@ -186,21 +186,21 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Alexander Muendesi
 
-    * Business Analyst – 
+    * Business Analyst – Gerard Nagura
 
-    * API Engineer – 
+    * API Engineer – Ying Hao
 
-    * Data Engineer – 
+    * Data Engineer – Jason Antalis
 
-    * Designer – 
+    * Designer – Josh Brink
 
-    * Developer Operations – 
+    * Developer Operations – Priyolan Pillay
 
-    * Service Engineer – 
+    * Service Engineer – Regan Zhao
 
-    * Tester – 
+    * Tester – Alexander Muendesi
 
-    * UI Engineer – 
+    * UI Engineer – Chris Magerat
 
 * Cobol
 
