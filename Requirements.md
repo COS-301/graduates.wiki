@@ -137,12 +137,48 @@ Company representatives will also be able to access graduate profiles when in ne
     * Description:
         * Notifications will be used in different aspects such as signup and email validation through the use of emails. A notifications tab where students can view posts by other student profiles.(in-app) A cv request notification for when a company requests to view the profile of the student. An upload notification to confirm the success of an upload by a user for example a document, photo or post.
 
+    * Functional requirements:
+        * Students should be able to view all incoming notifications and their
+descriptions from a drop-down/expandable menu.
+        * The student that is logged in should be able to mark all notifica-
+tions as seen, thereby allowing the tray to clear until the next batch of
+notifications come through.
+        * Each notification will include the details of the sender including
+name, surname and email and likewise a company notification will include
+all details of that particular company.
+        * FR4
+        * FR5
+    * Non-functional requirements:
+        * The notification bar should receive messages almost instanta-
+neously through various DB/API requests, this allows the user to im-
+mediately know if a party (Company/User) is trying to contact them for
+any important reason such as a recruitment message, etc
+        * The amount of notifications are not limited and thus rely on the
+user to clear them as they have finished viewing them. Thus essentially
+it is dependant on how much a specific individual is trying to contact the
+user.
+        * Unless the system is down, users should be able to view the no-
+tifications regardless of the time of day. This allows the user to view the
+messages at any given time and respond whenever they deem necessary.
+2
+
+        * NFR4
+
 * UI Kit : 
     * Project Manager: Dhashin Reddy
     * Featured Group:  SQL
     * Description:
         * The UI Kit is used to help improve design workflow. By creating and making use of recyclable components, new ones will not need to be created all the time. It will provide current and future designers with the ability to create and/or update user interfaces with more ease. The main goals of the UI kits are to save time, free up creative energy and resources to focus on essential design tasks, make the designs easier to change, and give everyone opportunities to learn.
 Essentially the UI Kit will provide a set of files that contain critical UI components like fonts, layered design files, icons, documentation, and HTML/CSS files. There are more components that will be discussed more formally within the group.
+
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
 
 * Students Explore :
     * Project Manager: Jonah Gasura
@@ -153,6 +189,15 @@ This feature will implement a page that displays a feed of relevant candidates t
 They will be able to filter students based on some set of criteria (e.g top achievers in a module, work preference, availability). Search for a specific student using their name or student number and use of tags to find relevant students associated with that tag.
 The feature will implement a corresponding set of search algorithms to find suitable candidates based on the specified criteria.
 The feed will also be self updating as the information of current students change and new students are added.
+
+    * Functional requirements:
+        * FR1
+        * FR2
+        * FR3
+    * Non-functional requirements:
+        * NFR1
+        * NFR2
+        * NFR3
 
 * Company Explore :
     * Project Manager: Rina Rene du Toit
