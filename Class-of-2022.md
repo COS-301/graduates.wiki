@@ -162,7 +162,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Business Analyst – Rourke Amiss 
 
-    * API Engineer – 
+    * API Engineer – Xander Coetzer
 
     * Data Engineer – 
 
