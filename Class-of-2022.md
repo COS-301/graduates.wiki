@@ -170,7 +170,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Developer Operations – 
 
-    * Service Engineer – 
+    * Service Engineer – Tabitha Jemwa
 
     * Tester – 
 
