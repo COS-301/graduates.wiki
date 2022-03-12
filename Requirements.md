@@ -207,13 +207,14 @@ The feed will also be self updating as the information of current students chang
         * This feature will be responsible for the sharing of information between the graduate portal and the UP website. It will verify the cs email account of students at the University of Pretoria and will check if the academic record of the student is valid to prove that they are indeed graduates. This feature will also facilitate any other communication that needs to take place between the portal and UP, such as student details, etc. Lastly, once blockchain integration has occurred, this feature will retrieve the degrees from UP to be accessible through the portal.
 
     * Functional requirements:
-        * FR1
-        * FR2
-        * FR3
+        * FR1 :Getting the academic record for student authentication
+        * FR2 :Verify if the CS email account is valid
+        * FR3 : Retrieve degree to be stored on the blockchain
+        * FR4 : Retrieve student details for the student profiles 
     * Non-functional requirements:
-        * NFR1
-        * NFR2
-        * NFR3
+        * NFR1 : Student privacy must always be maintained
+        * NFR2 : The retrievals should be quick as to not create a speed bottleneck for the whole project
+        * NFR3 : 
 
 
 * Social Feature such as Student Stories or something:
