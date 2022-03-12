@@ -166,7 +166,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Data Engineer – 
 
-    * Designer – 
+    * Designer – Mohamed Nizhar Aboobaker
 
     * Developer Operations – 
 
