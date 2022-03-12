@@ -49,7 +49,7 @@ The apps folder will have the following structure:
 As mentioned before in the high level overview, the libs folder will contain the controllers, services and utilities used by the application.
 
 The libs folder will have the following structure:
-
+Note for team, it is important we enforce this structure well, and also maybe communicate this to other teams to reduce confusion and rework if work is being done in the wrong directories. If we can enforce this from the start we will have a solid base structure
 ```
 ├── libs
 │   ├── api 
