@@ -138,26 +138,26 @@ Company representatives will also be able to access graduate profiles when in ne
         * Notifications will be used in different aspects such as signup and email validation through the use of emails. A notifications tab where students can view posts by other student profiles.(in-app) A cv request notification for when a company requests to view the profile of the student. An upload notification to confirm the success of an upload by a user for example a document, photo or post.
 
     * Functional requirements:
-        * Students should be able to view all incoming notifications and their
+        * FR1: Students should be able to view all incoming notifications and their
 descriptions from a drop-down/expandable menu.
-        * The student that is logged in should be able to mark all notifica-
+        * FR2: The student that is logged in should be able to mark all notifica-
 tions as seen, thereby allowing the tray to clear until the next batch of
 notifications come through.
-        * Each notification will include the details of the sender including
+        * FR3: Each notification will include the details of the sender including
 name, surname and email and likewise a company notification will include
 all details of that particular company.
         * FR4
         * FR5
     * Non-functional requirements:
-        * The notification bar should receive messages almost instanta-
+        * NFR1: The notification bar should receive messages almost instanta-
 neously through various DB/API requests, this allows the user to im-
 mediately know if a party (Company/User) is trying to contact them for
 any important reason such as a recruitment message, etc
-        * The amount of notifications are not limited and thus rely on the
+        * NFR2: The amount of notifications are not limited and thus rely on the
 user to clear them as they have finished viewing them. Thus essentially
 it is dependant on how much a specific individual is trying to contact the
 user.
-        * Unless the system is down, users should be able to view the no-
+        * NFR3: Unless the system is down, users should be able to view the no-
 tifications regardless of the time of day. This allows the user to view the
 messages at any given time and respond whenever they deem necessary.
 2
