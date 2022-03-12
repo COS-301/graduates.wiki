@@ -174,7 +174,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Tester – David Roodt
 
-    * UI Engineer – 
+    * UI Engineer – Cara Grobler
 
 * Go
 
