@@ -164,7 +164,7 @@ Welcome to the Class of 2022 Wiki!
 
     * API Engineer – Xander Coetzer
 
-    * Data Engineer – 
+    * Data Engineer – David Roodt
 
     * Designer – Mohamed Nizhar Aboobaker
 
@@ -172,7 +172,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Service Engineer – Tabitha Jemwa
 
-    * Tester – 
+    * Tester – David Roodt
 
     * UI Engineer – 
 
