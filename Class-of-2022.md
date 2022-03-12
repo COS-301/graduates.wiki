@@ -160,7 +160,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Adir Miller
 
-    * Business Analyst – 
+    * Business Analyst – Rourke Amiss 
 
     * API Engineer – 
 
