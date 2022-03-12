@@ -340,15 +340,15 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Sarah King
 
-    * Business Analyst – 
+    * Business Analyst –
 
     * API Engineer – 
 
-    * Data Engineer – 
+    * Data Engineer – Kaylee Posthumus
 
     * Designer – 
 
-    * Developer Operations – 
+    * Developer Operations – Kaylee Posthumus
 
     * Service Engineer – 
 
