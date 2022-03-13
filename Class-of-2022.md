@@ -260,21 +260,21 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Jonah Gasura
 
-    * Business Analyst – 
+    * Business Analyst – Timo van der Merwe
 
-    * API Engineer – 
+    * API Engineer – Damian Jordaan
 
-    * Data Engineer – 
+    * Data Engineer – Tawanda Jimu
 
-    * Designer – 
+    * Designer – Daniel Azmanov
 
-    * Developer Operations – 
+    * Developer Operations – Daniel Burgess
 
-    * Service Engineer – 
+    * Service Engineer – Timo van der Merwe
 
-    * Tester – 
+    * Tester – Casparus Bresler
 
-    * UI Engineer – 
+    * UI Engineer – Matthew Reed
 
 * Ada
 
