@@ -101,13 +101,17 @@ This includes:
             - COS 301 Project
 
     * Functional requirements:
-        * FR1
-        * FR2
-        * FR3
+            1. FR1. Student Profile page must have the name and surname of the Student.
+            2. FR2. Student Profile page must have the contact information of the Student, either an email address and/or phone number.
+            3. FR3. Student Profile page must have a Profile Photo of the Student
+            4. FR4. Student Profile page must have bio that details the Student
+            5. FR5. Student Profile page must have the ability for a Student to update/change any applicable information on the page.
+            6. FR6. Student Profile page must be publicly accessible by other Students and Companies.
     * Non-functional requirements:
-        * NFR1
-        * NFR2
-        * NFR3
+            1. NFR1: Student Profile page should allow students to add any personal interests and abilities.
+            2. NFR2: Student Profile page should allow Students to add professional information, including qualification and employment preference.
+            3. NFR3: Student Profile page should allow Students to link other socials (Instagram, Linkin) on their Profile.
+            4. NFR4: Student Profile page should allow Students to link their COS 301 Capstone Project
 
 * Company Profiles:
     * Project Manager: Thashil Naidoo
