@@ -178,13 +178,13 @@ Essentially the UI Kit will provide a set of files that contain critical UI comp
 
     * The UI kit will require/contain the following UI components:
         * Navigation bar
-             Functional requirement(s)
-              • Display tabs to different webpages
-              • Indicate a way to show that a mouse is currently hovering a tab
+            * Functional requirement(s)
+              * Display tabs to different webpages
+              *  Indicate a way to show that a mouse is currently hovering a tab
         * Header
-             Functional requirement(s)
-              • Display introductory content (e.g. logo)
-              • Display any navigational aids
+            * Functional requirement(s)
+              * Display introductory content (e.g. logo)
+              * Display any navigational aids
         * Footer
              Functional requirement(s)
               • Display links to webpages
