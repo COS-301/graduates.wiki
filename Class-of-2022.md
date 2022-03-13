@@ -290,9 +290,9 @@ Welcome to the Class of 2022 Wiki!
 
     * Developer Operations – Isheanesu Joseph Dzingirai
 
-    * Service Engineer – Agape
+    * Service Engineer – Agape Mamphasa
 
-    * Tester – Lehlonolo
+    * Tester – Lehlonolo Sehako
 
     * UI Engineer – Ryan Broemer
 
