@@ -173,17 +173,53 @@ sistency
     * Project Manager: Dhashin Reddy
     * Featured Group:  SQL
     * Description:
-        * The UI Kit is used to help improve design workflow. By creating and making use of recyclable components, new ones will not need to be created all the time. It will provide current and future designers with the ability to create and/or update user interfaces with more ease. The main goals of the UI kits are to save time, free up creative energy and resources to focus on essential design tasks, make the designs easier to change, and give everyone opportunities to learn.
+        * The UI Kit is used to help improve the design workflow. By creating and making use of recyclable components, new ones will not need to be created all the time. It will provide current and future designers with the ability to create and/or update user interfaces with more ease. The main goals of the UI kits are to save time, free up creative energy and resources to focus on essential design tasks, make the designs easier to change, and give everyone opportunities to learn.
 Essentially the UI Kit will provide a set of files that contain critical UI components like fonts, layered design files, icons, documentation, and HTML/CSS files. There are more components that will be discussed more formally within the group.
 
-    * Functional requirements:
-        * FR1
-        * FR2
-        * FR3
-    * Non-functional requirements:
-        * NFR1
-        * NFR2
-        * NFR3
+    * The UI kit will require/contain the following UI components:
+        * Navigation bar
+             Functional requirement(s)
+              • Display tabs to different webpages
+              • Indicate a way to show that a mouse is currently hovering a tab
+        * Header
+             Functional requirement(s)
+              • Display introductory content (e.g. logo)
+              • Display any navigational aids
+        * Footer
+             Functional requirement(s)
+              • Display links to webpages
+              • Display any copyright data
+        * Buttons
+             Functional requirement(s)
+              • Clickable
+              • Display a possible action name
+              • Deliver an event once clicked on
+        * Dropdown menu
+             Functional requirement(s)
+              • Clickable
+              • Display a list of options
+              • The items on the list once clicked should lead to either new webpages or an event.
+        * Theme (Template page)
+             Functional requirement(s)
+              • Ensure consistency across every webpage on the Graduate Portal
+        * Cards
+             Functional requirement(s)
+              • Display a descriptive image related to its purpose
+              • Provide any necessary text to further describe its purpose
+              • Clickable
+              • Indicate a way to show that a mouse is currently hovering over it
+              • Once clicked an event/action should be delivered.
+        * Tabs
+             Functional requirement(s)
+              • Clickable
+              • Lead to different webpages once clicked
+              • Display a descriptive name of a webpage it will lead to once clicked
+
+    * Non-functional requirements(these requirements apply to each UI element that will be created):
+        * The UI elements must be designed using wireframes.
+        * The UI elements must be created using Angular Material.
+        * The UI elements must be accessible to all team’s UI engineers managing front-end development.
+        * Specification of a set of design rules that will be maintained (palette, font...) that each UI element will follow.
 
 * Students Explore :
     * Project Manager: Jonah Gasura
