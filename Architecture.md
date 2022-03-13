@@ -248,7 +248,7 @@ create-user-event.handler.ts
 export class CreateUserEventHandler
   implements IEventHandler<CreateUserEvent> {
   handle(event: CreateUserEvent) {
-    const {userName, userEmail} = event;
+    const { userName, userEmail } = event;
     sendWelcomeEmail(userName, userEmail);
   }
 }
@@ -267,6 +267,60 @@ To create a query we need the following:
 
 This will be illustrated using an example, where we will implement a query to get a user by their email from our data store.
 
+```typescript
+/*
+get-user.query.ts
+*/
+export class GetUserByEmailQuery {
+    constructor(
+      public readonly userEmail
+    ) {}
+}
+```
+
+```typescript
+/*
+get-user-by-email.handler.ts
+*/
+
+@QueryHandler(GetUserByEmailQuery)
+export class GetUserByEmailHandler implements IQueryHandler<GetUserByEmailQuery> {
+  constructor(private readonly repository: UserRepository) {}
+
+  async execute(query: GetUserByEmailQuery) {
+    const { userEmail } = query;
+    return this.repository.find(userEmail);
+  }
+}
+```
+This now allows us to call this query in the service/controller level.
+
+#### Putting it all together
+Now all of these different commands, queries and events need to be registered in a module file so NestJS can construct its dependency graph.
+
+```typescript
+/*
+registration.module.ts // Responsible for user login and signup
+*/
+
+// ...other imports
+import { CommandHandlers } from './commands/handlers'; // For our commands
+import { EventHandlers } from './events/handlers'; // For our events
+import { QueryHandlers } from './queries/handlers'; // For our queries
+
+@Module({
+  imports: [CqrsModule],
+  controllers: [RegistrationController],
+  providers: [
+    UserRepository,
+    ...CommandHandlers,
+    ...EventHandlers,
+    ...QueryHandlers,
+  ],
+})
+export class RegistrationModule {}
+```
+This is where we register our command, query and event handlers and bundle them in to a module for organisation.
 
 ## Data Architecture
 
