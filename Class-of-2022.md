@@ -168,7 +168,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Designer – Mohamed Nizhar Aboobaker
 
-    * Developer Operations – 
+    * Developer Operations – Daniel de Nobrega
 
     * Service Engineer – Tabitha Jemwa
 
