@@ -280,21 +280,21 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Isheanesu Joseph Dzingirai
 
-    * Business Analyst – 
+    * Business Analyst – Rachel Hamilton
 
-    * API Engineer – 
+    * API Engineer – Sihle Vezi
 
-    * Data Engineer – 
+    * Data Engineer – Sechaba Mache
 
-    * Designer – 
+    * Designer – Sean Nkosi
 
-    * Developer Operations – 
+    * Developer Operations – Isheanesu Joseph Dzingirai
 
-    * Service Engineer – 
+    * Service Engineer – Agape
 
-    * Tester – 
+    * Tester – Lehlonolo
 
-    * UI Engineer – 
+    * UI Engineer – Ryan Broemer
 
 * Delphi
 
