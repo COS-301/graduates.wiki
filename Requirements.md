@@ -123,7 +123,7 @@ This includes:
         * FR5: Company profile page must have an editing page for as company to be able to update outdated information.
         * FR6: Company profile page must only be able to be edited by a pre-approved company admin.
         * FR7: Company profile page must be public to all registered students.
-        * FR8: Company profile page must contain social media links eg. Twitter, Facebook, LinkedIN etc.
+        * FR8: Company profile page must contain social media links eg. Twitter, Facebook, LinkedIn etc.
     * Non-functional requirements:
         * NFR1: Company profile page shall have a section showing awards and certificates the company has won.
         * NFR2: Company profile page shall have a page showing company hiring statistics through the UP system. (future feature)
@@ -131,6 +131,8 @@ This includes:
         * NFR4: Company profile page shall have an organizational structure tree showing the management order.
         * NFR5: Company profile page shall have a list of related or suggested companies.
     * Acceptance criteria:
+        * AC1: The company name and description must be present
+        * AC2: The basic company contact details need to be present
 
 * Company Rep Profiles (Domain: Companies):
     * Project Manager: Isheanesu Joseph Dzingirai
