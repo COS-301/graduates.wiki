@@ -116,13 +116,13 @@ This includes:
         * The graduate portal shall allow companies to register and create a profile page. This profile page should contain the relevant information pertaining to the company namely, the company name, logo, bio, office location as well as links to their website/recruitment page. The company page will be referenced on a company representative’s personal page. Company pages shall be made public access to the graduates. Company admins shall have rights to edit the company page and update any of the information as required.
 
     * Functional requirements:
-        * FR1
-        * FR2
-        * FR3
+        * FR1: Company profile page must have a detailed bio (description) of the company and the company vision.
+        * FR2: Company profile page must list the basic details of the company such as: address, contact details, name, website, slogan.
+        * FR3: 
     * Non-functional requirements:
-        * NFR1
-        * NFR2
-        * NFR3
+        * NFR1: 
+        * NFR2: 
+        * NFR3; 
 
 * Company Rep Profiles (Domain: Companies):
     * Project Manager: Isheanesu Joseph Dzingirai
