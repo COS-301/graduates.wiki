@@ -121,6 +121,8 @@ This includes:
         * FR3: Company profile page must have a picture of the company logo in a PNG or JPG format.
         * FR4: Company profile page must have a banner representing the company and it's values.
         * FR5: Company profile page must have an editing page for as company to be able to update outdated information.
+        * FR6: Company profile page must only be able to be edited by a pre-approved company admin.
+        * FR7: Company profile page must be public to all registered students.
     * Non-functional requirements:
         * NFR1: 
         * NFR2: 
