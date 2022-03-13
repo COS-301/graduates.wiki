@@ -118,7 +118,9 @@ This includes:
     * Functional requirements:
         * FR1: Company profile page must have a detailed bio (description) of the company and the company vision.
         * FR2: Company profile page must list the basic details of the company such as: address, contact details, name, website, slogan.
-        * FR3: 
+        * FR3: Company profile page must have a picture of the company logo in a PNG or JPG format.
+        * FR4: Company profile page must have a banner representing the company and it's values.
+        * FR5: Company profile page must have an editing page for as company to be able to update outdated information.
     * Non-functional requirements:
         * NFR1: 
         * NFR2: 
