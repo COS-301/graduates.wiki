@@ -281,13 +281,21 @@ The feed will also be self updating as the information of current students chang
         * The user and web application will both need storage both locally and externally. Locally that would be the session storage and the latter would be server storage. These would be the two main storage functionalities that the web application would need to have to ensure good data capturing and file storage. Furthermore these storage functions should be able to store different types of data such as JPEG , PDF , TEXT , JSON and many types of data. While giving users the ability to upload , download, append and remove data and files uploaded to the web application.
 
     * Functional requirements:
-        * FR1
-        * FR2
-        * FR3
+        * Interface - System must be able to provide a user-friendly interface for the user to upload their files. This includes a "file upload" button 
+          as well as a brief menu to choose the type of data file.
+        * Storage - System shall store all the users files on a database ,namely Firebase or PostgreSQL.
+        * Data Retrieval - The respective Companies wishing to view the Undergraduate's documents shall have access to the files and can download them 
+          easily.
     * Non-functional requirements:
-        * NFR1
-        * NFR2
-        * NFR3
+        * Security - The files uploaded must be stored securely in a database outside the reach of users who are not authorized to view such 
+                     information.
+        * Error Handling - System shall provide simple and understandable feedback when a user makes an error. Such as a pop up message when the user 
+                           tries to upload an invalid file type.
+        * Usability -  System shall upload/download the required files within a reasonable time frame, assuming that the user has a decent internet 
+                        speed.
+        *Reliability - System shall have near perfect reliability when performing tasks with the database, assuming the user has a stable internet 
+                       connection.
+
 
 * UP Integrations (Academic Record, CS Login) :
     * Project Manager: James Butler
