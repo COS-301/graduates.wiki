@@ -304,7 +304,7 @@ Welcome to the Class of 2022 Wiki!
 
     * API Engineer – Mohammed Moola
 
-    * Data Engineer – 
+    * Data Engineer – Leonardo Wessels
 
     * Designer – 
 
