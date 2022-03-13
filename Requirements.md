@@ -362,13 +362,63 @@ The user will have a space on there profile to add/remove stories/images that th
 The 1.0 version release will be focused on implementing the UI and basic infrastructure of the application while keeping the key principles of a PWA in mind. Consecutive release versions could focus on integrating the features that are not ready for a mobile release at the time of the 1.0 version release.
 
     * Functional requirements:
-        * FR1
-        * FR2
-        * FR3
+        * FR1: Once the user opens the graduates portal, they should be able to install the web app and thereafter access it on their device.
+    
+        -the web app should have a web manifest with the correct fields
+        
+        -the web app should have a secure HTTPS domain
+        
+        -the web app should have an icon to represent it on the users device
+        
+        -the web app should have a registered service worker
+
+        * FR2: When the web app is opened the user should have an experience on par with a mobile app. 
+    
+        -the web app should have a simple installation process 
+
+        * FR3: The web app should be responsive to any screen size, meaning that the UI (User Interface) should fit on any device, thus the user should have the ability of opening the web app on any of their devices. (With regard to the first version of the web app, the web app should responsive to a generic device (ie. smartphones)).
+    
+        -icons and images: the web app should ensure that icons and images of the generic device of the appropriate size are retrieved.
+
+        * FR4: The web app should work independent of internet connection (ie. work offline or at low network quality). The user should be able to revisit or browse sites they have once visited, even when internet connection is critical. 
+    
+        - the web app should have a cached shell to load when offline.
+
+        * FR5: All of the features of the web app should function as expected on a mobile app. 
+
+        * FR6: The web app should be student oriented, thus showing information related to the student.
+            
+            -The web page should display pages that relate to students. These are:
+                          
+                            -the login page 
+                            
+                            -Company explore page 
+                            
+                            -student profile page 
+                            
+                            -the splash screen 
+
+
     * Non-functional requirements:
-        * NFR1
-        * NFR2
-        * NFR3
+        * NFR1: The web app should be linkable, the user should have the ability to link to the using a specific URL without the need for an app store or a complicated installation procedure.
+
+        * NFR2: the web app should have a look that aligns with the UI of the graduates portal.
+
+        * NFR3: The performance of the web app should be similar to that of a mobile app, hence the user experience should be similar. The following metrics can be considered to ensure the web app performs optimally: 
+            
+            -Loading speed: The speed at which a window's visual elements are loaded when the user is navigating through the web app on their local device. This should not falter when the network connection is inconsistent 
+            
+            -Smoothness: transitions and animations if the window should render at a consistent frame rate and appear to be seamless on the web app. 
+            
+            -Runtime Responsiveness: the speed at which the window can respond to the user's interaction should be similar or faster when compared to the web app. 
+
+    * Acceptance Criteria:
+       -When the user clicks on the install icon on the URL bar, they should be able to see the web app icon on the home screen of the respective device. 
+   
+   -Upon opening the web app, the user should have the similar experience as they would if they were using a mobile app.
+   
+   -When the user once visited a page and losses connection or has bad internet connection, they still should be able to revisit the page they previously opened.
+     
 
 * Request for access to information on student profile  
     * Project Manager: Liam Burgess
