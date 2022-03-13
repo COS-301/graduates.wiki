@@ -381,6 +381,11 @@ Document delivery process and manage the environments (development, QA and stagi
         * Ensure enough storage space to accommodate for media and userbase
         * Allow room for scalability
 
+    * Acceptance criteria
+        * The website can be accessed and used as per expected
+        * All features implemented work and are accessible
+        * Testing environment is accessible and useable by all teams for development
+
 * CI/CD (Go)
     * Project Manager: Alexander Muendesi
     * Featured Group: Go
