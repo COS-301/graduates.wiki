@@ -300,7 +300,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Reece Stephenson
 
-    * Business Analyst – 
+    * Business Analyst – Damian Vermeulen
 
     * API Engineer – 
 
