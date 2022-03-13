@@ -374,13 +374,12 @@ We are also responsible for the development, implementation, maintenance, suppor
 Document delivery process and manage the environments (development, QA and staging)
 
     * Functional requirements:
-        * FR1
-        * FR2
-        * FR3
+        * Be able to host all technologies and systems required to deliver
+        * Set up the different environments for testing as well as final delivery
+        * Make sure UP integrations work on hosting platform
     * Non-functional requirements:
-        * NFR1
-        * NFR2
-        * NFR3
+        * Ensure enough storage space to accommodate for media and userbase
+        * Allow room for scalability
 
 * CI/CD (Go)
     * Project Manager: Alexander Muendesi
