@@ -240,6 +240,10 @@ export class CreateUserEvent {
 
 Now we need to add the logic to handle the event:
 ```typescript
+/*
+create-user-event.handler.ts
+*/
+
 @EventsHandler(CreateUserEvent)
 export class CreateUserEventHandler
   implements IEventHandler<CreateUserEvent> {
