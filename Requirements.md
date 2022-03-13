@@ -146,8 +146,7 @@ notifications come through.
         * FR3: Each notification will include the details of the sender including
 name, surname and email and likewise a company notification will include
 all details of that particular company.
-        * FR4
-        * FR5
+
     * Non-functional requirements:
         * NFR1: The notification bar should receive messages almost instanta-
 neously through various DB/API requests, this allows the user to im-
@@ -160,9 +159,15 @@ user.
         * NFR3: Unless the system is down, users should be able to view the no-
 tifications regardless of the time of day. This allows the user to view the
 messages at any given time and respond whenever they deem necessary.
-2
 
-        * NFR4
+    * Acceptance Criteria
+        * User (Student/Company) relevant notifications for them
+        * Notifications Will appear in the last first order.(The latest notifications
+will appear at the top)
+        * Notifications must occur an almost instant rate and must maintain con-
+sistency
+
+
 
 * UI Kit : 
     * Project Manager: Dhashin Reddy
