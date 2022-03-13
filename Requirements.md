@@ -128,6 +128,9 @@ This includes:
         * NFR1: Company profile page shall have a section showing awards and certificates the company has won.
         * NFR2: Company profile page shall have a page showing company hiring statistics through the UP system. (future feature)
         * NFR3: Company profile page shall have a blogging functionality (future feature)
+        * NFR4: Company profile page shall have an organizational structure tree showing the management order.
+        * NFR5: Company profile page shall have a list of related or suggested companies.
+    * Acceptance criteria:
 
 * Company Rep Profiles (Domain: Companies):
     * Project Manager: Isheanesu Joseph Dzingirai
