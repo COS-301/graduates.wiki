@@ -112,6 +112,10 @@ This includes:
             2. NFR2: Student Profile page should allow Students to add professional information, including qualification and employment preference.
             3. NFR3: Student Profile page should allow Students to link other socials (Instagram, Linkin) on their Profile.
             4. NFR4: Student Profile page should allow Students to link their COS 301 Capstone Project
+    * Acceptance criteria
+            1. AC1. The Student’s name and student number must be present.
+            2. AC2. The Student’s contact details must to be present.
+            3. AC3. The Student Profile page must have editing functionality present.
 
 * Company Profiles:
     * Project Manager: Thashil Naidoo
