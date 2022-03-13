@@ -61,13 +61,14 @@ Welcome to the Requirements Wiki!
         * Users will sign up and the program will ensure emails and passwords are valid. If valid, the email and passwords will be salted, hashed and stored to be used for log in. Logging in, the user will use their email and password to access the graduate portal, the program will check that the email is valid and the password is correct. Users will now have a cookie stored to validate that they have permission to access the portal. Users will be logged out after inactivity after a certain period of time or if they log out themselves.
 
     * Functional requirements:
-        * FR1
-        * FR2
-        * FR3
+        * FR1: Registration - Students and Clients/Employers should be able to register themselves on the portal for use in finding employment or seeking 
+               graduates to employ.
+        * FR2: Login - Students and Clients should be able to login to the graduates portal to access or change their data as well as to seek potential 
+               employment if they are a graduate or to seek employers as a employer
+        * FR3: Session Identification - Session identification should be implemented to ensure security for users while they are logged in and to prevent 
+               hackers from using other users data or accounts for malicious purposes.
     * Non-functional requirements:
-        * NFR1
-        * NFR2
-        * NFR3
+        * NFR1: Forgot Password - This feature will allow users to retrieve or change their forgotten password to allow them access to the portal.
 
 
 * Authorization (Domain: Identity, Role-Bases, Policy Driven):
