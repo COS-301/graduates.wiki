@@ -238,20 +238,20 @@ Essentially the UI Kit will provide a set of files that contain critical UI comp
     * Project Manager: Jonah Gasura
     * Featured Group: Java
     * Description:
-        * Companies will make use of this feature to scout for prospective employees.
-This feature will implement a page that displays a feed of relevant candidates that load continuously as the user scrolls down the page.
-They will be able to filter students based on some set of criteria (e.g top achievers in a module, work preference, availability). Search for a specific student using their name or student number and use of tags to find relevant students associated with that tag.
-The feature will implement a corresponding set of search algorithms to find suitable candidates based on the specified criteria.
-The feed will also be self updating as the information of current students change and new students are added.
+        * Companies will make use of this feature to scout for prospective employees. This feature will implement a page that displays a feed of relevant candidates that load continuously as the user scrolls down the page. They will be able to filter students based on some set of criteria (e.g top achievers in a module, work preference, availability). Search for a specific student using their name or student number and use tags to find relevant students associated with that tag. The feature will implement a corresponding set of search algorithms to find suitable candidates based on the specified criteria. The feed will be self updating as the information of current students change and new students are added.
 
     * Functional requirements:
-        * FR1
-        * FR2
-        * FR3
+        * FR1 : The feature shall allow the user to open a page that will load students or candidates continuously as the user scrolls down the page(i.e. infinite scrolling).
+        * FR2 : The feature shall allow the user to input a name or student number into a search bar located somewhere on the page. The page will then be reloaded and display the most relevant search results.
+        * FR3 : Each student or candidate shall have a picture, name and contact details displayed on the main page of the feature.
+        * FR4 : The feature shall allow the user to click on a profile displayed on the main page. When clicked, a modal window will be open to display more detailed information of the candidate or student.
+        * FR5 : The feature shall have a radio list located somewhere on the main page that will allow the user to filter the students or candidates displayed. The page will then be reloaded to show the most relevant search results.
+        * FR6 : Tags shall be added to the profiles of each student or candidate. The tags shall reflect some relevant detail of the student. For example, AI focus, Security focus, etc.
+        * FR7 : A user shall be able to click on the tags. When a tag is selected, the page will be reloaded to display students or candidates that may be associated with that tag.
     * Non-functional requirements:
-        * NFR1
-        * NFR2
-        * NFR3
+        * NFR1 : Continuously loading the profiles of new students as the user scrolls down must be done asynchronously. There should be no lagging or stuttering. The transition should always be seamless.
+        * NFR2 : When the page is reloaded after performing a search or filtering the results, the user should be shown a graphical loading screen while the asynchronous calls are performed.
+        * NFR3 : An "AI" approach should be used when performing searches, filtering results and using tags. This is done to maximise the number of relevant results shown to the user. The feature shall attempt to find any student or candidate that may be relevant to the search query even if their profile shows no explicit indication that they are relevant. For example, a search for a networking security expert could display a candidate that is a AI security expert.
 
 * Company Explore :
     * Project Manager: Rina Rene du Toit
