@@ -110,7 +110,7 @@ This includes:
     * Non-functional requirements:
             1. NFR1: Student Profile page should allow students to add any personal interests and abilities.
             2. NFR2: Student Profile page should allow Students to add professional information, including qualification and employment preference.
-            3. NFR3: Student Profile page should allow Students to link other socials (Instagram, Linkin) on their Profile.
+            3. NFR3: Student Profile page should allow Students to link other socials (Instagram, Linkedin) on their Profile.
             4. NFR4: Student Profile page should allow Students to link their COS 301 Capstone Project
     * Acceptance criteria
             1. AC1. The Student’s name and student number must be present.
