@@ -400,16 +400,25 @@ Document delivery process and manage the environments (development, QA and stagi
     * Featured Group: The Radions
     * Description:
         * This will be a "reel-like" feature where graduates can upload stories/images that other users can view.
-The user will have a space on there profile to add/remove stories/images that they want to share on the site.
+The user will have a space on their profile to add/remove stories/images that they want to share on the site.
 
     * Functional requirements:
-        * FR1
-        * FR2
-        * FR3
+        * FR1: Privacy settings - users should be able to choose who can and cannot see their story (employers or friends).
+        * FR2: There should be an option to upload either a visual (pictures and videos) or textual story (with formatting-font, size, colour, bold, 
+               italics etc.). Also allow links to websites.
+        * FR3: Coloured circle (green)  around user profile picture to show that they have uploaded a new story (like whatsapp and instagram)
+        * FR4: Story must be accessible through profile (like instagram) and there can also be a seperate stories page on the socials page (like 
+               whatsapp)
+        * FR5: Users can select a time limit, or choose no time limit for a more long term story–the user will have to manually remove it.  Option to add 
+               and remove story on user profile and on stories page.
+        * FR6: Stories can be saved - memories/highlights // FOR SPRINT 2 
+
     * Non-functional requirements:
-        * NFR1
-        * NFR2
-        * NFR3
+        * NFR1: If you click on the user’s profile picture when there is a green circle around it, it must take you directly to the user's story.
+        * NFR2: Once you view the story, the circle must disappear or change to grey (like instagram), to show that it was watched. The story can be 
+                rewatched.
+        * NFR3: On the stories page - stories must be sorted starting with the most recently uploaded. Watched stories will move to the bottom. (like 
+                whatsapp)
 
 * Mobile
     * Project Manager: Andrey Omeltchenko
