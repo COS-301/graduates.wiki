@@ -308,7 +308,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Designer – 
 
-    * Developer Operations – 
+    * Developer Operations – Tshegofatsho Motlatle
 
     * Service Engineer – 
 
