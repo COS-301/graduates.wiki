@@ -7,6 +7,13 @@
     - 1.3 [Libs](#libs)
     - 1.4 [Prisma](#prisma)
     - 1.5 [Tools](#tools)
+2. [Design Architecture](#design-architecture)
+3. [UI Architecture](#ui-architecture)
+4. [Service Architecture](#service-architecture)
+5. [Data Architecture](#data-architecture)
+6. [API Architecture](#api-architecture)
+7. [DevOps Architecture](#devops-architecture)
+8. [Testing Architecture](#testing-architecture)
 
 ## Project Layout
 ### High Level Overview
@@ -83,3 +90,184 @@ Note for team, it is important we enforce this structure well, and also maybe co
 │   ├── client 
 ```
 
+## Design Architecture
+
+## UI Architecture
+
+## Service Architecture
+The service layer for this project is where all the relevant business logic will live and will also be responsible for bridging the gap between the controllers(API) level and the database repositories. This layer will follow the **CQRS** pattern, also known as the Command and Query Responsibility Segregation pattern. The main goal of this pattern is to separate read and update operations on some data store, in the context of our application this will be our database. The read operations on the data store will be represented by queries and the update operations will be represented as commands. Queries are responsible for generating so called DTO entities, also known as Data Transfer Objects. To make these queries and commands more reactive these will then be used in the context of events.
+
+### NestJS CQRS
+The NestJS framework provides a module to aid in the implementation of this pattern. This is module allows us to create commands and queries which can then be dispatched from the services layer or directly from the controllers if needed. 
+
+#### Commands
+Each action to be performed by the system is captured in a command. A command will then in turn be consumed by a command handler which is responsible for executing the command. To create a command we need the following:
+
+1. Command - Capture the data that will be extracted when the command is dispatched. (has a 1-1 relationship with a command handler)
+2. Command Handler - This is where the logic will live when handling the specific command. (has a 1-1 relationship with a command)
+3. Controller/Service - Responsible for dispatching the command.
+
+This will be illustrated at the hand of an example:
+Our command will be a create user command, which will cause a new item to be added to our users repository. 
+
+```typescript
+/*
+users.service.ts
+*/
+@Injectable()
+export class UsersService {
+  constructor(private commandBus: CommandBus) {} // Constructor takes the command bus(responsible for consuming commands)
+
+  async createUser(userDto: UserDto) {
+    return this.commandBus.execute(
+      new CreateUserCommand(userDto.name, userDto.email, userDto.password)
+    );
+  }
+}
+```
+The above service will dispatch a createUserCommand when called. Let's take a look at how the command looks:
+
+```typescript
+/*
+create-user.command.ts
+*/
+export class CreateUserCommand {
+  constructor(
+    public readonly userName: string,
+    public readonly userEmail: string,
+    public readonly userPassword: string
+  ) {}
+}
+```
+The **Command Bus** was said to execute a command, the execution is delegated to a **Command Handler**. So now we need to write a command handler for our Create User Command which is where the actual data manipulation will happen.
+
+```typescript
+/*
+create-user.handler.ts
+*/
+@CommandHandler(CreateUserCommand)
+export class CreateUserHandler implements ICommandHandler<CreateUserCommand> {
+  constructor(private repository: UserRepository) {} 
+
+  async execute(command: CreateUserCommand) : Promise<User> {
+    // Destruct data from command object
+    const { userName, userEmail, userPassword } = command; 
+    
+    // Create new user object from User model
+    const user = new User();
+    user.name = userName;
+    user.email = userEmail;
+    user.password = userPassword;
+    
+    return this.repository.save(user);
+  }
+}
+``` 
+The decorator at the top of the file(@CommandHandler) tells NestJS that this handler is available to execute any create user commands. We use the user repository to insert our new user. 
+
+Furthermore we might need to react to any changes caused by commands so this is where we introduce events.
+
+#### Events
+Events allow us to make our application more reactive, by *reacting* to changes. Much like how commands are dispatched by the service layer or sometimes even the controllers layer, events are dispatched by either Models or the EventBus. To continue using our above example for commands, we already have the User model available to us. In order for a model to dispatch an event, it needs to inherit from the _AggregateRoot_ class. 
+
+```typescript
+/*
+user.model.ts || user.entity.ts
+*/
+export class User extends AggregateRoot {
+  constructor() {
+    super();
+  }
+}
+```
+Now that our User model has been setup to work with events, it is now possible for our command to emit an event. To create an event we need the following:
+
+1. **Event Class** - Holds our data that we want to extract when handling the event (has a 1-1 relationship with an event handler)
+2. **Event Handler Class** - This is where the logic will live when handling the specific event. (has a 1-1 relationship with an event)
+3. **Event Publisher || Model** - Something that will dispatch the events, this is usually done in the model class, but can be manually executed by the EventBus class. (1-n relationship with events)
+
+We want to emit a createUser event so we can react to that event and send the user an email welcoming them to our imaginary application. To allow for this we will make some modifications to our CreateUserHandler.
+
+```typescript
+/*
+create-user.handler.ts
+*/
+@CommandHandler(CreateUserCommand)
+export class CreateUserHandler implements ICommandHandler<CreateUserCommand> {
+  constructor(
+     private repository: UserRepository,
+     private publisher: EventPublisher
+   ) {} 
+
+  async execute(command: CreateUserCommand) : Promise<User> {
+    // Destruct data from command object
+    const { userName, userEmail, userPassword } = command; 
+    
+    // Link our User Model type with the EventPublisher to allow for it to respond to the user events
+    const UserModel = this.publisher.mergeObjectContext(
+        await this.repository.save(User); 
+    );
+
+    // Create new user using the type reference returned by merging the EventPublisher and User type
+    const user = new UserModel();    
+    user.name = userName;
+    user.email = userEmail;
+    user.password = userPassword;
+    
+    // Link create user event with the object 
+    user.apply(new CreateUserEvent(user.name, user.email));
+    
+    // Commit the event, will publish all registered events
+    user.commit();
+    
+    return user;
+  }
+}
+```
+Now we need to create an actual Create User Event to capture our user data such as their name and email.
+
+```typescript
+/*
+create-user.event.ts
+*/
+export class CreateUserEvent {
+  constructor(
+    public readonly userName: string,
+    public readonly userEmail: string,
+  ) {}
+}
+```
+
+Now we need to add the logic to handle the event:
+```typescript
+@EventsHandler(CreateUserEvent)
+export class CreateUserEventHandler
+  implements IEventHandler<CreateUserEvent> {
+  handle(event: CreateUserEvent) {
+    const {userName, userEmail} = event;
+    sendWelcomeEmail(userName, userEmail);
+  }
+}
+```
+
+This should make it clear of how to implement a reactive system using the NestJS event system.
+
+#### Queries
+Queries will be used when data needs to read from the data store. Queries follow a similar architecture to **Commands** and **Events**.
+
+To create a query we need the following:
+
+1. Query - Capture the data that will be extracted when the query is dispatched. (has a 1-1 relationship with a command handler)
+2. Query Handler - This is where the logic will live when handling the specific query. (has a 1-1 relationship with a command)
+3. Controller/Service - Responsible for dispatching the query.
+
+This will be illustrated using an example, where we will implement a query to get a user by their email from our data store.
+
+
+## Data Architecture
+
+## API Architecture
+
+## DevOps Architecture
+
+## Testing Architecture
