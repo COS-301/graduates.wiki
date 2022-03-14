@@ -351,13 +351,21 @@ Essentially the UI Kit will provide a set of files that contain critical UI comp
         * The main goal of this graduate system is to provide a decentralized place for students to post their Computer Science achievements, awards and projects. All of this being verified via the blockchain. To keep this site user friendly and modern a social element will be implemented into the site. Some examples will be blogs of student successes, Tips for new students and recommendations of the broad spectrum of Computer Science. Through a modern "Twitter like" approach, this feature shall be implemented into version 1.0 of the 2022 program.
 
     * Functional requirements:
-        * FR1
-        * FR2
-        * FR3
+        * FR1: A story can be uploaded as a video or an image.
+        * FR2: A person may upload multiple stories.
+        * FR3: A student can remove their own story.
+        * FR4: Page for viewing all stories.
+        * FR5: Link from student profile displays all stories by the specific student.
+        * FR6: Report button so that a story that students have reported can be reviewed.
+        * FR7: Be able to add tags to stories.
+        * FR8: Stories can be searched by tags from stories explore page.
     * Non-functional requirements:
-        * NFR1
-        * NFR2
-        * NFR3
+        * NFR1: The videos should have a maximum resolution / file size so that all videos can be loaded quickly.
+        * NFR2: Navigation between stories, student profiles and tags should be intuitive.
+    * Acceptance criteria:
+        * AC1: Students must be able to upload a video story.
+        * AC2: Students must be able to remove their own stories.
+        * AC3: Stories must be able to be viewed by other students.
 
 * Architecture:
     * Project Manager: Durandt Uys
