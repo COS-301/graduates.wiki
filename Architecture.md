@@ -10,6 +10,12 @@
 2. [Design Architecture](#design-architecture)
 3. [UI Architecture](#ui-architecture)
 4. [Service Architecture](#service-architecture)
+    - 4.1 [NestJS CQRS](#nestjs-cqrs)
+        - 4.1.1 [Commands](#commands)
+        - 4.1.2 [Events](#events)
+        - 4.1.3 [Queries](#queries)
+        - 4.1.2 [Putting it all together](#putting-it-all-together)
+    - 4.2 [File Structure](#file-structure)
 5. [Data Architecture](#data-architecture)
 6. [API Architecture](#api-architecture)
 7. [DevOps Architecture](#devops-architecture)
@@ -321,6 +327,8 @@ import { QueryHandlers } from './queries/handlers'; // For our queries
 export class RegistrationModule {}
 ```
 This is where we register our command, query and event handlers and bundle them in to a module for organisation.
+
+### File Structure
 
 ## Data Architecture
 
