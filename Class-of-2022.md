@@ -306,7 +306,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Data Engineer – Leonardo Wessels
 
-    * Designer – 
+    * Designer – Reece Stephenson
 
     * Developer Operations – Tshegofatsho Motlatle
 
