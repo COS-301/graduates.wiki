@@ -285,25 +285,24 @@ Essentially the UI Kit will provide a set of files that contain critical UI comp
     * Description:
         * The admin interface will be implemented to allow site administrators to manage the system through specialized admin accounts. Once an admin logs into such an account - they will have access to all content available on the website that other standard users can see. Additionally, they will have access to the admin toolbar. This will allow the admin user to create any standard user (student/business/business rep) account, create admin accounts, suspend/reactivate standard user accounts (in the case of misconduct), approve/reject the registration of standard user accounts, archive content from the website and edit the site settings. The admin will also be able to assist standard users with changing vital information on their profiles upon agreement with said standard user. Extensive security measures will be implemented to ensure the safe and ethical use of the admin interface.
 
-Main function: Allow site administrators to manage the system through specialised admin accounts through a console.  
-
-Functional requirements:
-
-* Administrators are required to have full access to the graduates portal along with an additional admin console from which they can perform administrative actions.
-
-Using the admin console:
-
-* Administrators must be able to create other administrative accounts.
-* Administrators must be able to create any standard user (student/business/business rep) account.
-* Administrators must be able to approve or suspend a standard user account that is created by any standard user.
-* Administrators must be able to suspend standard user accounts (in the case of misconduct) as well as re-activate them. 
-* Administrators must be able to archive content on the website, hiding the content from all standard users because of misconduct or other reasons but still being able to access it themselves. 
-* Administrators must be able to edit the settings of the graduate portal.
-* Administrators must have the ability to change limited details of a standard user account upon agreement with that specific standard user.
-* Administrators should be provided with an interface to perform all of the aforementioned actions.
-
-Non-functional requirements:
-
+    * Main function: Allow site administrators to manage the system through specialised admin accounts through a console.  
+    * Functional requirements:
+        * FR1: Administrators are required to have full access to the graduates portal along with an additional admin console from which they can perform administrative actions.
+    * Using the admin console:
+        * FR2: Administrators must be able to create other administrative accounts.
+        * FR3: Administrators must be able to create any standard user (student/business/business rep) account.
+        * FR4: Administrators must be able to approve or suspend a standard user account that is created by any standard user.
+        * FR5: Administrators must be able to suspend standard user accounts (in the case of misconduct) as well as re-activate them.
+        * FR6: Administrators must be able to archive content on the website, hiding the content from all standard users because of misconduct or other reasons but still being able to access it themselves. 
+        * FR7: Administrators must be able to edit the settings of the graduate portal.
+        * FR8: Administrators must have the ability to change limited details of a standard user account upon agreement with that specific standard user.
+        * FR9: Administrators should be provided with an interface to perform all of the aforementioned actions.
+ 
+    * Non-functional requirements:
+        * N-FR1: 
+        * N-FR2: 
+        * N-FR3: 
+        * N-FR4: 
 
 * Storage (for file uploads, organization etc):
     * Project Manager: Zoe Liebenberg
