@@ -68,7 +68,7 @@ Welcome to the Requirements Wiki!
         * FR3: Session Identification - Session identification should be implemented to ensure security for users while they are logged in and to prevent 
                hackers from using other users data or accounts for malicious purposes.
     * Non-functional requirements:
-        * NFR1: Forgot Password - This feature will allow users to retrieve or change their forgotten password to allow them access to the portal.
+        * NFR1:
 
 
 * Authorization (Domain: Identity, Role-Bases, Policy Driven):
