@@ -520,6 +520,11 @@ The 1.0 version release will be focused on implementing the UI and basic infrast
         * FR2 : The student is able to review and confirm/deny such requests
     * Non-functional requirements:
         * NFR1 : (Scalability) The information which can be requested can grow as new information sources are made available on profile
-        * NFR2 : (Usability) The interface to make such requests should be simple and responsive with acknowledgements of such requests
+        * NFR2 : (Usability) The interface to make such requests should be simple and responsive with 
+acknowledgements of such requests
+        *  Constraints:
+    * Acceptance Criteria:
+
+
 
 
