@@ -310,7 +310,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Developer Operations – Tshegofatsho Motlatle
 
-    * Service Engineer – 
+    * Service Engineer – Mxolisi Mkanzi
 
     * Tester – Johan Smit
 
