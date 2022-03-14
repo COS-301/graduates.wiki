@@ -240,21 +240,21 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Rayden Logan Burger
 
-    * Business Analyst – 
+    * Business Analyst – Klara Meyer
 
-    * API Engineer – 
+    * API Engineer – Benjamin Osmers
 
-    * Data Engineer – 
+    * Data Engineer – Alex Küsel
 
-    * Designer – 
+    * Designer – Tertius De Jongh
 
-    * Developer Operations – 
+    * Developer Operations – Dylan Whiteford
 
-    * Service Engineer – 
+    * Service Engineer – Matthew Gotte
 
-    * Tester – 
+    * Tester – Kearon Foba
 
-    * UI Engineer – 
+    * UI Engineer – Tertius De Jongh
 
 * Java
 
