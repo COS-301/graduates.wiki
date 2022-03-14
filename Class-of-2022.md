@@ -340,21 +340,21 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Sarah King
 
-    * Business Analyst –
+    * Business Analyst – Micheal Geere
 
-    * API Engineer – 
+    * API Engineer – Thebe Kgaphola
 
     * Data Engineer – Kaylee Posthumus
 
-    * Designer – 
+    * Designer – Tariq Carrim
 
     * Developer Operations – Kaylee Posthumus
 
-    * Service Engineer – 
+    * Service Engineer – Neo Seefane
 
-    * Tester – 
+    * Tester – Joshua Young
 
-    * UI Engineer –
+    * UI Engineer – Bevan Slabbert
 
 * SQL
 
