@@ -144,7 +144,7 @@ Welcome to the Class of 2022 Wiki!
 
     * API Engineer – 
 
-    * Data Engineer – 
+    * Data Engineer – Kyle Pottinger
 
     * Designer – 
 
