@@ -140,9 +140,9 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Durandt Uys
 
-    * Business Analyst – 
+    * Business Analyst – Heinrich van Tonder
 
-    * API Engineer – 
+    * API Engineer – Durandt Uys/Heinrich van Tonder
 
     * Data Engineer – Kyle Pottinger
 
