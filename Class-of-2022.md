@@ -312,7 +312,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Service Engineer – 
 
-    * Tester – 
+    * Tester – Johan Smit
 
     * UI Engineer – Rebecca Pillay
 
