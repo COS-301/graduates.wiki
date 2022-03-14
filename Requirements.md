@@ -368,13 +368,18 @@ It defines the main structure of the project and how different elements communic
 We are also responsible for the development, implementation, maintenance, support and changes of the project
 
     * Functional requirements:
-        * FR1
-        * FR2
-        * FR3
+        * FR1 -Defining the rules and layouts of each role in the project. Contributing to the decision making 
+               and logical flow of the order in which the processes will be done and steps that will follow upon 
+               each other. 
+        * FR2 - Specifying a basic structure and procedure as a guide for the linking and merging of different 
+                tasks , making sure that the work will be done on time and no delays will occur 
+        * FR3 - Creating the docker to enable developers to package applications into containers
+
     * Non-functional requirements:
-        * NFR1
-        * NFR2
-        * NFR3
+        * NFR1 - Apps in the high level overview must be completed on time. 
+        * NFR2 - Apps folder will be responsible for any dependency configuration and library linking
+        * NFR3 - Getting the planned layout from other groups and their required features to determine the 
+                 architecture of their features. 
 
 * Delivery is a feature :
     * Project Manager: Sboniso Masilela
