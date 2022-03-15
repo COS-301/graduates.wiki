@@ -322,7 +322,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Business Analyst – Henri Van der Grijp
 
-    * API Engineer – Taku Muguti
+    * API Engineer – Takudzwanashe Muguti
 
     * Data Engineer – Luca Loubser
 
