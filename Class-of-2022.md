@@ -100,21 +100,21 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Zoe Liebenberg
 
-    * Business Analyst – 
+    * Business Analyst – Christian Devraj
 
-    * API Engineer – 
+    * API Engineer – Muziwandile Ndlovu
 
-    * Data Engineer – 
+    * Data Engineer – Larisa Botha
 
-    * Designer – 
+    * Designer – Gabriel (Olumayowa) Shoderu
 
-    * Developer Operations – 
+    * Developer Operations – Lindinkosi Kunene
 
-    * Service Engineer – 
+    * Service Engineer – Omolemo Mashigo
 
-    * Tester – 
+    * Tester – Simphiwe Ndlovu
 
-    * UI Engineer – 
+    * UI Engineer – Gabriel (Olumayowa) Shoderu
 
 * JavaScript
 
