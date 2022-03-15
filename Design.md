@@ -98,7 +98,15 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
     **Mockups**
 **contributor** 
 
-## 10. Notifications
+## 10. Stories (reels page)
+
+### Overview:
+### Documentation:
+    **Wireframes**
+    **Mockups**
+**contributor** 
+
+## 11. Notifications
 
 ### Overview: 
 Notifications will be used in different aspects such as sign up and email validation through the use of emails. A notifications tab where students can view posts by other student profiles.(in-app) A CV request notification for when a company requests to view the profile of the student. An upload notification to confirm the success of an upload by a user for example a document, photo or post.
@@ -111,7 +119,7 @@ This was an initial Mockup using Angular Material without the UI Kit.
 **Contributor:** 
 Aryan Ramnand
 
-## 11. Mobile(PWA)
+## 12. Mobile(PWA)
 
 ### Overview:
 ### Documentation:
@@ -119,7 +127,7 @@ Aryan Ramnand
     **Mockups**
 **contributor** 
 
-## 12. Admin console
+## 13. Admin console
 
 ### Overview:
 ### Documentation:
@@ -127,7 +135,7 @@ Aryan Ramnand
     **Mockups**
 **contributor** 
 
-## 13. Storage
+## 14. Storage
 
 ### Overview:
 ### Documentation:
