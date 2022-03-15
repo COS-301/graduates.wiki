@@ -78,7 +78,15 @@ Welcome to the Requirements Wiki!
         * Once a user has logged in, the user will have permission to add a profile, edit their profile and delete their profile. User will not have permission to do the above mentioned to another user's profile.If company profile wants to view a students/graduates profile, the system will check if the account is authorized to do so(if the request to view the students profile has been accepted by the student/graduate). Admin rights will be given to admin users only.
 
     * Functional requirements:
-        * FR1
+        * FR1 - The system will give users/company representatives the permission to edit their profiles and delete their profiles.
+              - Editing their Profiles:
+              Constraints:
+                  - When editing profiles, users will ONLY be authorized to edit changing attributes such as:
+                       · Contact details.
+                       · And/ Uploaded documents such as CVs, Profile Pictures etc.
+                  - Non-changing attributes will Not be tempered with.
+                  - Users will only also be authorized to change ONLY their profile details.
+
         * FR2
         * FR3
     * Non-functional requirements:
