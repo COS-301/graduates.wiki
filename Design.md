@@ -55,13 +55,8 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
 ### Overview:
 ### Documentation: 
     **Wireframes**
-Initial Wireframe:
-![image](https://user-images.githubusercontent.com/100368346/158452720-9be0c555-1855-4ca6-9742-157729516997.png)
     **Mockups**
-Initial Mockup: [This was done using Angular Material prior to the UI Kit]
-![First Wireframe Mockup Prototype](https://user-images.githubusercontent.com/100368346/158452776-510cb7f9-8ae0-4093-a2ca-7bdf8424b688.PNG)
-**Contributor** 
-Aryan Ramnand
+**contributor** 
 
 ## 5. Company profiles
 
@@ -105,11 +100,14 @@ Aryan Ramnand
 
 ## 10. Notifications
 
-### Overview:
+### Overview: Notifications will be used in different aspects such as sign up and email validation through the use of emails. A notifications tab where students can view posts by other student profiles.(in-app) A CV request notification for when a company requests to view the profile of the student. An upload notification to confirm the success of an upload by a user for example a document, photo or post.
 ### Documentation:
-    **Wireframes**
-    **Mockups**
-**contributor** 
+    **Wireframes** 
+![image](https://user-images.githubusercontent.com/100368346/158453466-35f0db3e-0814-4664-8eaa-2d687f5efdac.png)
+    **Mockups** 
+![First Wireframe Mockup Prototype](https://user-images.githubusercontent.com/100368346/158453492-96c1fac6-a83d-4318-bacb-723b9b9c4952.PNG)
+    **contributor** 
+Aryan Ramnand
 
 ## 11. Mobile(PWA)
 
