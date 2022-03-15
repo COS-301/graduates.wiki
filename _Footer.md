@@ -1,4 +1,6 @@
-# UI Kit First Draft
+# UI Kit 
+
+## First Draft
 
 ### Purpose:
 The first draft of the UI Kit was created as a starting point for the UI Kit design based off of the first meeting held by all of the Designers. This first draft was done by the UI Kit feature team's designer Matthew Marsden.
