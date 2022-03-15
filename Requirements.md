@@ -78,29 +78,28 @@ Welcome to the Requirements Wiki!
         * Once a user has logged in, the user will have permission to add a profile, edit their profile and delete their profile. User will not have permission to do the above mentioned to another user's profile.If company profile wants to view a students/graduates profile, the system will check if the account is authorized to do so(if the request to view the students profile has been accepted by the student/graduate). Admin rights will be given to admin users only.
 
     * Functional requirements:
-        * FR1 - The system will give users/company representatives the permission to edit their profiles and delete their profiles.
-              *  Editing their Profiles:
-              Constraints:
+        * FR1 : The system will give users/company representatives the permission to edit their profiles and delete their profiles.
+            * Editing their Profiles:
+             **Constraints:**
                   *  When editing profiles, users will ONLY be authorized to edit changing attributes such as:
-                       >  Contact details.
-                       >  And/ Uploaded documents such as CVs, Profile Pictures etc.
+                       -  Contact details.
+                       -  And/ Uploaded documents such as CVs, Profile Pictures etc.
                   * Non-changing attributes will Not be tempered with.
                   *  Users will only also be authorized to change ONLY their profile details.
 
-        * FR2 - The system will authorize or give company representatives permission to scout for prospective
-employees and view student’s/graduate’s profiles. By:
-– Allowing company representatives(users) to request for profile viewing
-– Once the student/graduate has accepted the request, the company will be given further access rights.
-Rights to:
-! Potentially communicate further details on their recruitment process
-! AND/OR query for missing information.
-Constraints:
-– Company representatives can Only view student’s profile once the user(student/graduate) has given
-them access to.
-– Company representatives will NOT be authorized to change any student’s or graduate’s details.
+        * FR2 : The system will authorize or give company representatives permission to scout for prospective employees and view                                                                                                             student’s/graduate’s profiles. By:
+             *  Allowing company representatives(users) to request for profile viewing
+             *  Once the student/graduate has accepted the request, the company will be given further access rights.
+          * Rights to:
+            ! Potentially communicate further details on their recruitment process
+            ! AND/OR query for missing information.
+          **Constraints:**
+            *  Company representatives can Only view student’s profile once the user(student/graduate) has given them access to.
+            *  Company representatives will NOT be authorized to change any student’s or graduate’s details.
 
-        * FR3 - The system will permit authenticated Admins
-! to change details no other user(student’s ,graduates and company’s) can change or delete.Such as:
+        * FR3 : The system will permit authenticated Admins
+            ! to change details no other user(student’s ,graduates and company’s) can change or delete.Such as:
+
     * Non-functional requirements:
 
         * NFR1
