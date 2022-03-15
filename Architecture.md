@@ -107,7 +107,7 @@ Note for team, it is important we enforce this structure well, and also maybe co
 │                       ├── feature-routing.module.ts
 ```
 
-###Prisma
+### Prisma
 As mentioned before in the high level overview, the Prisma folder will be responsible for the configurations and structure relating to the database. It contains the relevant database schemas.
 
 The prisma folder will have the following structure:
@@ -121,7 +121,7 @@ The prisma folder will have the following structure:
 │           ├── migration.sql //Contains code that functions as client-side delegate layers to server tier APIs.
 ```
 
-###Tools
+### Tools
 As mentioned before in the high level overview, the Tools folder will contain generation and other utility scripts.
 
 The tools folder will have the following structure:
