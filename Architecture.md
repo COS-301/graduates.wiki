@@ -25,6 +25,9 @@
 ### High Level Overview
 There are four top level folders where most of the application development will take place.
  
+### Nx Structure approach
+We will be using the micro libs approach, meaning our library types would fall under feature/data-access/UI/util categories which will be further explained below, but if more information is need you can access it at: https://nx.dev/structure/library-types
+
 1. **Apps**
     - Should configure any dependencies and are responsible for linking libraries.
     - This folder should not contain any components, services, controller or 
@@ -37,7 +40,7 @@ There are four top level folders where most of the application development will 
     - Contains generation and other utility scripts.
 
 ### Apps
-As mentioned before in the high level overview, the Apps folder will be responsible for any dependency configuration and library linking needed by the application. It should not contain any code relating to any services or business logic.
+The Apps folder will be responsible for any dependency configuration and library linking needed by the application. It should not contain any code relating to any services or business logic.
 
 The apps folder will have the following structure:
 
@@ -59,7 +62,7 @@ The apps folder will have the following structure:
 ```
 
 ### Libs
-As mentioned before in the high level overview, the libs folder will contain the controllers, services and utilities used by the application.
+The libs folder will contain the controllers, services and utilities used by the application.
 
 The libs folder will have the following structure:
 Note for team, it is important we enforce this structure well, and also maybe communicate this to other teams to reduce confusion and rework if work is being done in the wrong directories. If we can enforce this from the start we will have a solid base structure.
@@ -107,8 +110,11 @@ Note for team, it is important we enforce this structure well, and also maybe co
 │                       ├── feature-routing.module.ts
 ```
 
+### Working in Shared Directories
+Shared libraries should contain who owns that code. It is the owners of the code's responsibility to maintain and make their service available under the shared libs for others to make use of it.  
+
 ### Prisma
-As mentioned before in the high level overview, the Prisma folder will be responsible for the configurations and structure relating to the database. It contains the relevant database schemas.
+The Prisma folder will be responsible for the configurations and structure relating to the database. It contains the relevant database schemas.
 
 The prisma folder will have the following structure:
 
@@ -122,7 +128,7 @@ The prisma folder will have the following structure:
 ```
 
 ### Tools
-As mentioned before in the high level overview, the Tools folder will contain generation and other utility scripts.
+The Tools folder will contain generation and other utility scripts.
 
 The tools folder will have the following structure:
 
