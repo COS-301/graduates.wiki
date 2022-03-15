@@ -79,13 +79,13 @@ Welcome to the Requirements Wiki!
 
     * Functional requirements:
         * FR1 - The system will give users/company representatives the permission to edit their profiles and delete their profiles.
-              - Editing their Profiles:
+              * Editing their Profiles:
               Constraints:
-                  - When editing profiles, users will ONLY be authorized to edit changing attributes such as:
+                  * When editing profiles, users will ONLY be authorized to edit changing attributes such as:
                        · Contact details.
                        · And/ Uploaded documents such as CVs, Profile Pictures etc.
-                  - Non-changing attributes will Not be tempered with.
-                  - Users will only also be authorized to change ONLY their profile details.
+                  * Non-changing attributes will Not be tempered with.
+                  * Users will only also be authorized to change ONLY their profile details.
 
         * FR2
         * FR3
