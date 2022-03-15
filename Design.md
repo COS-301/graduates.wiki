@@ -55,8 +55,13 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
 ### Overview:
 ### Documentation: 
     **Wireframes**
+Initial Wireframe:
+![image](https://user-images.githubusercontent.com/100368346/158452720-9be0c555-1855-4ca6-9742-157729516997.png)
     **Mockups**
+Initial Mockup: [This was done using Angular Material prior to the UI Kit]
+![First Wireframe Mockup Prototype](https://user-images.githubusercontent.com/100368346/158452776-510cb7f9-8ae0-4093-a2ca-7bdf8424b688.PNG)
 **contributor** 
+Aryan Ramnand
 
 ## 5. Company profiles
 
