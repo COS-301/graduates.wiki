@@ -339,6 +339,31 @@ export class RegistrationModule {}
 ```
 This is where we register our command, query and event handlers and bundle them in to a module for organisation.
 
+These functions can now be called from the controller layer:
+```typescript
+/*
+registration.controller.ts
+*/
+
+@Controller('registration')
+export class RegistrationController {
+  constructor(
+    private readonly commandBus: CommandBus, // Consumes commands
+    private readonly queryBus: QueryBus, // Consumes queries
+  ) {}
+
+  @Post('/signup')
+  async createNewUser(@Body() dto: NewUserDto) {
+    return this.commandBus.execute(new KillDragonCommand(dto.userName, dto.userEmail, dto.userPassword));
+  }
+
+  @Get()
+  async findUserByEmail(): Promise<User> {
+    return this.queryBus.execute(new GetUserByEmailQuery());
+  }
+}
+```
+
 ### File Structure
 
 ## Data Architecture
