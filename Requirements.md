@@ -87,9 +87,22 @@ Welcome to the Requirements Wiki!
                   * Non-changing attributes will Not be tempered with.
                   *  Users will only also be authorized to change ONLY their profile details.
 
-        * FR2
-        * FR3
+        * FR2 - The system will authorize or give company representatives permission to scout for prospective
+employees and view student’s/graduate’s profiles. By:
+– Allowing company representatives(users) to request for profile viewing
+– Once the student/graduate has accepted the request, the company will be given further access rights.
+Rights to:
+! Potentially communicate further details on their recruitment process
+! AND/OR query for missing information.
+Constraints:
+– Company representatives can Only view student’s profile once the user(student/graduate) has given
+them access to.
+– Company representatives will NOT be authorized to change any student’s or graduate’s details.
+
+        * FR3 - The system will permit authenticated Admins
+! to change details no other user(student’s ,graduates and company’s) can change or delete.Such as:
     * Non-functional requirements:
+
         * NFR1
         * NFR2
         * NFR3
