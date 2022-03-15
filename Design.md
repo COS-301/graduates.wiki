@@ -100,13 +100,15 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
 
 ## 10. Notifications
 
-### Overview: Notifications will be used in different aspects such as sign up and email validation through the use of emails. A notifications tab where students can view posts by other student profiles.(in-app) A CV request notification for when a company requests to view the profile of the student. An upload notification to confirm the success of an upload by a user for example a document, photo or post.
+### Overview: 
+Notifications will be used in different aspects such as sign up and email validation through the use of emails. A notifications tab where students can view posts by other student profiles.(in-app) A CV request notification for when a company requests to view the profile of the student. An upload notification to confirm the success of an upload by a user for example a document, photo or post.
 ### Documentation:
-    **Wireframes** 
+**Wireframes: **
 ![image](https://user-images.githubusercontent.com/100368346/158453466-35f0db3e-0814-4664-8eaa-2d687f5efdac.png)
-    **Mockups** 
+**Mockups:** 
+This was an initial Mockup using Angular Material without the UI Kit.
 ![First Wireframe Mockup Prototype](https://user-images.githubusercontent.com/100368346/158453492-96c1fac6-a83d-4318-bacb-723b9b9c4952.PNG)
-    **contributor** 
+**Contributor:** 
 Aryan Ramnand
 
 ## 11. Mobile(PWA)
