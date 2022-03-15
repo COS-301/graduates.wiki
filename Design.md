@@ -6,10 +6,33 @@ _//description of the overall design objectives_
 ## 1. UI Kit
 
 ### Overview:
+The UI Kit design that will be used to create the UI Kit and its components for the UI Engineers to utilize. The creation of the UI Kit was first based off of a first draft used to test design options.
+
 ### Documentation:
-    **Wireframes**
-    **Mockups**
-**contributor**    
+
+First Draft:
+This first draft was intended as a starting point for the UI Kit design.The UI Kit was designed by Matthew Marsden (u18080368) using Adobe XD for the creation of the wireframes. Inspiration was drawn from the Bootstrap UI Kit example in Adobe XD for the various components and the colour scheme used was taken from the UP Logo.
+
+First Draft Original Document:
+https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sharing
+
+First Draft Wireframes:
+![Dropdown Menu](https://user-images.githubusercontent.com/100847114/158440294-60a8210f-e950-48a6-aaf0-912b9a041bb2.png)
+![Footer](https://user-images.githubusercontent.com/100847114/158440299-c9fe7b44-ef0f-4ad3-b920-e3cc13605317.png)
+![Header](https://user-images.githubusercontent.com/100847114/158440306-2a146ade-dcb5-4e3a-acce-5dc08070dee1.png)
+![Header-1](https://user-images.githubusercontent.com/100847114/158440312-3c629b21-6fbb-4b26-82a0-824eafb5203e.png)
+![Navigation Bar-Examples](https://user-images.githubusercontent.com/100847114/158440322-475ea871-0f2e-42e5-9176-9fc23ee0315e.png)
+![Cards-1](https://user-images.githubusercontent.com/100847114/158440328-46f35d17-c5c3-412b-ac10-1f847ebebcd2.png)
+![Footer-1](https://user-images.githubusercontent.com/100847114/158440331-4a9203b1-5591-44c8-aa45-fa4d6a38e789.png)
+![Header – 1](https://user-images.githubusercontent.com/100847114/158440342-b5ff4cf4-3b51-4c06-9219-6f895087e8dd.png)
+![Header – 2](https://user-images.githubusercontent.com/100847114/158440344-7c67c514-a1a1-4264-b658-7a841aac9746.png)
+![Navigation Bar-Horizontal](https://user-images.githubusercontent.com/100847114/158440346-45d484d1-9419-4916-8456-6c83876c9c4b.png)
+![Navigation Bar-Vertical](https://user-images.githubusercontent.com/100847114/158440350-41fd5105-c76e-4c1c-97da-2848d0116202.png)
+![Tabs](https://user-images.githubusercontent.com/100847114/158440358-d18d545c-d7f0-4d93-80b0-8d9704638e4d.png)
+![Buttons](https://user-images.githubusercontent.com/100847114/158440360-3e7fa2cc-6e55-434d-a3f8-aff6b4dbf28b.png)
+![Cards](https://user-images.githubusercontent.com/100847114/158440363-a5781e05-b701-4638-8aee-4581f25e6f72.png)
+![Colours](https://user-images.githubusercontent.com/100847114/158440369-494ed1ae-6396-4e5f-a289-c0bceb2462ac.png)
+
 
 ## 2. Login 
 
