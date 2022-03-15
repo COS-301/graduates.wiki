@@ -60,7 +60,7 @@ Initial Wireframe:
     **Mockups**
 Initial Mockup: [This was done using Angular Material prior to the UI Kit]
 ![First Wireframe Mockup Prototype](https://user-images.githubusercontent.com/100368346/158452776-510cb7f9-8ae0-4093-a2ca-7bdf8424b688.PNG)
-**contributor** 
+**Contributor: ** 
 Aryan Ramnand
 
 ## 5. Company profiles
