@@ -10,13 +10,13 @@ The UI Kit design that will be used to create the UI Kit and its components for 
 
 ### Documentation:
 
-First Draft:
+**First Draft:**
 This first draft was intended as a starting point for the UI Kit design.The UI Kit was designed by Matthew Marsden (u18080368) using Adobe XD for the creation of the wireframes. Inspiration was drawn from the Bootstrap UI Kit example in Adobe XD for the various components and the colour scheme used was taken from the UP Logo.
 
-First Draft Original Document:
+**First Draft Original Document:**
 https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sharing
 
-First Draft Wireframes:
+**First Draft Wireframes:**
 ![Dropdown Menu](https://user-images.githubusercontent.com/100847114/158440294-60a8210f-e950-48a6-aaf0-912b9a041bb2.png)
 ![Footer](https://user-images.githubusercontent.com/100847114/158440299-c9fe7b44-ef0f-4ad3-b920-e3cc13605317.png)
 ![Header](https://user-images.githubusercontent.com/100847114/158440306-2a146ade-dcb5-4e3a-acce-5dc08070dee1.png)
