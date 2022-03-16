@@ -45,7 +45,7 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
 **Mockups:**
 
 **contributor:** 
-Reece Stephenson [(@ricecakesreece)](https://github.com/ricecakesreece)
+Reece Stephenson ([@ricecakesreece](https://github.com/ricecakesreece))
 
 ## 3. Register
 
@@ -56,7 +56,7 @@ Reece Stephenson [(@ricecakesreece)](https://github.com/ricecakesreece)
 
 **Mockups:**
 **contributor:**
-Reece Stephenson [(@ricecakesreece)](https://github.com/ricecakesreece)
+Reece Stephenson ([@ricecakesreece](https://github.com/ricecakesreece))
 
 ## 4. Request For Access
 
