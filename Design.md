@@ -50,7 +50,7 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
     **Mockups**
 **contributor** 
 
-## 4. Student profiles
+## 4. Request For Access
 
 ### Overview:
 ### Documentation: 
@@ -58,7 +58,7 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
     **Mockups**
 **contributor** 
 
-## 5. Company profiles
+## 5. Student profiles
 
 ### Overview:
 ### Documentation: 
@@ -66,7 +66,7 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
     **Mockups**
 **contributor** 
 
-## 6. Company rep profiles
+## 6. Company profiles
 
 ### Overview:
 ### Documentation: 
@@ -74,7 +74,15 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
     **Mockups**
 **contributor** 
 
-## 7. Students explore
+## 7. Company rep profiles
+
+### Overview:
+### Documentation: 
+    **Wireframes**
+    **Mockups**
+**contributor** 
+
+## 8. Students explore
 
 ### Overview:
 ### Documentation:
@@ -82,7 +90,7 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
     **Mockups** 
 **contributor** 
 
-## 8. Company explore
+## 9. Company explore
 
 ### Overview:
 ### Documentation:
@@ -90,7 +98,7 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
     **Mockups**
 **contributor** 
 
-## 9. Students' blog
+## 10. Students' blog
 
 ### Overview:
 ### Documentation:
@@ -98,7 +106,7 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
     **Mockups**
 **contributor** 
 
-## 10. Stories (reels page)
+## 11. Stories (reels page)
 
 ### Overview:
 ### Documentation:
@@ -106,7 +114,7 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
     **Mockups**
 **contributor** 
 
-## 11. Notifications
+## 12. Notifications
 
 ### Overview: 
 Notifications will be used in different aspects such as sign up and email validation through the use of emails. A notifications tab where students can view posts by other student profiles.(in-app) A CV request notification for when a company requests to view the profile of the student. An upload notification to confirm the success of an upload by a user for example a document, photo or post.
@@ -119,7 +127,7 @@ This was an initial Mockup using Angular Material without the UI Kit.
 **Contributor:** 
 Aryan Ramnand
 
-## 12. Mobile(PWA)
+## 13. Mobile(PWA)
 
 ### Overview:
 ### Documentation:
@@ -127,7 +135,7 @@ Aryan Ramnand
     **Mockups**
 **contributor** 
 
-## 13. Admin console
+## 14. Admin console
 
 ### Overview:
 ### Documentation:
@@ -135,7 +143,7 @@ Aryan Ramnand
     **Mockups**
 **contributor** 
 
-## 14. Storage
+## 15. Storage
 
 ### Overview:
 ### Documentation:
