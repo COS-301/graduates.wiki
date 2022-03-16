@@ -37,18 +37,26 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
 ## 2. Login 
 
 ### Overview:
+
 ### Documentation:
-    **Wireframes**
-    **Mockups**
-**contributor** 
+**Wireframes:**
+![Login Page Wireframe](https://user-images.githubusercontent.com/49924445/158631990-8b4d8d2d-a4b8-40b0-abe1-dab45f97b96e.png)
+
+**Mockups:**
+
+**contributor:** 
+Reece Stephenson [(@ricecakesreece)](https://github.com/ricecakesreece)
 
 ## 3. Register
 
 ### Overview:
 ### Documentation:
-    **Wireframes**
-    **Mockups**
-**contributor** 
+**Wireframes:**
+![Register Page Wireframe](https://user-images.githubusercontent.com/49924445/158633078-3fdba883-ca11-41ca-8f5e-09e1fc8db9ab.png)
+
+**Mockups:**
+**contributor:**
+Reece Stephenson [(@ricecakesreece)](https://github.com/ricecakesreece)
 
 ## 4. Request For Access
 
