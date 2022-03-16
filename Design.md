@@ -53,6 +53,7 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
 ## 4. Request For Access
 
 ### Overview:
+A student profile will have links to download their CV, Academic Record and a link to their Capstone Project Github. The links will indicate the status (on the right of each link) of whether the company representative has access to the resource. The status for each resource can be "Private", "Requested" or "Available". The statuses will have appropriate accompanying icons. When a resource becomes "Available", the resource name (i.e. My CV) will become an active link.
 ### Documentation: 
     **Wireframes**
     **Mockups**
