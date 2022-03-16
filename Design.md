@@ -57,7 +57,8 @@ A student profile will have links to download their CV, Academic Record and a li
 ### Documentation: 
     **Wireframes**
     **Mockups**
-**contributor** 
+**Contributor:**
+Dylan Pietersen 
 
 ## 5. Student profiles
 
