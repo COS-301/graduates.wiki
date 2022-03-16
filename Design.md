@@ -144,9 +144,26 @@ Aryan Ramnand
 
 ### Overview:
 ### Documentation:
-    **Wireframes**
-    **Mockups**
-**contributor** 
+**Wireframes**
+
+1. 
+![splay](https://user-images.githubusercontent.com/77021097/158670124-2d180edd-88fa-428a-8348-c4ab94721c6d.png)
+
+2.
+![log](https://user-images.githubusercontent.com/77021097/158670476-5a361ec3-1914-46b0-9057-283e334c0572.png)
+
+3.
+![com](https://user-images.githubusercontent.com/77021097/158670614-aaf4fc02-ebf6-4c27-afb7-0a2fafa2949b.png)
+
+4.
+![stdprof](https://user-images.githubusercontent.com/77021097/158670749-770710c3-1510-44e4-a57c-77ecb17f9575.png)
+
+5.
+![stdex](https://user-images.githubusercontent.com/77021097/158670822-21b0dbce-ea6e-47b4-8c3f-1b761c0bfb4f.png)
+
+**Mockups:**
+
+**contributor:** Tshego Manthata (@SeePeeYou )
 
 ## 14. Admin console
 
