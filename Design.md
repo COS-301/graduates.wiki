@@ -170,11 +170,15 @@ Aryan Ramnand
 
 ## 14. Admin console
 
-### Overview:
+### Overview: Admin Console used to manage user content and user permissions and roles.
 ### Documentation:
     **Wireframes**
+      
+![image](https://user-images.githubusercontent.com/93663669/158793246-d5799c38-dbbf-4939-a05b-b153a809b4bc.png)
+
     **Mockups**
-**contributor** 
+**contributor**
+Tariq Carrim @TCarrim88
 
 ## 15. Storage
 
