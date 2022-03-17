@@ -403,7 +403,9 @@ export class RegistrationController {
 ## API Architecture
 
 ## DevOps Architecture
+
 ### Guide for Github actions
+https://nx.dev/ci/monorepo-ci-github-actions
 
 
 ## Testing Architecture
