@@ -116,8 +116,11 @@ Dylan Pietersen
 ### Overview:
 ### Documentation:
     **Wireframes**
+![Blog](https://user-images.githubusercontent.com/93917949/158788293-c8c3a150-8077-49cb-a63e-28cc78452aa5.png)
+
     **Mockups**
 **contributor** 
+Mumtaz Malik
 
 ## 11. Stories (reels page)
 
