@@ -178,7 +178,7 @@ Aryan Ramnand
 
     **Mockups**
 **contributor**
-Tariq Carrim @TCarrim88
+Tariq Carrim 
 
 ## 15. Storage
 
