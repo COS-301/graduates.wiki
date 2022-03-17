@@ -403,5 +403,7 @@ export class RegistrationController {
 ## API Architecture
 
 ## DevOps Architecture
+### Guide for Github actions
+
 
 ## Testing Architecture
