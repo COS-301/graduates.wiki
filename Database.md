@@ -1,7 +1,5 @@
 # Standards
 
-# Graduates Portal Database Standards
-
 Document revision: 1.1
 
 Last modified: 2022/03/12
