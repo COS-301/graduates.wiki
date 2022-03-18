@@ -196,6 +196,14 @@ Aryan Ramnand
 ![image](https://user-images.githubusercontent.com/93663669/158793246-d5799c38-dbbf-4939-a05b-b153a809b4bc.png)
 
     **Mockups**
+![Create User](https://user-images.githubusercontent.com/93663669/159024552-889de423-7d31-40c5-b0d1-e10d701f28a2.png)
+![User-A](https://user-images.githubusercontent.com/93663669/159024625-bf8e1a21-16be-4220-be35-d7c113d3611a.png)
+![User-B](https://user-images.githubusercontent.com/93663669/159024667-67c256fe-6698-405a-ab9b-6d08908c998d.png)
+![Story](https://user-images.githubusercontent.com/93663669/159024735-e26f85c1-321a-45cd-b8f0-8385ccfa91ab.png)
+![Roles](https://user-images.githubusercontent.com/93663669/159024788-8173ba5c-a637-446f-baab-330dbe4a2c8c.png)
+![Blogs](https://user-images.githubusercontent.com/93663669/159024820-aaf27877-dc55-486c-942e-7956b17d3238.png)
+![Shorts](https://user-images.githubusercontent.com/93663669/159024874-87840e32-2b40-417c-9d53-efa9906e3b3f.png)
+
 **contributor**
 Tariq Carrim 
 
