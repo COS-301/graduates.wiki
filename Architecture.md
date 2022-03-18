@@ -101,6 +101,7 @@ Note for team, it is important we enforce this structure well, and also maybe co
 │                           ├── events
 │                           ├── models
 │                           ├── interfaces
+│                           ├── name.service.ts // Responsible for executing the Commands and Queries
 │               ├── shared // For libraries that might be reused by other developers
 │   ├── client
 │       ├── section-within-application
@@ -366,6 +367,7 @@ import { QueryHandlers } from './queries/handlers'; // For our queries
   imports: [CqrsModule],
   controllers: [RegistrationController],
   providers: [
+    UserRegistrationService,
     UserRepository,
     ...CommandHandlers,
     ...EventHandlers,
@@ -385,20 +387,47 @@ registration.controller.ts
 @Controller('registration')
 export class RegistrationController {
   constructor(
-    private readonly commandBus: CommandBus, // Consumes commands
-    private readonly queryBus: QueryBus, // Consumes queries
+    private userRegistrationService: UserRegistrationService
   ) {}
 
   @Post('/signup')
   async createNewUser(@Body() dto: NewUserDto) {
-    return this.commandBus.execute(new KillDragonCommand(dto.userName, dto.userEmail, dto.userPassword));
+    return this.userRegistrationService.createUser(dto);
   }
 
-  @Get()
-  async findUserByEmail(): Promise<User> {
-    return this.queryBus.execute(new GetUserByEmailQuery());
+  @Get('/user/:email')
+  async findUserByEmail(@Param('email') email: string): Promise<User> {
+    return this.userRegistrationService.getUserByEmail(email);
   }
 }
+```
+
+This is the service layer which will fire the commands and queries to the handlers.
+```typescript
+/*
+user-registration.service.ts
+*/
+
+@Injectable()
+export class UserRegistration {
+  constructor(
+     private readonly commandBus: CommandBus,
+     private readonly queryBus: queryBus
+   ) {}
+
+  async createUser(dto: NewUserDto) {
+    return this.commandBus.execute(
+      new CreateUserCommand(dto.userName, dto.userEmail, dto.userPassword)
+    );
+  }
+
+  async getUserByEmail(email: string) {
+    return this.queryBus.execute(
+      new GetUserByEmailQuery(email)
+    );
+  }
+}
+
 ```
 
 ### File Structure
