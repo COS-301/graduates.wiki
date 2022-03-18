@@ -1,4 +1,8 @@
 # Documentation
+
+
+The above mentioned team will create a system where it is possible to check if the user attempting to make API call has the correct permissions, this call should be done before an API call is made, further will be discussed in the next meeting.
+
 # Meeting Minutes
 ## 15th March 2022
 - Michael du Plessis will be the head API engineer.
