@@ -1,3 +1,5 @@
+# Design
+
 # Standards
 
 Document revision: 1.1
@@ -244,6 +246,3 @@ All relation aliases should be descriptive and prefixed with the relation they o
 
 
 ### 5.1 Formatting conventions
-
-
-# Design
