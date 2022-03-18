@@ -59,21 +59,21 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Liam Burgess
 
-    * Business Analyst – 
+    * Business Analyst – Malcom Dzimati
 
-    * API Engineer – 
+    * API Engineer – Arul Agrawal
 
-    * Data Engineer – 
+    * Data Engineer – Phadimane Lerefolo
 
-    * Designer – 
+    * Designer – Risenga Sono
 
-    * Developer Operations – 
+    * Developer Operations – Arul Agrawal
 
-    * Service Engineer – 
+    * Service Engineer – Farai Chivunga
 
-    * Tester – 
+    * Tester – Dylan Pietersen
 
-    * UI Engineer – 
+    * UI Engineer – Michael Du Plessis
 
 * C#
 
