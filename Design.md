@@ -33,6 +33,18 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
 ![Cards](https://user-images.githubusercontent.com/100847114/158440363-a5781e05-b701-4638-8aee-4581f25e6f72.png)
 ![Colours](https://user-images.githubusercontent.com/100847114/158440369-494ed1ae-6396-4e5f-a289-c0bceb2462ac.png)
 
+**Final Version 1.0:**
+
+**Final Version 1.0 Original Document:**
+
+**Final Version 1.0 Wireframes:**
+
+**Final Version 2.0:**
+
+**Final Version 2.0 Original Document:**
+
+**Final Version 2.0 Wireframes:**
+
 
 ## 2. Login 
 
