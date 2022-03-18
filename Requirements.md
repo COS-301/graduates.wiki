@@ -555,8 +555,10 @@ The 1.0 version release will be focused on implementing the UI and basic infrast
         * NFR1 : (Scalability) The information which can be requested can grow as new information sources are made available on profile
         * NFR2 : (Usability) The interface to make such requests should be simple and responsive with 
 acknowledgements of such requests
-        *  Constraints:
-    * Acceptance Criteria:
+        *  Constraints: The system only allows request for access on CV, Academic Record and... for the system at release. The system requires to follow a color and UI scheme defined by the UI kit team.
+    * Acceptance Criteria: 
+       1. The company can request for access on specific information and this information is reflected in the database.
+       2. The fields requested for access are reflected upon viewing the student's profile again. 
 
 
 
