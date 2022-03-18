@@ -33,21 +33,6 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
 ![Cards](https://user-images.githubusercontent.com/100847114/158440363-a5781e05-b701-4638-8aee-4581f25e6f72.png)
 ![Colours](https://user-images.githubusercontent.com/100847114/158440369-494ed1ae-6396-4e5f-a289-c0bceb2462ac.png)
 
-**Final Version 1.0:**
-This version of the final UI Kit design was developed from the first draft, revisions were done after a meeting with the rest of the designers to eliminate more than one design for components to have a concrete base for the design
-
-**Final Version 1.0 Original Document:**
-https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sharing
-
-**Final Version 1.0 Wireframes:**
-
-**Final Version 2.0:**
-
-**Final Version 2.0 Original Document:** 
-https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sharing
-
-**Final Version 2.0 Wireframes:**
-
 
 ## 2. Login 
 
@@ -168,19 +153,28 @@ Aryan Ramnand
 ### Documentation:
 **Wireframes**
 
-1. 
+**overall screen interactions**
+
+![flowofscreens](https://user-images.githubusercontent.com/77021097/159014372-2a6d9339-54a2-4d8c-8957-186835c6411f.png)
+
+**1.Splash screen.** The splash screen transitions to the login screen after some delay.
+
 ![splay](https://user-images.githubusercontent.com/77021097/158670124-2d180edd-88fa-428a-8348-c4ab94721c6d.png)
 
-2.
+**2.Login page.** The login page leads to the company explore after a successful login. The login functionality is implemented by another feature group.
+
 ![log](https://user-images.githubusercontent.com/77021097/158670476-5a361ec3-1914-46b0-9057-283e334c0572.png)
 
-3.
+**3.Company Explore.** The Company explore will serve as a landing page in the student interface. on the right swipe/drag, it will transition to the Student Profile page and alternatively, on the left swipe/drag, it will lead to the student profile. 
+
 ![com](https://user-images.githubusercontent.com/77021097/158670614-aaf4fc02-ebf6-4c27-afb7-0a2fafa2949b.png)
 
-4.
+**4.Student Profile.** The Student Profile has all the students' details. The student profile functionality is implemented by another feature group.
+
 ![stdprof](https://user-images.githubusercontent.com/77021097/158670749-770710c3-1510-44e4-a57c-77ecb17f9575.png)
 
-5.
+**5.Student Explore.** The Student Explore will have various student cards with the students' information on them.The student explore functionality is implemented by another feature group.
+
 ![stdex](https://user-images.githubusercontent.com/77021097/158670822-21b0dbce-ea6e-47b4-8c3f-1b761c0bfb4f.png)
 
 **Mockups:**
@@ -196,14 +190,6 @@ Aryan Ramnand
 ![image](https://user-images.githubusercontent.com/93663669/158793246-d5799c38-dbbf-4939-a05b-b153a809b4bc.png)
 
     **Mockups**
-![Create User](https://user-images.githubusercontent.com/93663669/159024552-889de423-7d31-40c5-b0d1-e10d701f28a2.png)
-![User-A](https://user-images.githubusercontent.com/93663669/159024625-bf8e1a21-16be-4220-be35-d7c113d3611a.png)
-![User-B](https://user-images.githubusercontent.com/93663669/159024667-67c256fe-6698-405a-ab9b-6d08908c998d.png)
-![Story](https://user-images.githubusercontent.com/93663669/159024735-e26f85c1-321a-45cd-b8f0-8385ccfa91ab.png)
-![Roles](https://user-images.githubusercontent.com/93663669/159024788-8173ba5c-a637-446f-baab-330dbe4a2c8c.png)
-![Blogs](https://user-images.githubusercontent.com/93663669/159024820-aaf27877-dc55-486c-942e-7956b17d3238.png)
-![Shorts](https://user-images.githubusercontent.com/93663669/159024874-87840e32-2b40-417c-9d53-efa9906e3b3f.png)
-
 **contributor**
 Tariq Carrim 
 
