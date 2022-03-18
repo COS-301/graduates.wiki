@@ -34,14 +34,17 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
 ![Colours](https://user-images.githubusercontent.com/100847114/158440369-494ed1ae-6396-4e5f-a289-c0bceb2462ac.png)
 
 **Final Version 1.0:**
+This version of the final UI Kit design was developed from the first draft, revisions were done after a meeting with the rest of the designers to eliminate more than one design for components to have a concrete base for the design
 
 **Final Version 1.0 Original Document:**
+https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sharing
 
 **Final Version 1.0 Wireframes:**
 
 **Final Version 2.0:**
 
-**Final Version 2.0 Original Document:**
+**Final Version 2.0 Original Document:** 
+https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sharing
 
 **Final Version 2.0 Wireframes:**
 
