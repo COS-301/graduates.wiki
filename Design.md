@@ -98,8 +98,10 @@ Dylan Pietersen
 ## 8. Students explore
 
 ### Overview:
+The Student Explore page will serve as a platform to find potential future employees, or in the case of a student, to find potential business partners.  Based on the signed in user's tags (interests and/or achievements), relevant students profiles will be shown in a brief summary (card) format, detailing important information about the student.  This will aid Companies/Students in their recruitment process by helping them discover and contact graduates that suit their exact business needs.
 ### Documentation:
-    **Wireframes**
+**Wireframes**
+![COS 301 Student Explore](https://user-images.githubusercontent.com/75583949/159012208-f8f30572-5485-42bd-9fbb-ca34e87675ef.png)
     **Mockups** 
 **contributor** 
 
