@@ -76,26 +76,31 @@ Note for team, it is important we enforce this structure well, and also maybe co
 │                       ├── api-shell-feature.module.ts // Used to export feature libraries, which will be accessed by files in the apps folder
 │       ├── example-section // Section within the application ex. Registration which encapsulated both Login and Signup Features
 │           ├── api 
-│               ├── feature-related-to-section
-│                   ├── src
-│                       ├── lib
-│                           ├── feature-name.spec.ts // Feature related testing
-│                           ├── feature-name.controller.ts // Feature related API endpoints go here
-│                           ├── feature-name.module.ts // Used to import controller and export library
-│               ├── shared // For libraries that might be reused by other developers (can go on any level that you feel makes sense)
+│               ├── feature-name
+│                   ├── api
+│                       ├── feature
+│                           ├── src
+│                               ├── lib
+│                                   ├── feature-name.spec.ts // Feature related testing
+│                                   ├── feature-name.controller.ts // Feature related API endpoints go here
+│                                   ├── feature-name.module.ts // Used to import controller and export library
+│                       ├── shared // For libraries that might be reused by other developers (can go on any level that you feel makes sense)
 │           ├── repository // Repositories for database data 
-│               ├── data-access-for-feature-related-to-section
+│               ├── data-access
 │                   ├── src
 │                       ├── lib
 │                           ├── data-access.spec.ts // Data access related testing
 │                           ├── data-access.ts // Data access logic goes here
 │               ├── shared // For libraries that might be reused by other developers
 │           ├── services // Responsible for data access and retrieval, also responsible for business logic 
-│               ├── service-for-feature-related-to-section
+│               ├── feature
 │                   ├── src
-│                       ├── lib
-│                           ├── service-feature.spec.ts // Service related testing
-│                           ├── service-feature.ts // Service logic goes here
+│                       ├── lib // Service Architecture File Structure Section
+│                           ├── commands
+│                           ├── queries
+│                           ├── events
+│                           ├── models
+│                           ├── interfaces
 │               ├── shared // For libraries that might be reused by other developers
 │   ├── client
 │       ├── section-within-application
@@ -111,7 +116,7 @@ Note for team, it is important we enforce this structure well, and also maybe co
 ```
 
 ### Working in Shared Directories
-Shared libraries should contain who owns that code. It is the owners of the code's responsibility to maintain and make their service available under the shared libs for others to make use of it.  
+Shared libraries should contain who owns that code. It is the owners of the code's responsibility to maintain and make their service available under the shared libs for others to make use of it. 
 
 ### Prisma
 The Prisma folder will be responsible for the configurations and structure relating to the database. It contains the relevant database schemas.
@@ -397,6 +402,23 @@ export class RegistrationController {
 ```
 
 ### File Structure
+Each service layer file will have three directories for each of the CQRS pattern participants.
+
+```
+├── lib
+│   ├── commands
+│       ├── handlers // Contains the command handlers
+│       ├── impl // Contains the command objects 
+│   ├── queries
+│       ├── handlers // Contains the query handlers
+│       ├── impl // Contains the query objects 
+│   ├── events 
+│       ├── handlers // Contains the event handlers
+│       ├── impl // Contains the event objects 
+│   ├── models // Used for events, will inherit from the Aggregate Root class
+│   ├── interfaces // Contains DTO entities if necessary 
+```
+These services will then be called by the controller layer, the controller layer will directly interact with the commands and queries which will then be executed by the api endpoint function.
 
 ## Data Architecture
 
