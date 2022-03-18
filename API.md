@@ -1,10 +1,10 @@
 # Documentation
 
-# Meeting with PHP team 2022-03-17
+# Meeting Minutes
+0787543402 Meeting with PHP team 2022-03-17
 The above mentioned team will create a system where it is possible to check if the user attempting to make API call has the correct permissions, this call should be done before an API call is made, further will be discussed in the next meeting.
 
-# Meeting Minutes
-## 15th March 2022
+## General Meeting 2022-03-15
 - Michael du Plessis will be the head API engineer.
 - The head Data engineer (Kaylee Posthumus) requested a meeting with the head API engineer (Micheal du Plessis).
 - We need to communicate with the data engineers on what data they need.
