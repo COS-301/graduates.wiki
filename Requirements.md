@@ -319,10 +319,10 @@ Essentially the UI Kit will provide a set of files that contain critical UI comp
         * FR9: Administrators should be provided with an interface to perform all of the aforementioned actions.
  
     * Non-functional requirements:
-        * N-FR1: 
-        * N-FR2: 
-        * N-FR3: 
-        * N-FR4: 
+        * N-FR1: Availability - The administrative interface/console must be accessible at any time to an administrative user.
+        * N-FR2: Usability - The console must also allow for simple creation/suspension/approval of user accounts.
+        * N-FR3: Scalability - The console must able to register/create large groups of user accounts (i.e., a new year of COS students)
+        * N-FR4: Performance - Administrative and user accounts should be created/suspended within a reasonable timeframe. Administrative accounts must be able to immediately archive content on the website.
 
 * Storage (for file uploads, organization etc):
     * Project Manager: Zoe Liebenberg
