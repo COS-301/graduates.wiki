@@ -224,11 +224,37 @@ Tariq Carrim
 
 ## 15. Storage
 
-### Overview:
+### Overview: The Storage page displays the files that has been uploaded by the student or that needs to be uploaded, this page allows the student to upload, download and delete files.
 ### Documentation:
     **Wireframes**
+This is the page the user will see on the user's first attempt to upload a file, it shows the list of files that needs to be uploaded
+![image](https://user-images.githubusercontent.com/85843032/159138979-ee5d1b9b-19a4-4253-b67e-ce279987f5d5.png)
+
+Clicking on any of the list of options in the picture above will lead the user to this view, the user either choose the file they want to upload or choose to cancel the whole process
+![image](https://user-images.githubusercontent.com/85843032/159139043-02632c98-f7bf-430f-a6c2-06f37a4c5f63.png)
+
+Clicking on the choose file button will allow the user to select the file, if the file selected is within the constraint we have put in place, it will either lead to :
+
+1 - this page that shows the status as being safe to upload and also still give the user an option to choose a file just in case the user has a doubt of the file selected, also an upload button to confirm the whole process and a cancel button to stop the whole process
+![image](https://user-images.githubusercontent.com/85843032/159139143-c58ae0de-e938-481c-a42c-37fc06b95ea2.png)
+
+or 
+
+2 - this page that shows the status as being an invalid file with reasons being the file isn't a pdf, txt or zip file and also still give the user an option to choose another file, also a greyed out upload button and a cancel button to stop the whole process
+![image](https://user-images.githubusercontent.com/85843032/159139242-884ecf2d-4b8a-46cb-bf8a-094820f62771.png)
+
+Clicking on the upload button will show the file is being uploaded as shown below
+![image](https://user-images.githubusercontent.com/85843032/159139270-262eb5a7-d616-4fae-a4bc-c21551a0da99.png)
+
+Once the file is done uploading, a status message will be given to show that the file has been successfully uploaded as shown below
+![image](https://user-images.githubusercontent.com/85843032/159139291-6f293e0d-e12f-43d1-a312-33fce93f5eee.png)
+
+The user will be redirected to this page upon completion of the whole process as shown below 
+![image](https://user-images.githubusercontent.com/85843032/159139332-c02c0393-469b-4d06-ac1a-984e5be1476f.png)
+
     **Mockups**
 **contributor** 
+GO (Olumayowa) Shoderu
 
 ## 16. Hosting
 
