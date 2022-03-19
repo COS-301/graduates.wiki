@@ -7,7 +7,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Business Analyst – Stefan van Schoor
 
-    * API Engineer – Dylan Ku
+    * API Engineer – Dylan(Chen-Huan) Ku
 
     * Data Engineer – Grant Bursnall
 
