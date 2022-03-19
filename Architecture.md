@@ -638,7 +638,7 @@ Rep_scouted (a table that shows the information of each student that the Company
 -	surname
 -	contact
 ```
-#### Notifications
+##### Notifications
 Notification functionality for the Graduates Portal will require a Database Representation to function as intended. Such representation can be seen below:
 
 ```
