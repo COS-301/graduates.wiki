@@ -118,6 +118,7 @@ This includes:
             - Qualifications
             - Interests
             - Employment Preference 
+            - Employment Status 
             - COS 301 Project
 
     * Functional requirements:
@@ -127,6 +128,7 @@ This includes:
         * FR4: Student Profile page must have bio that details the Student
         * FR5: Student Profile page must have the ability for a Student to update/change any applicable information on the page.
         * FR6: Student Profile page must be publicly accessible by other Students and Companies.
+        * FR7: Student Profile page must have addable tags such that users and companies can identify the Student's interests (including employment status).
 
     * Non-functional requirements:
         * NFR1: Student Profile page should allow students to add any personal interests and abilities.
