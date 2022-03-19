@@ -91,8 +91,13 @@ Dylan Pietersen ([@dylan2894](https://github.com/dylan2894))
 ### Overview:
 ### Documentation: 
     **Wireframes**
+Primary page:
+![Company Profile](https://user-images.githubusercontent.com/93655532/159127893-ee1225a3-a61d-4056-a7dc-52fabb251581.png)
+Page when editing:
+![Company Profile (Editing)](https://user-images.githubusercontent.com/93655532/159127942-d34d6465-b8d5-43d1-93d6-7c1bb01fe800.png)
     **Mockups**
-**contributor** 
+**contributor**
+Steven Schormann ([@Steven-Schormann](https://github.com/Steven-Schormann))
 
 ## 7. Company rep profiles
 
