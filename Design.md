@@ -100,6 +100,7 @@ Page when editing:
 **Mockups:**
 
 **contributor: **
+
 Steven Schormann ([@Steven-Schormann](https://github.com/Steven-Schormann))
 
 ## 7. Company rep profiles
