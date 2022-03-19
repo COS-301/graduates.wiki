@@ -76,7 +76,7 @@ A student profile will have links to download their Academic Record, Transcript,
 **Mockups**
 
 **Contributor:**
-Dylan Pietersen (@dylan2894)
+Dylan Pietersen ([@dylan2894](https://github.com/dylan2894))
 
 ## 5. Student profiles
 
