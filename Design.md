@@ -70,10 +70,8 @@ A student profile will have links to download their Academic Record, Transcript,
 ### Documentation: 
 **Wireframes**
 
-![RFA Wireframe v3](htt
-![Student Profile + RFA Wireframe v3](https://user-images.githubusercontent.com/61905387/159131099-aae786f1-8128-4818-9e3f-8296a8a24d6c.png)
-ps://user-images.githubusercontent.com/61905387/159131093-555f9de6-ec5b-486e-ba79-bfd8838da2a6.png)
-
+![RFA Wireframe v3](https://user-images.githubusercontent.com/61905387/159131246-910dd164-de36-4da4-ba5c-4494eeb54bd3.png)
+![Student Profile + RFA Wireframe v3](https://user-images.githubusercontent.com/61905387/159131250-d22ece33-856e-4270-9aad-6108685cfca7.png)
 
 **Mockups**
 
