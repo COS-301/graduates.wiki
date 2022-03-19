@@ -94,10 +94,10 @@ The company profile is the place for companies to showcase themselves to prospec
 **Wireframes:**
 
 Primary page:
-![Company Profile](https://user-images.githubusercontent.com/93655532/159129533-6d155261-df83-48f5-a58e-c93190760213.png)
+![Company Profile Wireframe](https://user-images.githubusercontent.com/93655532/159130017-b2ead008-07d6-460a-897f-15081562e5a2.png)
 
 Page when editing:
-![Company Profile (Editing)](https://user-images.githubusercontent.com/93655532/159129568-77b9c135-7210-400f-8747-d72a3e2d702f.png)
+![Company Profile(Editing) Wireframe](https://user-images.githubusercontent.com/93655532/159130024-6f23f5a5-f1f0-4efa-bd71-0691c09759a3.png)
 
 **Mockups:**
 
