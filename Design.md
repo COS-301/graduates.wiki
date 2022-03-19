@@ -121,8 +121,11 @@ The Student Explore page will serve as a platform to find potential future emplo
 ![Blog](https://user-images.githubusercontent.com/93917949/158788293-c8c3a150-8077-49cb-a63e-28cc78452aa5.png)
 
     **Mockups**
+[Mockups (1).pdf](https://github.com/COS-301/graduates/files/8309218/Mockups.1.pdf)
+
+
 **contributor** 
-Mumtaz Malik
+Mumtaz Malik (@MumtazMalik01)
 
 ## 11. Stories (reels page)
 
