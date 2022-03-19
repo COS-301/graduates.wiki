@@ -476,8 +476,9 @@ CREATE UNIQUE INDEX “User_email_key” ON “User”(“email”);
 ```
 #### Users of the system
 Students will not be the only users of the graduate’s portal, therefore, provisions in the database need to be made for all users, these different users include:
-```
+
 ##### Users:
+```
 ADMIN
 STUDENT
 COMPANY
@@ -485,8 +486,9 @@ COMPANY
 
 #### User Permissions
 All the permissions for the system should not be accessible by all users, hence why permissions are required for each user. The different permissions that each type of user has access to is outlined below:
-```
+
 ##### ADMIN Permissions:
+```
 -	ADD_USER: to add a new user to the database.
 -	ADD_USER_COMPANY_USER: to be able to add users which are part of a company to the database.
 
@@ -522,8 +524,9 @@ All the permissions for the system should not be accessible by all users, hence 
 -	VIEW _PERMISSIONS_VIEW: to view the permission to view anything of a user.
 -	VIEW _PERMISSION_REMOVE: to view the permission to remove anything of a user.
 -	VIEW _PERMISSION_$PERMISSION$: to view the permission - $PERMISSION$ - of a user.
-
+```
 ##### STUDENT Permissions:
+```
 -	EDIT_PROFILE_USER: to edit a student’s own profile.
 -	REMOVE_PROFILE_USER: to remove a student’s own profile.
 
@@ -536,8 +539,9 @@ All the permissions for the system should not be accessible by all users, hence 
 -	VIEWED_BY_STORY_USER: to see who viewed a student’s own story. 
 
 -	VIEW_STORY_COMPANY: to view the stories of companies.
-
+```
 ##### COMPANY Permissions:
+```
 -	EDIT_PROFILE_COMPANY: to edit a company’s own profile.
 -	EDIT_PROFILE_COMPANY_USERS: to edit the users’ profiles that fall under the company.
 
@@ -563,6 +567,106 @@ All the permissions for the system should not be accessible by all users, hence 
 
 -	VIEW_STORY_STUDENT: to view the stories of students.
 -	VIEW_STORY_COMPANY_USERS: to view the stories of users that fall under the company.
+```
+
+#### User Profiles
+Since each user will have their own profile, it makes sense to create a database entry for each user’s profile information. The type of user and their respective profile information that will be depicted in the database representation is as shown below:
+
+##### Student Profile
+```
+User (the table that holds the ID of each registered user in the system)
+-	ID (Primary key, the ID of each user, used to differentiate each user)
+-	user_token (a token for each user which is used for the authentication of new users)
+-	user_token_expiration (the expiration time for the user_token)
+
+student_profile (the table that holds the student’s information)
+-	u_num (Primary Key of the user’s number in the database)
+-	UserID (Foreign Key of ID in the ‘User’ table, used to differentiate each student)
+-	profile_picture (A headshot of the student)
+-	first_name
+-	last_name
+-	dob (The date of birth of the student)
+-	cellphone_number
+-	bio (A short paragraph that the user can use to describe themselves and/or any accomplishments they may like to highlight)
+-	notable_achievements (Foreign Key of the achievement in the ‘achievements’ table -expanded below- to show the achievements of the student)
+-	story (Foreign Key of story_ID in the ‘story’ table -expanded below-, to link the student to any stories they may post)
+
+achievements (the table that holds the information of each students’ achievements)
+-	achievement_name (Primary Key, the title of the student’s achievement – e.g., Degrees achieved)
+-	achiever_ID (Primary Key, the ID linking the student to the achievement)
+-	description (a short description of the student’s achievement)
+
+story (the table that holds the information and metadata of the stories posted by users)
+-	story_ID (Primary Key, an ID used to differentiate each story)
+-	user_id (Foreign Key of User_ID in ‘student_profile’)
+-	media (the story itself)
+-	tags (tags for the story)
+-	reported (a flag to determine if the story is flagged or not)
+-	rep_reason (the reason given if the story has been flagged)
+-	timestamp
+```
+
+##### Company Representative Profiles
+```
+Company_Reps (the table that holds the company representative’s information)
+-	rep_id (Primary Key, an ID used to differentiate each unique representative)
+-	company_id (Foreign Key, an ID used to link the representative to the company in which they are a part of)
+-	name (the name of the representative)
+-	surname
+-	contact (a cellphone_number)
+-	company (the name of the company which the representative works for)
+
+Company (the table that holds the information of the various companies)
+-	company_id (Primary Key to differentiate the different companies)
+-	company_name
+-	company_bio (a short description of the company)
+-	company_logo
+-	company_website (a website for the company)
+-	company_office_location (the location of the company’s head office)
+-	company_contact_details
+-	company_filter (allows students to filter the company into categories – e.g., industry)
+-	company_signed_up (the date on which the company signed up for the portal)
+
+Reps_Accounts (the table that holds the login details of each Company Representative)
+-	rep_id (Foreign Key of rep_id in ‘Company_Reps’)
+-	username
+-	password (hashed for security)
+-	
+Rep_scouted (a table that shows the information of each student that the Company Representative has scouted)
+-	student_id (Foreign Key of User_ID in ‘student_profile’)
+-	name
+-	surname
+-	contact
+```
+#### Notifications
+Notification functionality for the Graduates Portal will require a Database Representation to function as intended. Such representation can be seen below:
+
+```
+notifications (the table that holds the information about the notifications)
+-	notification_id (Primary Key, used to differentiate each unique notification)
+-	user_id (Foreign Key, used to show which user to send the notification to)
+-	type_id (Foreign Key used to select what type of notification it is)
+-	notification_type (the type of notification to be sent)
+-	seen (a flag to determine if the user has viewed the notification or not)
+
+request_notification (the table for requests – when the company requests a student’s documentation)
+-	request_id (Primary Key, used to differentiate all the unique request notifications)
+-	sender_id (Foreign Key, used to determine which Company has sent the request)
+-	request_type (determines which documentation the company wishes to see)
+
+validation_notification (the table for validations – when user signs up and needs to validate their credentials)
+-	validation_id (Primary Key, used to differentiate the unique validation notification)
+-	valid (a flag to determine if the user has completed the validation)
+
+upload_notification (the table for upload notifications – when a student adds something to their profile, the student should receive confirmation that the upload was successful, and any interested companies should be verified)
+-	upload_id (Primary Key, to differentiate each unique upload notification)
+-	uploaded (a flag to determine if all the intended parties have received the notification)
+
+post_notification (a table for all post notifications – when a company or user posts a blog post, all interested parties must be notified)
+-	post_notification_id (Primary Key, to differentiate each post notification)
+-	origin_user_id (Foreign Key, an ID which links the post to the origin user)
+-	post_id (Foreign Key, an ID which links the post notification to the actual post)
+-	content (the content of the post to be included in the post)
 ```
 
 ## API Architecture
