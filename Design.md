@@ -64,12 +64,18 @@ Reece Stephenson ([@ricecakesreece](https://github.com/ricecakesreece))
 ## 4. Request For Access
 
 ### Overview:
-A student profile will have links to download their CV, Academic Record and a link to their Capstone Project Github. The links will indicate the status (on the right of each link) of whether the company representative has access to the resource. The status for each resource can be "Private", "Requested" or "Available". The statuses will have appropriate accompanying icons. When a resource becomes "Available", the resource name (i.e. My CV) will become an active link.
+
+A student profile will have links to download their CV, Academic Record, and a link to their Capstone Project Github. The links will indicate the status (on the right of each link) of whether the company representative has access to the resource. The status for each resource can be "Private", "Requested" or "Available". The statuses will have appropriate accompanying icons. When a resource becomes "Available", a download icon will appear to the right of the resource name which can be clicked on to download the corresponding resource.
+
 ### Documentation: 
     **Wireframes**
+![RFA Wireframe v2](https://user-images.githubusercontent.com/61905387/159124473-7f95b6aa-d952-4b98-9302-d892ce2e4feb.PNG)
+![Student Profile + RFA Wireframe v2](https://user-images.githubusercontent.com/61905387/159124478-66eef64b-4662-4cd6-bba7-db144633cd70.png)
+
     **Mockups**
+
 **Contributor:**
-Dylan Pietersen 
+Dylan Pietersen (@dylan2894)
 
 ## 5. Student profiles
 
