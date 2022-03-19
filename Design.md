@@ -89,6 +89,7 @@ Dylan Pietersen ([@dylan2894](https://github.com/dylan2894))
 ## 6. Company profiles
 
 ### Overview:
+The company profile is the place for companies to showcase themselves to prospective students looking for work. The design of the company profile page attempts to show what information will be present on the page(as decided by our Business Analyst) as well as how this information will be formatted. As you can see below there are 2 outlines of the design for the company profile. The first of these designs is what any user will see once they have clicked on a company profile to view. The second design is an outline of what the company profile will look like as it is being edited by an authorized company representative, this design includes rough versions of pop up menus that might need to be incorporated in order to allow for all data elements to be editable.
 ### Documentation: 
 **Wireframes:**
 
