@@ -466,30 +466,26 @@ Document delivery process and manage the environments (development, QA and stagi
         * NFR1: (Usability) The implemented system needs to give users an adequate description of any issues experienced through integration to ease the 
           correction process.
 
-* Graduates Update/Integration of Stories Feature  
+* Blog
     * Project Manager: Estian Nel
     * Featured Group: The Radions
     * Description:
-        * This will be a "reel-like" feature where graduates can upload stories/images that other users can view.
-The user will have a space on their profile to add/remove stories/images that they want to share on the site.
+        * The blog will be a page that the University administrates that will contain information about the graduates, such as articles, information about the capstone project, demo day, marketing material etc. 
 
     * Functional requirements:
-        * FR1: Privacy settings - users should be able to choose who can and cannot see their story (employers or friends).
+        * FR1: Only admin can post and edit blogs. Must be viewable to anyone.
         * FR2: There should be an option to upload either a visual (pictures and videos) or textual story (with formatting-font, size, colour, bold, 
                italics etc.). Also allow links to websites.
-        * FR3: Coloured circle (green)  around user profile picture to show that they have uploaded a new story (like whatsapp and instagram)
-        * FR4: Story must be accessible through profile (like instagram) and there can also be a seperate stories page on the socials page (like 
-               whatsapp)
-        * FR5: Users can select a time limit, or choose no time limit for a more long term story–the user will have to manually remove it.  Option to add 
-               and remove story on user profile and on stories page.
-        * FR6: Stories can be saved - memories/highlights // FOR SPRINT 2 
+        * FR3: Blog will have its own page on the website, with a seperate page for admin (UP staff only) and one for viewing (general users).
+        * FR4: The users should be able to comment and react to blogs. Previous blog posts should be viewable. 
 
     * Non-functional requirements:
-        * NFR1: If you click on the user’s profile picture when there is a green circle around it, it must take you directly to the user's story.
-        * NFR2: Once you view the story, the circle must disappear or change to grey (like instagram), to show that it was watched. The story can be 
-                rewatched.
-        * NFR3: On the stories page - stories must be sorted starting with the most recently uploaded. Watched stories will move to the bottom. (like 
-                whatsapp)
+        * NFR1: When UP staff log in, they can access the blog page as admins and edit it and delete comments too. General users will not have access to this, they can only view the blog page.
+        * NFR2: Blogs can be sorted starting with the most recently uploaded. Scroll to see previous blog posts.
+        * NFR3: A user should be able to see when another blog was last posted more specifically the time and date.
+
+    * Acceptance Criteria:
+          - The general users must be able to easily navigate the page and read the blogs. The administrative staff that manage the blog must be able to easily upload blogs with various media content, as well as remove it if necessary.
 
 * Mobile
     * Project Manager: Andrey Omeltchenko
