@@ -227,3 +227,16 @@ Tariq Carrim
     **Wireframes**
     **Mockups**
 **contributor** 
+
+## 16. Hosting
+
+### Overview:
+The status page displays what is being hosted, version number, health check and version Api. Also shows what services are active  in a specific environment.
+### Documentation:
+    **Wireframes**
+![Hosting page1](https://user-images.githubusercontent.com/93927619/159130464-010dfa73-e64e-4c3f-bf2f-9455ee40de0f.png)
+    **Mockups**
+**contributor**
+Musa Mabasa
+
+
