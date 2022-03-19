@@ -105,6 +105,12 @@ Welcome to the Requirements Wiki!
         * NFR1
         * NFR2
         * NFR3
+    * User Roles
+        * User
+        * Student
+        * COMPANY
+        * ADMIN
+        * SUSPENDED
 
 * Student Profiles (Domain: Students):
     * Project Manager: Adir Miller
