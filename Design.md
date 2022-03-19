@@ -75,7 +75,7 @@ A student profile will have links to download their Academic Record, Transcript,
 
 **Mockups**
 
-**Contributor:**
+**Contributor: **
 Dylan Pietersen ([@dylan2894](https://github.com/dylan2894))
 
 ## 5. Student profiles
@@ -96,7 +96,8 @@ Primary page:
 Page when editing:
 ![Company Profile (Editing)](https://user-images.githubusercontent.com/93655532/159127942-d34d6465-b8d5-43d1-93d6-7c1bb01fe800.png)
     **Mockups**
-**contributor**
+
+**contributor: **
 Steven Schormann ([@Steven-Schormann](https://github.com/Steven-Schormann))
 
 ## 7. Company rep profiles
