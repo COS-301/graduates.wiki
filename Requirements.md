@@ -339,11 +339,16 @@ Essentially the UI Kit will provide a set of files that contain critical UI comp
     * Project Manager: Zoe Liebenberg
     * Featured Group: Fortran
     * Description:
-        * The user and web application will both need storage both locally and externally. Locally that would be the session storage and the latter would be server storage. These would be the two main storage functionalities that the web application would need to have to ensure good data capturing and file storage. Furthermore these storage functions should be able to store different types of data such as JPEG , PDF , TEXT , JSON and many types of data. While giving users the ability to upload , download, append and remove data and files uploaded to the web application.
+        * The user and web application will need storage both locally and externally. Locally that would be the session storage and the latter would be 
+          server storage. These would be the two main storage functionalities that the web application would need to have to ensure good data capturing 
+          and file storage. Furthermore, these storage functions should be able to store different types of data such as JPEG, PDF, TEXT, JSON, and any 
+          other types of data. However, the user will only be able to choose from a limited number of file types. While giving users the ability to 
+          upload, download, append and remove data and files uploaded to the web application.
 
     * Functional requirements:
-        * Interface - System must be able to provide a user-friendly interface for the user to upload their files. This includes a "file upload" button 
-          as well as a brief menu to choose the type of data file.
+        * 1.	Interface - System must be able to provide a user-friendly interface for the user to upload their files. This includes a "file upload" 
+                button as well as a brief menu to upload a file. If the incorrect file was uploaded, the user will be prompted to upload the correct 
+                file type.
         * Storage - System shall store all the users files on a database ,namely Firebase or PostgreSQL.
         * Data Retrieval - The respective Companies wishing to view the Undergraduate's documents shall have access to the files and can download them 
           easily.
