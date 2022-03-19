@@ -252,7 +252,21 @@ Once the file is done uploading, a status message will be given to show that the
 The user will be redirected to this page upon completion of the whole process as shown below 
 ![image](https://user-images.githubusercontent.com/85843032/159142177-9bc924f6-5bd1-4465-92c1-31b0376946f5.png)
 
+Here is the link to the [Wireframes](https://www.figma.com/file/zs2o9pIHvW0vjsaflh3dKl/Wireframe?node-id=104%3A2)
+
     **Mockups**
+Here are the Mockups
+![image](https://user-images.githubusercontent.com/85843032/159142270-96892493-818e-48e5-aeb5-4608a3dc29b8.png)
+![image](https://user-images.githubusercontent.com/85843032/159142274-75fe71e8-af42-4608-900c-f37e97187b28.png)
+![image](https://user-images.githubusercontent.com/85843032/159142275-4e247dc0-6a90-43ea-aed4-3365acc0d3d6.png)
+![image](https://user-images.githubusercontent.com/85843032/159142279-5439a5c5-d1d6-4219-ae57-ab30c6156611.png)
+![image](https://user-images.githubusercontent.com/85843032/159142281-2111c2cb-9d37-442e-b771-60ff1986b7a6.png)
+![image](https://user-images.githubusercontent.com/85843032/159142284-0f3b8b91-b6a2-4e49-a9f3-ba21217270a0.png)
+![image](https://user-images.githubusercontent.com/85843032/159142288-d0f6ca01-6b66-4ce1-b908-e9dbb771a0df.png)
+
+Here is the link to the [Mockups](https://www.figma.com/file/CV8NdCVQ3qRRASdhacoHIg/MockUp?node-id=8%3A873)
+
+
 **contributor** 
 GO (Olumayowa) Shoderu
 
