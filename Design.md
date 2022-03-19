@@ -65,7 +65,7 @@ Reece Stephenson ([@ricecakesreece](https://github.com/ricecakesreece))
 
 ### Overview:
 
-A student profile will have links to download their Academic Record, Transcript, CV, Certificates, and a link to their Capstone Project Github. The links will indicate the status (on the right of each link) of whether the company representative has access to the resource. The status for each resource can be "Private", "Requested" or "Available". The statuses will have appropriate accompanying icons. When a resource becomes "Available", a download icon will appear to the right of the resource name which can be clicked on to download the corresponding resource.
+A student profile will have buttons to download their Academic Record, Transcript, CV, Certificates, and a link to their Capstone Project Github. The buttons will indicate the status (inside each corresponding button) of whether the company representative has access to the resource. The status for each resource can be "Request Access", "Pending" or "Download". The statuses will have appropriate accompanying icons. When a resource becomes available, the button text will say "Download" and the company representative (user) will be able to download the requested resource.
 
 ### Documentation: 
 **Wireframes**
