@@ -77,7 +77,7 @@ ps://user-images.githubusercontent.com/61905387/159131093-555f9de6-ec5b-486e-ba7
 
 **Mockups**
 
-
+![RFA Mockup Final](https://user-images.githubusercontent.com/61905387/159131215-7dc9f648-036e-4aef-806c-0fc792b88695.PNG)
 
 **Contributor: **
 Dylan Pietersen ([@dylan2894](https://github.com/dylan2894))
