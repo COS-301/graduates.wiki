@@ -256,7 +256,7 @@ Here is the link to the [Wireframes](https://www.figma.com/file/zs2o9pIHvW0vjsaf
 
     **Mockups**
 Here are the Mockups
-![image](https://user-images.githubusercontent.com/85843032/159142376-c0c938b3-61e1-47db-86bf-85f027ab2718.png)
+![image](https://user-images.githubusercontent.com/85843032/159142419-f126a9e9-7237-444f-a6da-6153a9adaa40.png)
 ![image](https://user-images.githubusercontent.com/85843032/159142274-75fe71e8-af42-4608-900c-f37e97187b28.png)
 ![image](https://user-images.githubusercontent.com/85843032/159142275-4e247dc0-6a90-43ea-aed4-3365acc0d3d6.png)
 ![image](https://user-images.githubusercontent.com/85843032/159142279-5439a5c5-d1d6-4219-ae57-ab30c6156611.png)
