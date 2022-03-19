@@ -451,6 +451,120 @@ These services will then be called by the controller layer, the controller layer
 
 ## Data Architecture
 
+The database for the Graduates Portal will serve as a resource where one can file and record the creation of data pertaining to the various users of the system. It will allow the entry, update, editing and reporting of all the data regarding the portal. 
+
+### Database Structure
+The basic file structure and the configuration relating to the database may be viewed under [prisma](#prisma).
+
+Where the structure and functionality of the Database will be outlined below.
+
+#### SQL Format
+SQL will be used in the creation and updating of all tables of data. An example of what the format of most of the SQL files can be seen below:
+
+```
+--Creating a ‘User’ Table
+CREATE TABLE “User” (
+	“id” SERIAL NOT NULL,
+	“email” SERIAL NOT NULL,
+	“name” TEXT,
+
+	CONSTRAINT “User_pkey” PIMARY KEY (“id”)
+);
+
+--Creating a Unique Index for the user’s email address
+CREATE UNIQUE INDEX “User_email_key” ON “User”(“email”);
+```
+#### Users of the system
+Students will not be the only users of the graduate’s portal, therefore, provisions in the database need to be made for all users, these different users include:
+```
+##### Users:
+ADMIN
+STUDENT
+COMPANY
+```
+
+#### User Permissions
+All the permissions for the system should not be accessible by all users, hence why permissions are required for each user. The different permissions that each type of user has access to is outlined below:
+```
+##### ADMIN Permissions:
+-	ADD_USER: to add a new user to the database.
+-	ADD_USER_COMPANY_USER: to be able to add users which are part of a company to the database.
+
+-	EDIT_PROFILE: to edit any users profile in the database.
+-	REMOVE_PROFILE: to remove any users profile from the database.
+-	VIEW_PROFILE: to view any user’s profile.
+
+-	POST_BLOG_ADMIN: to put a blog post to the blog page. 
+-	EDIT_BLOG_ADMIN: to edit a blog post on the blog page.
+-	REMOVE_BLOG_ADMIN: to remove a blog post from the blog page.
+
+-	EDIT_STORY: to edit any user’s story.
+-	REMOVE_STORY: to remove any user’s story.
+-	VIEW_STORY: to view any user’s story.
+
+-	VIEW_STORY_COUNT: to see the view count of any user’s story.
+-	VIEWED_BY_STORY: to see anyone that has viewed a user’s story.
+
+-	ADD_PERMISSIONS: to give any permissions to a user.
+-	ADD_PERMISSIONS_EDIT: to give the permission to edit anything to a user.
+-	ADD_PERMISSIONS_VIEW: to give the permission to view anything to a user. 
+-	ADD_PERMISSION_REMOVE: to give the permission to remove anything to a user.
+-	ADD_PERMISSION_$PERMISSION$: to give the permission - $PERMISSION$ - to a user.
+
+-	REMOVE_PERMISSIONS: to remove any permissions from a user.
+-	REMOVE_PERMISSIONS_EDIT: to remove the permission to edit anything from a user.
+-	REMOVE_PERMISSIONS_VIEW: to remove the permission to view anything from a user.
+-	REMOVE_PERMISSION_REMOVE: to remove the permission to remove anything from a user.
+-	REMOVE_PERMISSION_$PERMISSION$: to remove the permission - $PERMISSION$ - from a user.
+
+-	VIEW_PERMISSIONS: to view any permissions of a user.
+-	VIEW _PERMISSIONS_EDIT: to view the permission to edit anything of a user.
+-	VIEW _PERMISSIONS_VIEW: to view the permission to view anything of a user.
+-	VIEW _PERMISSION_REMOVE: to view the permission to remove anything of a user.
+-	VIEW _PERMISSION_$PERMISSION$: to view the permission - $PERMISSION$ - of a user.
+
+##### STUDENT Permissions:
+-	EDIT_PROFILE_USER: to edit a student’s own profile.
+-	REMOVE_PROFILE_USER: to remove a student’s own profile.
+
+-	VIEW_PROFILE_COMPANY: to view the profile of a company.
+
+-	POST_STORY: to post a story to a student’s own profile.
+-	EDIT_STORY_USER: to edit a student’s own story.
+-	REMOVE_STORY_USER: to remove a student’s own story from their profile.
+-	VIEW_STORY_COUNT_USER: to see the story view count of the students’ own stories.
+-	VIEWED_BY_STORY_USER: to see who viewed a student’s own story. 
+
+-	VIEW_STORY_COMPANY: to view the stories of companies.
+
+##### COMPANY Permissions:
+-	EDIT_PROFILE_COMPANY: to edit a company’s own profile.
+-	EDIT_PROFILE_COMPANY_USERS: to edit the users’ profiles that fall under the company.
+
+-	REMOVE_PROFILE_COMPANY: to remove a company’s own profile.
+-	REMOVE_PROFILE_COMPANY_USERS: to remove the users’ profiles that fall under the company.
+
+-	VIEW_PROFILE_STUDENT: to view the profile of a student.
+-	VIEW_PROFILE_COMPANY_USERS: to view the profiles of users that fall under the company.
+
+-	POST_STORY_COMPANY: to post a story to a company’s own profile.
+
+-	EDIT_STORY_COMPANY: to edit a company’s own story.
+-	EDIT_STORY_COMPANY_USERS: to edit a user’s story that falls under the company.
+
+-	REMOVE_STORY_COMPANY: to remove a company’s own story from their profile.
+-	REMOVE_STORY_COMPANY_USERS: to remove a user’s story that falls under the company.
+
+-	VIEW_STORY_COUNT_COMPANY: to see the story view count of the company’s own stories.
+-	VIEW_STORY_COUNT_COMPANY_USERS: to see the story view count of the users’ stories that fall under the company.
+
+-	VIEWED_BY_STORY_COMPANY: to see who viewed a company’s own story. 
+-	VIEWED_BY_STORY_COMPANY_USERS: to see who viewed a user’s story that falls under the company. 
+
+-	VIEW_STORY_STUDENT: to view the stories of students.
+-	VIEW_STORY_COMPANY_USERS: to view the stories of users that fall under the company.
+```
+
 ## API Architecture
 
 ## DevOps Architecture
