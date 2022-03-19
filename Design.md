@@ -99,7 +99,7 @@ Page when editing:
 
 **Mockups:**
 
-**contributor: **
+**Contributor:**
 
 Steven Schormann ([@Steven-Schormann](https://github.com/Steven-Schormann))
 
