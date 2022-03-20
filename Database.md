@@ -1,27 +1,27 @@
 # Design
 
-## User
+## 1. User
 <img src="https://drive.google.com/uc?export=view&id=1XKuJQncSkW4nkpnN5hjVGoQIKNcA_Ew9">
 
-### User Validation
+### 1.1 User Validation
 <img src="https://drive.google.com/uc?export=view&id=1hpueiJedcjJmIz0sb4eOYRChE0Lz8L8q">
 
-### User Scouting
+### 1.2 User Scouting
 <img src="https://drive.google.com/uc?export=view&id=1WuZa-yx9dLhmPo_fZ8BmQaeRsXReVk4b">
 
-### User Roles and Permissions
+### 1.3 User Roles and Permissions
 <img src="https://drive.google.com/uc?export=view&id=1n94NmRdBUfLrZyHhx16_JYPzdWjhDtTQ">
 
-### User Profile
+### 1.4 User Profile
 <img src="https://drive.google.com/uc?export=view&id=1dFnGSYziFM6w8i0oitFrQmzEBbfNlaAB">
 
-## Story
+## 2. Story
 <img src="https://drive.google.com/uc?export=view&id=1-4yWnUdzr4vi1Ah6-JScBmg-YEGGK_-i">
 
-## Notifications
+## 3. Notifications
 <img src="https://drive.google.com/uc?export=view&id=1g9w0zEuuute9n7kMssP1zrz5Le-jT5Y5">
 
-## Blog
+## 4. Blog
 <img src="https://drive.google.com/uc?export=view&id=1y4tPHWUF0HGhoFNKPVT5Aw6Zof_pW1g-">
 
 # Standards
