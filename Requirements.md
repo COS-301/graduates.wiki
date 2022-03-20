@@ -465,6 +465,9 @@ Document delivery process and manage the environments (development, QA and stagi
     * Non-functional requirements:
         * NFR1: (Usability) The implemented system needs to give users an adequate description of any issues experienced through integration to ease the 
           correction process.
+        * NFR2: (Safety Requirements) The Continuous integration/Continuous delivery system shall prevent any faulty code form being merged into the 
+          develop branch
+        * NFR3: (Availability) The Continuous integration/Continuous delivery system shall be available 99 percent of the time to handle pull requests
 
 * Blog
     * Project Manager: Estian Nel
