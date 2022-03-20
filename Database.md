@@ -4,19 +4,25 @@
 <img src="https://drive.google.com/uc?export=view&id=1XKuJQncSkW4nkpnN5hjVGoQIKNcA_Ew9">
 
 ### User Validation
-<img src="https://drive.google.com/uc?export=view&id=1XKuJQncSkW4nkpnN5hjVGoQIKNcA_Ew9">
+<img src="https://drive.google.com/uc?export=view&id=1hpueiJedcjJmIz0sb4eOYRChE0Lz8L8q">
 
 ### User Scouting
+<img src="https://drive.google.com/uc?export=view&id=1WuZa-yx9dLhmPo_fZ8BmQaeRsXReVk4b">
 
 ### User Roles and Permissions
+<img src="https://drive.google.com/uc?export=view&id=1n94NmRdBUfLrZyHhx16_JYPzdWjhDtTQ">
 
 ### User Profile
+<img src="https://drive.google.com/uc?export=view&id=1dFnGSYziFM6w8i0oitFrQmzEBbfNlaAB">
 
 ## Story
+<img src="https://drive.google.com/uc?export=view&id=1-4yWnUdzr4vi1Ah6-JScBmg-YEGGK_-i">
 
 ## Notifications
+<img src="https://drive.google.com/uc?export=view&id=1g9w0zEuuute9n7kMssP1zrz5Le-jT5Y5">
 
 ## Blog
+<img src="https://drive.google.com/uc?export=view&id=1y4tPHWUF0HGhoFNKPVT5Aw6Zof_pW1g-">
 
 # Standards
 
