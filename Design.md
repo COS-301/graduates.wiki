@@ -187,36 +187,42 @@ Aryan Ramnand (@Aramnand)
 ## 13. Mobile(PWA)
 
 ### Overview:
+
 ### Documentation:
 **Wireframes**
 
-**overall screen interactions**
+**Mobile screen transitions**
+
+This is an example of the mobile interactions for the student interface.
 
 ![flowofscreens](https://user-images.githubusercontent.com/77021097/159014372-2a6d9339-54a2-4d8c-8957-186835c6411f.png)
 
-**1.Splash screen.** The splash screen transitions to the login screen after some delay.
-
-![splay](https://user-images.githubusercontent.com/77021097/158670124-2d180edd-88fa-428a-8348-c4ab94721c6d.png)
-
-**2.Login page.** The login page leads to the company explore after a successful login. The login functionality is implemented by another feature group.
-
-![log](https://user-images.githubusercontent.com/77021097/158670476-5a361ec3-1914-46b0-9057-283e334c0572.png)
-
-**3.Company Explore.** The Company explore will serve as a landing page in the student interface. on the right swipe/drag, it will transition to the Student Profile page and alternatively, on the left swipe/drag, it will lead to the student profile. 
-
-![com](https://user-images.githubusercontent.com/77021097/158670614-aaf4fc02-ebf6-4c27-afb7-0a2fafa2949b.png)
-
-**4.Student Profile.** The Student Profile has all the students' details. The student profile functionality is implemented by another feature group.
-
-![stdprof](https://user-images.githubusercontent.com/77021097/158670749-770710c3-1510-44e4-a57c-77ecb17f9575.png)
-
-**5.Student Explore.** The Student Explore will have various student cards with the students' information on them.The student explore functionality is implemented by another feature group.
-
-![stdex](https://user-images.githubusercontent.com/77021097/158670822-21b0dbce-ea6e-47b4-8c3f-1b761c0bfb4f.png)
 
 **Mockups:**
 
-**contributor:** Tshego Manthata (@SeePeeYou )
+UI Kit adaptations for the mobile pwa
+
+![mat1](https://user-images.githubusercontent.com/77021097/159168132-243213ea-4ba5-4410-b910-6fce652654b6.png)
+
+![mat2](https://user-images.githubusercontent.com/77021097/159168135-be1f5802-f500-4443-917b-7acfea762fc7.png)
+
+![mat4](https://user-images.githubusercontent.com/77021097/159169881-09048be0-17ec-4d4d-8e82-2f7d0fba099c.png)
+
+![mat5](https://user-images.githubusercontent.com/77021097/159169883-0494216b-65eb-4bc0-900d-91aa0804e624.png)
+
+![monex1](https://user-images.githubusercontent.com/77021097/159170046-a6a729a3-3d6d-4347-b78b-7b85cd076d46.png)
+
+
+
+
+
+
+
+
+
+
+
+**contributor:** Tshego Manthata (@SeePeeYou)
 
 ## 14. Admin console
 
