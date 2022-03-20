@@ -131,6 +131,8 @@ The Student Explore page will serve as a platform to find potential future emplo
 Students will make use of this feature to browse the companies that have signup on the system. They will be able to search for a specific company or filter the companies by certain categories to be determined, e.g. industry. This feature will have its own page on the site where a feed of all the companies will be displayed as well as the search and filter options. A default feed will be displayed after opening the page that will update routinely to display newly registered companies.
 ### Documentation:
     **Wireframes**
+![Wireframe](https://user-images.githubusercontent.com/85834971/159164445-8a33885e-6ced-476c-b184-0b853da02f1d.png)
+
     **Mockups**
 Default View:
 ![Mockup - default](https://user-images.githubusercontent.com/85834971/159164283-b7661322-4bc8-47e8-a72d-bbdaa2c393ac.png)
