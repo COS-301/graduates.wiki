@@ -47,13 +47,19 @@ Welcome to the Class of 2022 Wiki!
 
     * Business Analyst – Kudakwashe Chivunga
 
-    * Data Engineer – Hamza Allimia, Raymond Boonzaier
+    * API Engineer - Kudakwashe Chivunga
 
-    * Developer Operations – Gift Monwa
+    * Data Engineer – Raymond Boonzaier
 
-    * Service Engineer – Khotso Bore, Gift Monwa
+    * Designer - Hamza Allimia
+
+    * Developer Operations – Raymond Boonzaier
+
+    * Service Engineer – Khotso Bore
 
     * Tester – Phumudzo V. Ndou
+
+    * UI Engineer - Gift Monwa
 
 * C
 
