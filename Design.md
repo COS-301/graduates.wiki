@@ -182,7 +182,7 @@ This was an initial Mockup using Angular Material without the UI Kit.
 Using UI Kit 2.0.
 ![image](https://user-images.githubusercontent.com/100368346/158994409-93ef946e-96c9-42ad-a170-b8d12d155562.png)
 **Contributor:** 
-Aryan Ramnand
+Aryan Ramnand (@Aramnand)
 
 ## 13. Mobile(PWA)
 
