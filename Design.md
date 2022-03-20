@@ -35,14 +35,18 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
 
 
 ## 2. Login 
+The register page will allow users to register for access to the graduates portal.
 
 ### Overview:
+The login page allows users to log into their existing accounts (created when registering). Users login using their email and password.
 
 ### Documentation:
 **Wireframes:**
 ![Login Page Wireframe](https://user-images.githubusercontent.com/49924445/158631990-8b4d8d2d-a4b8-40b0-abe1-dab45f97b96e.png)
 
 **Mockups:**
+![Login Page](https://user-images.githubusercontent.com/49924445/159187851-46f1e73d-55b9-44c4-8163-54ec3d2fc748.png)
+
 
 **contributor:** 
 
@@ -51,11 +55,14 @@ Reece Stephenson ([@ricecakesreece](https://github.com/ricecakesreece))
 ## 3. Register
 
 ### Overview:
+The register page allows users to register for access to the graduates portal, this requires a name, surname, email and password.
 ### Documentation:
 **Wireframes:**
 ![Register Page Wireframe](https://user-images.githubusercontent.com/49924445/158633078-3fdba883-ca11-41ca-8f5e-09e1fc8db9ab.png)
 
 **Mockups:**
+![Register Page](https://user-images.githubusercontent.com/49924445/159187845-fa54aa25-b4eb-4c72-915e-bf3e55af8cb4.png)
+
 
 **contributor:**
 
