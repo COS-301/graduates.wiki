@@ -1,7 +1,7 @@
 # Design
 
 ## User
-<img src="https://drive.google.com/file/d/1XKuJQncSkW4nkpnN5hjVGoQIKNcA_Ew9/view?usp=sharing">
+<img src="https://drive.google.com/uc?export=view&id=1XKuJQncSkW4nkpnN5hjVGoQIKNcA_Ew9">
 
 ### User Validation
 
