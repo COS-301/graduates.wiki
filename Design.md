@@ -94,8 +94,13 @@ Dylan Pietersen ([@dylan2894](https://github.com/dylan2894))
 ### Overview:
 ### Documentation: 
     **Wireframes**
+![Student Profiles (Absolute final)](https://user-images.githubusercontent.com/94626748/159218171-0bf768e6-a1de-452e-bd2e-6004787839df.png)
+
     **Mockups**
+![StudentProfile](https://user-images.githubusercontent.com/94626748/159219021-8af18562-38c1-4848-bfca-d90cb53acc5e.jpeg)
+
 **contributor** 
+Mohamed Nizhar Aboobaker ([@NYZCoder](https://github.com/NYZCoder))
 
 ## 6. Company profiles
 
