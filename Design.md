@@ -89,7 +89,7 @@ This feature will only be enabled and visible for company representatives.
 Request for Access within the Student Profile page:
 ![StudentProfile](https://user-images.githubusercontent.com/94626748/159219021-8af18562-38c1-4848-bfca-d90cb53acc5e.jpeg)
 
-**Contributor: **
+**Contributor:**
 Dylan Pietersen ([@dylan2894](https://github.com/dylan2894))
 
 ## 5. Student profiles
