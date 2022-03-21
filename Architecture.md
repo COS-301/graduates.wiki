@@ -1,3 +1,4 @@
+
 # Welcome to the Architecture Wiki!
 
 ## Table Of Contents
@@ -9,6 +10,12 @@
     - 1.5 [Tools](#tools)
 2. [Design Architecture](#design-architecture)
 3. [UI Architecture](#ui-architecture)
+    - 3.2 [NGXS](#ngxs)
+       - 3.1.1 [Overview](#ngxs-overview)
+       - 3.1.2 [Store](#ngxs-store)
+       - 3.1.3 [Actions](#ngxs-actions)
+       - 3.1.4 [State](#ngxs-state)
+       - 3.1.5 [Selects](#ngxs-selects)
 4. [Service Architecture](#service-architecture)
     - 4.1 [NestJS CQRS](#nestjs-cqrs)
         - 4.1.1 [Commands](#commands)
@@ -148,6 +155,68 @@ The tools folder will have the following structure:
 ## Design Architecture
 
 ## UI Architecture
+## NGXS
+### NGXS Overview
+A very important aspect of our client is that is has to be Stateful. To ensure this we will be using NGXS and it’s 4 main concepts:
+### NGXS Store
+This is a global state, dispatcher for actions as well as a selector. In context with our solution, the store will be responsible for making the calls to the API. 
+In order to dispatch actions, you need to include the store in your desired component/service and then do a dispatch to the function you need
+```typescript
+/*
+ food.actions.ts
+*/
+export class AddFood {
+  static readonly type = '[Shop] Add Food;
+  constructor(public name: string) {}
+}
+```
+```typescript
+import { Store } from '@ngxs/store';
+import { AddFood } from './food.actions';
+
+@Component({ ... })
+export class ShopComponent {
+  constructor(private store: Store) {}
+
+  addFood(name: string) {
+    this.store.dispatch(new AddFood(name));
+  }
+}
+```
+A usefull feature of Store is the Snapshop. Calling 
+```store.snapshot()``` will return all the current values of the store.
+
+### NGXS Actions
+These should be seen as commands that trigger events or could also be a result of a previous event. Each action will contain a ```type``` as a unique identifier
+Example:
+``` 
+export class buyFood {
+  static readonly type = '[Shop] Buy Food';
+}
+```
+If we want to include extra data in a action it happens as follows:
+```
+export class buyBread {
+  static readonly type = '[Shop] Buy Food';
+  constructor(public type: string, public breadCount: number) {}
+}
+```
+In the above example type refers to what type of bread should be bought and breadCount would be the amount of bread that should be bought
+### NGXS State
+This is a class definition of the state, along with decorators that are going to describe the metadata and actions.
+```
+@State<ZooStateModel>({
+  name: 'zoo',
+  defaults: {
+    feed: false
+  }
+})
+@Injectable()
+export class ZooState {
+  constructor(private zooService: ZooService) {}
+}
+```
+Our state will listen to actions via a decorator called ``@Action`` . This decorator accepts an action class.
 
 ## Service Architecture
 The service layer for this project is where all the relevant business logic will live and will also be responsible for bridging the gap between the controllers(API) level and the database repositories. This layer will follow the **CQRS** pattern, also known as the Command and Query Responsibility Segregation pattern. The main goal of this pattern is to separate read and update operations on some data store, in the context of our application this will be our database. The read operations on the data store will be represented by queries and the update operations will be represented as commands. Queries are responsible for generating so called DTO entities, also known as Data Transfer Objects. To make these queries and commands more reactive these will then be used in the context of events.
