@@ -113,9 +113,13 @@ Primary page:
 ![Company Profile](https://user-images.githubusercontent.com/93655532/159205297-0dd9ac03-6d7e-497f-8535-de0dadbf9a39.jpg)
 Page when editing:
 ![Company Profile(editing)](https://user-images.githubusercontent.com/93655532/159214624-ede614a7-cb61-4a1f-9e26-a26694f87ec7.jpg)
+
 -Banner changes colour when hovered over.
+
 -Buttons to save changes while editing the page are available.
+
 -The settings icon has become a save icon to save all changes and get out of editing mode.
+
 File explorer to upload new banner image:
 ![Image Explorer](https://user-images.githubusercontent.com/93655532/159214734-e7f7e904-3fe7-4950-b1d3-280f15df1ade.png)
 Popup to edit the company representatives:
