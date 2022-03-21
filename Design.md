@@ -269,6 +269,14 @@ UI Kit adaptations for the mobile pwa
 ![image](https://user-images.githubusercontent.com/93663669/158793246-d5799c38-dbbf-4939-a05b-b153a809b4bc.png)
 
     **Mockups**
+![image](https://user-images.githubusercontent.com/93663669/159253558-d0768080-19c2-41ae-938f-5b5879444dae.png)
+![image](https://user-images.githubusercontent.com/93663669/159253583-195903bc-34c4-4ab2-ae32-b29256713285.png)
+![image](https://user-images.githubusercontent.com/93663669/159253609-6ab5a1d0-5af1-4852-af6a-5e6220911cb8.png)
+![image](https://user-images.githubusercontent.com/93663669/159253651-2803d12f-7121-425c-9bc5-649011fd818d.png)
+![image](https://user-images.githubusercontent.com/93663669/159253665-9c9e042f-2bc8-4c83-949b-046d63911562.png)
+![image](https://user-images.githubusercontent.com/93663669/159253691-3904f695-7390-41e2-a68f-3c539f11100f.png)
+![image](https://user-images.githubusercontent.com/93663669/159253710-22be4f87-d3da-4764-bce0-935a983dd726.png)
+
 **contributor**
 Tariq Carrim 
 
