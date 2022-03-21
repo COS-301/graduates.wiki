@@ -188,7 +188,7 @@ Charlotte van Zyl ([@arlo216](https://github.com/arlo216))
 ![Blog](https://user-images.githubusercontent.com/93917949/158788293-c8c3a150-8077-49cb-a63e-28cc78452aa5.png)
 
     **Mockups**
-![Web 1920 – 1](https://user-images.githubusercontent.com/93917949/159121710-03dfadec-2841-41df-810e-cccec1f1e2ef.png)
+![Web 1920 – 1](https://user-images.githubusercontent.com/93917949/159257007-1d707ce8-49b3-431b-ae69-2748edbf099a.png)
 ![Web 1920 – 2](https://user-images.githubusercontent.com/93917949/159121715-eb2c53d2-2d56-4780-b83f-6a96a3c226c1.png)
 ![Web 1920 – 4](https://user-images.githubusercontent.com/93917949/159121716-7555dcb4-9367-4cfb-8de8-d2081e0d3eea.png)
 ![Web 1920 – 5](https://user-images.githubusercontent.com/93917949/159121717-eacc8a60-3954-404d-98b5-3a9d4ab938a4.png)
