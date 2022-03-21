@@ -488,6 +488,7 @@ Document delivery process and manage the environments (development, QA and stagi
                italics etc.). Also allow links to websites.
         * FR3: Blog will have its own page on the website, with a seperate page for admin (UP staff only) and one for viewing (general users).
         * FR4: The users should be able to comment and react to blogs. Previous blog posts should be viewable. 
+        * FR5: Content should be provided via an API as a “headless” content management system.
 
     * Non-functional requirements:
         * NFR1: When UP staff log in, they can access the blog page as admins and edit it and delete comments too. General users will not have access to this, they can only view the blog page.
