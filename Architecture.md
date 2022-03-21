@@ -148,7 +148,7 @@ nx g @nrwl/nest:lib api/YOURFEATURE/repository/data-access
 
 For more information on where the data access library will be created, see [libs](#libs).
 
-For more information on how on may use prisma in correspondence with the data-access.ts: https://www.prisma.io/docs/concepts/components/prisma-client
+For more information on how one may use 'prisma' in correspondence with the data-access.ts, see: https://www.prisma.io/docs/concepts/components/prisma-client
 
 ### Tools
 The Tools folder will contain generation and other utility scripts.
