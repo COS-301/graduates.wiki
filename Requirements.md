@@ -277,20 +277,27 @@ Essentially the UI Kit will provide a set of files that contain critical UI comp
     * Project Manager: Jonah Gasura
     * Featured Group: Java
     * Description:
-        * Companies will make use of this feature to scout for prospective employees. This feature will implement a page that displays a feed of relevant candidates that load continuously as the user scrolls down the page. They will be able to filter students based on some set of criteria (e.g top achievers in a module, work preference, availability). Search for a specific student using their name or student number and use tags to find relevant students associated with that tag. The feature will implement a corresponding set of search algorithms to find suitable candidates based on the specified criteria. The feed will be self updating as the information of current students change and new students are added.
+        *  Companies will make use of this feature to scout for prospective employees. This feature will implement a page that displays a feed of relevant candidates that load continuously as the user scrolls down the page. They will be able to filter students based on some criteria (e.g degree type, employment status and location). Search for a specific student using their name and use tags to find relevant students associated with that tag. The feature will implement a corresponding set of search algorithms to find suitable candidates based on the specified criteria. The feed will be self updating as the information of current students change and new students are added.
 
     * Functional requirements:
-        * FR1 : The feature shall allow the user to open a page that will load students or candidates continuously as the user scrolls down the page(i.e. infinite scrolling).
-        * FR2 : The feature shall allow the user to input a name or student number into a search bar located somewhere on the page. The page will then be reloaded and display the most relevant search results.
-        * FR3 : Each student or candidate shall have a picture, name and contact details displayed on the main page of the feature.
-        * FR4 : The feature shall allow the user to click on a profile displayed on the main page. When clicked, a modal window will be open to display more detailed information of the candidate or student.
-        * FR5 : The feature shall have a radio list located somewhere on the main page that will allow the user to filter the students or candidates displayed. The page will then be reloaded to show the most relevant search results.
-        * FR6 : Tags shall be added to the profiles of each student or candidate. The tags shall reflect some relevant detail of the student. For example, AI focus, Security focus, etc.
-        * FR7 : A user shall be able to click on the tags. When a tag is selected, the page will be reloaded to display students or candidates that may be associated with that tag.
+        * FR1 : The feature shall allow the user to open a page that will load students or candidates continuously as the user scrolls down the page(i.e. infinite scrolling). A snippet of three student profiles shall be shown side by side. The snippets shall include a profile picture, name, contact details, degree type, employment status and current location. The snippets will also display tags chosen by the student.
+        * FR2 : The feature shall allow the user to input a name, degree, general focus or location into a search bar located on the page. The page will then be reloaded to display the most relevant search results. The relevancy of a search result will be determined using all of the available information(name, degree, location and tags) from the profile snippets. The profile snippets will then be displayed in the order of their relevancy to the search query. The search bar will be specific to this feature. It will not be available to other features.
+        * FR3 : The feature shall allow the user to click on a profile snippet displayed on the main page. When clicked, the user shall be routed to a profile feature page. The profile feature page shall provide the user with more detailed information of a specific student.
+        * FR4 : The feature shall have a radio list located on the main page that enables the user to filter the students by some criteria. The user shall be able to filter students by their degree type, location and employment status. The page will then be reloaded to show the most relevant search results. The tags added to student profiles will only be used via the search bar.
+        * FR5 : A user shall be able to click on the tags displayed by profile snippets. When a tag is selected, the page will be reloaded to display students that may be associated with that tag. The profile snippets will be displayed in order of their relevancy to the original tag.
     * Non-functional requirements:
-        * NFR1 : Continuously loading the profiles of new students as the user scrolls down must be done asynchronously. There should be no lagging or stuttering. The transition should always be seamless.
-        * NFR2 : When the page is reloaded after performing a search or filtering the results, the user should be shown a graphical loading screen while the asynchronous calls are performed.
-        * NFR3 : An "AI" approach should be used when performing searches, filtering results and using tags. This is done to maximise the number of relevant results shown to the user. The feature shall attempt to find any student or candidate that may be relevant to the search query even if their profile shows no explicit indication that they are relevant. For example, a search for a networking security expert could display a candidate that is a AI security expert.
+        * NFR1 : The tags added to student profiles, by the students themselves, will enable our search to find more accurate results. The tags shall reflect possible search queries. For example, "AI Focus", "Security Focus", etc.
+        * NFR2 : Continuously loading the profiles of new students as the user scrolls down must be done asynchronously. There should be no lagging or stuttering. The transition should always be seamless.
+        * NFR3 : When the page is reloaded after performing a search or filtering the results, the user should be shown a graphical loading screen while the asynchronous calls are performed.
+        * NFR4 : An "AI" approach should be used when performing searches, filtering results and using tags. This is done to maximise the number of relevant results shown to the user. The feature shall attempt to find any student or candidate that may be relevant to the search query even if their profile shows no explicit indication that they are relevant. For example, a search for a networking security expert could display a candidate that is a AI security expert.
+
+*Acceptance Criteria:
+        * AC1 : A list of student profiles should be shown to the user when the page is opened.
+        * AC2 : A user should be able to filter the students profiles that are displayed.
+        * AC3 : A user should be able to search for a specific profile using a search bar.
+        * AC4 : A user should be able to search for a set of profiles using a search bar.
+        * AC5 : A user should be able to use tags to filter the profiles displayed.
+        * AC6 : A user should be able to click on a profile snippet and be redirected to a profile page.
 
 * Company Explore :
     * Project Manager: Rina Rene du Toit
