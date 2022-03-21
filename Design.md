@@ -152,11 +152,19 @@ Steven Schormann ([@Steven-Schormann](https://github.com/Steven-Schormann))
 
 ### Overview:
 ### Documentation: 
-    **Wireframes**
-![image](https://user-images.githubusercontent.com/73448777/159329828-683ae618-bc7a-4869-b8f8-5e40dbe139b8.png)
+    **Wireframes:**
+View Profile:
+
+![image](https://user-images.githubusercontent.com/73448777/159330532-0e1f2170-eee3-410c-acfc-59cccd96019a.png)
+
+Edit Profile:
+
+![image](https://user-images.githubusercontent.com/73448777/159331807-0907a2ab-1839-407c-952c-3f4362694a65.png)
+
 
     **Mockups**
-**contributor** 
+**Contributor:**
+ 
 Sean Nkosi ([@siphoxnkosi](https://github.com/siphoxnkosi))
 ## 8. Students explore
 
