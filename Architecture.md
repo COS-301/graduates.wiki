@@ -139,16 +139,6 @@ The prisma folder will have the following structure:
 |	├── 20220311085616_adding_test_entity
 │           ├── migration.sql //Contains code that functions as client-side delegate layers to server tier APIs.
 ```
-#### Data Access
-In order to create a data access library, use the following command:
-
-```
-nx g @nrwl/nest:lib api/YOURFEATURE/repository/data-access
-```
-
-For more information on where the data access library will be created, see [libs](#libs).
-
-For more information on how one may use 'prisma' in correspondence with the data-access.ts, see: https://www.prisma.io/docs/concepts/components/prisma-client
 
 ### Tools
 The Tools folder will contain generation and other utility scripts.
@@ -167,7 +157,7 @@ The tools folder will have the following structure:
 ## UI Architecture
 ## NGXS
 ### NGXS Overview
-A very important aspect of our client is that is has to be Stateful. To ensure this we will be using NGXS and it’s 4 main concepts:
+A very important aspect of our client is that is has to be Stateful. To ensure this we will be using NGXS and it’s 4 main concepts. Below is a very brief example of how the 4 concepts of NGXS work, but for more examples and more difficult features of NGXS state management, the documentation has a lot of examples and go into further depth.
 ### NGXS Store
 This is a global state, dispatcher for actions as well as a selector. In context with our solution, the store will be responsible for making the calls to the API. 
 In order to dispatch actions, you need to include the store in your desired component/service and then do a dispatch to the function you need
@@ -226,7 +216,36 @@ export class ZooState {
   constructor(private zooService: ZooService) {}
 }
 ```
-Our state will listen to actions via a decorator called ``@Action`` . This decorator accepts an action class.
+Our state will listen to actions via a decorator called ``@Action`` . This decorator accepts an action class. Important concepts around State are calling actions, setting the state. Note NGXS supports Async actions which is very useful. Actions can also dispatch other actions. 
+### NGXS Selects
+These will be functions that 'slice' a part of the state from our global state.
+PLEASE follow the pattern of keeping READ and WRITE separate.
+
+You can select a piece of data from Store using ``@Select`` and passing in the a state class, function or selector.
+```typescript
+import { Select } from '@ngxs/store';
+import { ZooState, ZooStateModel } from './zoo.state';
+
+@Component({ ... })
+export class ShopComponent {
+  // Read name of the state from the state class
+  @Select(ShopState) foods$: Observable<string[]>;
+
+  // memoized milk selector to only return milk
+  @Select(ShopState.milk) milk$: Observable<string[]>;
+
+  // Function
+  @Select(state => state.shop.foods) foods$: Observable<string[]>;
+
+  // Read name of the state from the parameter
+  @Select() shop$: Observable<ShopStateModel>;
+}
+```
+
+Store also a ``select`` function which will come in handy when you cannot declare statically with ``@select``.
+Other important features of Selects to keep in mind are Lazy selectors, joining of selectors.
+
+
 
 ## Service Architecture
 The service layer for this project is where all the relevant business logic will live and will also be responsible for bridging the gap between the controllers(API) level and the database repositories. This layer will follow the **CQRS** pattern, also known as the Command and Query Responsibility Segregation pattern. The main goal of this pattern is to separate read and update operations on some data store, in the context of our application this will be our database. The read operations on the data store will be represented by queries and the update operations will be represented as commands. Queries are responsible for generating so called DTO entities, also known as Data Transfer Objects. To make these queries and commands more reactive these will then be used in the context of events.
