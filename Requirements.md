@@ -591,45 +591,57 @@ Rachel Hamilton, Business Analyst
 March 2022
     * Project Manager: Isheanesu Joseph Dzingirai
     * Featured Group: Ada
-    * Description:   
-* The profile page for the representative of a company. 
-Company Representatives will be able to sign up and sign into their account and have access to their profile where they are able to     update and change the data they want on it.   
-The goal is to create a profile that will consist of a company page view, where the representative is able to upload media , profile information, view graduates profile information, and have access to registration and login. 
+    * Description:      
+The profile page for the representative of a company. 
+Company Representatives will be able to sign up and sign into their account and have access to their profile where they are able to update and change the data they want on it.  
+The goal is to create a profile that will consist of a company page view, where the representative is able to upload media , profile information, view graduates profile information, and have access to registration and login.   
 Company representatives will also be able to access graduate profiles when in need to view a graduates information and/or contact them. 
+    
 
-*Functional Requirements
+Functional Requirements
 
-  *The company representative must have the ability to create a profile.
-  *The company representative must have the ability to delete a profile.
-  *The company representative must have the ability to edit the profile. 
+1. The company representative must have the ability to create a profile.
+2. The company representative must have the ability to delete a profile.
+3. The company representative must have the ability to edit the profile. 
         - add/remove media (profile picture, company logo, company feature    videos)
+        
         - add/remove basic profile information
+        
         - add/remove links
+        
         - add/remove company contact details (email, tel, branch locations)
+        
         - add a short Company description
-        - general information on the company representative        
-  * The profile must include a private interface that only the company representatives can see which stores their prospective graduates they have scouted.
-  * The company representative must have the ability to contact graduates they have scouted.
-  * The profile must be graduate oriented, thus showing information related to the student.
+        
+        - general information on the company representative      
+4. The profile must include a private interface that only the company representatives can see which stores their prospective graduates they have scouted.
+5. The company representative must have the ability to contact graduates they have scouted.
+6. The profile must be graduate oriented, thus showing information related to the student.
 
 
-* Non-functional Requirements
+Non-functional Requirements
 
-  * The basic design of the representatives profile should have a look that aligns with the UI of the company's portal.
-  * Data integrity 
-        - The company representative must have access to certain information on the graduates such as their academic record. This   information cannot be leaked and should only be accessed by the company representative.     
-  * Security
-        - Certain information on the company representatives profile that needs to remain private, for the company representative's eyes only, can not be accessed by anyone else unless they login to the company representatives profile.      
-  * Performance
+1. The basic design of the representatives profile should have a look that aligns with the UI of the company's portal.
+2. Data integrity 
+        - The company representative must have access to certain information on the graduates such as their academic record. This information cannot be leaked and should only be accessed by the company representative.      
+3. Security
+        - Certain information on the company representatives profile that needs to remain private, for the company representative's eyes only, can not be accessed by anyone else unless they login to the company representatives profile.        
+4. Performance
         -  All the features of the company representative profile must function as expected just as any profile on a web app should. 
+ 
+Constraints
 
+1. The profile must be maintained and managed by the Ada team.
+    
+2. All profile implementation and documentation must be done by the Ada team. 
+    
+3. The company representative profile design created by the team designer, must be the    design the Ada team follows. 
+    
+4. The UI Engineer of Ada must use nwrl/Angular to complete this project.
+    
+5. The API Engineer of Ada must use GraphQl to complete this project.
+    
+6. The Data Engineer of Ada must use Prisma, NestJS and Postgre to complete this project.
+    
+7. The Services Engineer of Ada must use NestJS and CQRS to complete this project.
 
-*Constraints
-
-    * The profile must be maintained and managed by the Ada team.
-    * All profile implementation and documentation must be done by the Ada team. 
-    * The company representative profile design created by the team designer, must be the    design the Ada team follows. 
-    * The UI Engineer of Ada must use nwrl/Angular to complete this project. 
-    * The API Engineer of Ada must use GraphQl to complete this project.
-    * The Data Engineer of Ada must use Prisma, NestJS and Postgre to complete this project.
-    * The Services Engineer of Ada must use NestJS and CQRS to complete this project.
