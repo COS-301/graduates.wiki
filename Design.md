@@ -121,12 +121,15 @@ Page when editing:
 -The settings icon has become a save icon to save all changes and get out of editing mode.
 
 File explorer to upload new banner image:
+
 ![Image Explorer](https://user-images.githubusercontent.com/93655532/159214734-e7f7e904-3fe7-4950-b1d3-280f15df1ade.png)
 
 Popup to edit the company representatives:
+
 ![Representative Editor](https://user-images.githubusercontent.com/93655532/159214821-774b7969-d37d-45b9-be74-273db0613a7e.png)
 
 Popup to edit the company socials:
+
 ![Socials Editor](https://user-images.githubusercontent.com/93655532/159214875-9a373fc3-8b6c-4a17-a193-5b7956778ac8.png)
 
 **Contributor:**
