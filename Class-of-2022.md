@@ -85,19 +85,11 @@ Welcome to the Class of 2022 Wiki!
 
     * Business Analyst – Ponalo Notwane
 
-    * API Engineer – Gabriel Grobler
+    * API Engineer – Gabriel Grobler, Wesley Pachai, Awelani Murovhi
 
     * Data Engineer – Philippa Dufana
 
-    * Designer – Wesley Pachai
-
-    * Developer Operations – Brett du Plessis
-
-    * Service Engineer – Faresa Thangeni
-
-    * Tester – Awelani Murovhi
-
-    * UI Engineer – Wesley Pachai
+    * Service Engineer – Faresa Thangeni, Brett du Plessis
 
 
 * Fortran
