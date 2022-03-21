@@ -76,6 +76,8 @@ A student profile will have buttons to download their Academic Record, Transcrip
 
 This feature will only be enabled and visible for company representatives.
 
+Adobe XD Preview Link: https://xd.adobe.com/view/516c5c76-f7be-49e0-979a-2f8dc0817c53-043f/
+
 ### Documentation: 
 **Wireframes**
 
