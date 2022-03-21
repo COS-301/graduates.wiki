@@ -488,7 +488,6 @@ Document delivery process and manage the environments (development, QA and stagi
                italics etc.). Also allow links to websites.
         * FR3: Blog will have its own page on the website, with a seperate page for admin (UP staff only) and one for viewing (general users).
         * FR4: The users should be able to comment and react to blogs. Previous blog posts should be viewable. 
-        * FR5: Content should be provided via an API as a “headless” content management system.
 
     * Non-functional requirements:
         * NFR1: When UP staff log in, they can access the blog page as admins and edit it and delete comments too. General users will not have access to this, they can only view the blog page.
@@ -586,3 +585,51 @@ acknowledgements of such requests
 
 
 
+* Company Representative's Profile
+
+Rachel Hamilton, Business Analyst
+March 2022
+    * Project Manager: Isheanesu Joseph Dzingirai
+    * Featured Group: Ada
+    * Description:   
+* The profile page for the representative of a company. 
+Company Representatives will be able to sign up and sign into their account and have access to their profile where they are able to     update and change the data they want on it.   
+The goal is to create a profile that will consist of a company page view, where the representative is able to upload media , profile information, view graduates profile information, and have access to registration and login. 
+Company representatives will also be able to access graduate profiles when in need to view a graduates information and/or contact them. 
+
+*Functional Requirements
+
+  *The company representative must have the ability to create a profile.
+  *The company representative must have the ability to delete a profile.
+  *The company representative must have the ability to edit the profile. 
+        - add/remove media (profile picture, company logo, company feature    videos)
+        - add/remove basic profile information
+        - add/remove links
+        - add/remove company contact details (email, tel, branch locations)
+        - add a short Company description
+        - general information on the company representative        
+  * The profile must include a private interface that only the company representatives can see which stores their prospective graduates they have scouted.
+  * The company representative must have the ability to contact graduates they have scouted.
+  * The profile must be graduate oriented, thus showing information related to the student.
+
+
+* Non-functional Requirements
+
+  * The basic design of the representatives profile should have a look that aligns with the UI of the company's portal.
+  * Data integrity 
+        - The company representative must have access to certain information on the graduates such as their academic record. This   information cannot be leaked and should only be accessed by the company representative.     
+  * Security
+        - Certain information on the company representatives profile that needs to remain private, for the company representative's eyes only, can not be accessed by anyone else unless they login to the company representatives profile.      
+  * Performance
+        -  All the features of the company representative profile must function as expected just as any profile on a web app should. 
+
+
+*Constraints
+
+    * The profile must be maintained and managed by the Ada team.
+    * All profile implementation and documentation must be done by the Ada team. 
+    * The company representative profile design created by the team designer, must be the    design the Ada team follows. 
+    * The UI Engineer of Ada must use nwrl/Angular to complete this project. 
+    * The API Engineer of Ada must use GraphQl to complete this project.
+    * The Data Engineer of Ada must use Prisma, NestJS and Postgre to complete this project.
+    * The Services Engineer of Ada must use NestJS and CQRS to complete this project.
