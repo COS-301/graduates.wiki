@@ -278,7 +278,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Business Analyst – Rachel Hamilton
 
-    * API Engineer – Sihle Vezi
+    * API Engineer – Siphesihle Vezi
 
     * Data Engineer – Sechaba Mache
 
@@ -288,7 +288,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Service Engineer – Agape Mamphasa
 
-    * Tester – Lehlonolo Sehako
+    * Tester – Lehlohonolo Sehako
 
     * UI Engineer – Ryan Broemer
 
