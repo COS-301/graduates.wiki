@@ -86,6 +86,9 @@ This feature will only be enabled and visible for company representatives.
 
 ![RFA Mockup Final](https://user-images.githubusercontent.com/61905387/159131215-7dc9f648-036e-4aef-806c-0fc792b88695.PNG)
 
+Request for Access within the Student Profile page:
+![StudentProfile](https://user-images.githubusercontent.com/94626748/159219021-8af18562-38c1-4848-bfca-d90cb53acc5e.jpeg)
+
 **Contributor: **
 Dylan Pietersen ([@dylan2894](https://github.com/dylan2894))
 
