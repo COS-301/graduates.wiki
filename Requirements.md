@@ -291,7 +291,7 @@ Essentially the UI Kit will provide a set of files that contain critical UI comp
         * NFR3 : When the page is reloaded after performing a search or filtering the results, the user should be shown a graphical loading screen while the asynchronous calls are performed.
         * NFR4 : An "AI" approach should be used when performing searches, filtering results and using tags. This is done to maximise the number of relevant results shown to the user. The feature shall attempt to find any student or candidate that may be relevant to the search query even if their profile shows no explicit indication that they are relevant. For example, a search for a networking security expert could display a candidate that is a AI security expert.
 
-*Acceptance Criteria:
+   * Acceptance Criteria:
         * AC1 : A list of student profiles should be shown to the user when the page is opened.
         * AC2 : A user should be able to filter the students profiles that are displayed.
         * AC3 : A user should be able to search for a specific profile using a search bar.
