@@ -109,6 +109,7 @@ Page when editing:
 ![Company Profile(Editing) Wireframe](https://user-images.githubusercontent.com/93655532/159130024-6f23f5a5-f1f0-4efa-bd71-0691c09759a3.png)
 
 **Mockups:**
+![Company Profile](https://user-images.githubusercontent.com/93655532/159204781-5001a0d4-7236-4291-9b37-e40d3d14eed5.jpg)
 
 **Contributor:**
 
