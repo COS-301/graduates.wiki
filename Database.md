@@ -19,7 +19,7 @@
 <img src="https://drive.google.com/uc?export=view&id=1-4yWnUdzr4vi1Ah6-JScBmg-YEGGK_-i">
 
 ## 3. Notifications
-<img src="https://drive.google.com/uc?export=view&id=1S1rMoL5aAmiahYzlf7_Z4ljqa796razL">
+<img src="https://drive.google.com/uc?export=view&id=1zrid_ctlCa8vwUX0sud5m_EoiVl5TeWv">
 
 ## 4. Blog
 <img src="https://drive.google.com/uc?export=view&id=1y4tPHWUF0HGhoFNKPVT5Aw6Zof_pW1g-">
