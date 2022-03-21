@@ -589,9 +589,13 @@ acknowledgements of such requests
 
 Rachel Hamilton, Business Analyst
 March 2022
-    * Project Manager: Isheanesu Joseph Dzingirai
-    * Featured Group: Ada
-    * Description:      
+
+    - Project Manager: Isheanesu Joseph Dzingirai
+
+    - Featured Group: Ada
+
+    - Description:  
+    
 The profile page for the representative of a company. 
 Company Representatives will be able to sign up and sign into their account and have access to their profile where they are able to update and change the data they want on it.  
 The goal is to create a profile that will consist of a company page view, where the representative is able to upload media , profile information, view graduates profile information, and have access to registration and login.   
@@ -603,17 +607,12 @@ Functional Requirements
 1. The company representative must have the ability to create a profile.
 2. The company representative must have the ability to delete a profile.
 3. The company representative must have the ability to edit the profile. 
-        - add/remove media (profile picture, company logo, company feature    videos)
-        
-        - add/remove basic profile information
-        
-        - add/remove links
-        
-        - add/remove company contact details (email, tel, branch locations)
-        
-        - add a short Company description
-        
-        - general information on the company representative      
+        * add/remove media (profile picture, company logo, company feature    videos)
+        * add/remove basic profile information
+        * add/remove links
+        * add/remove company contact details (email, tel, branch locations) 
+        * add a short Company description
+        * general information on the company representative      
 4. The profile must include a private interface that only the company representatives can see which stores their prospective graduates they have scouted.
 5. The company representative must have the ability to contact graduates they have scouted.
 6. The profile must be graduate oriented, thus showing information related to the student.
