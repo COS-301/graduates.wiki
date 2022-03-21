@@ -153,9 +153,11 @@ Steven Schormann ([@Steven-Schormann](https://github.com/Steven-Schormann))
 ### Overview:
 ### Documentation: 
     **Wireframes**
+![image](https://user-images.githubusercontent.com/73448777/159329828-683ae618-bc7a-4869-b8f8-5e40dbe139b8.png)
+
     **Mockups**
 **contributor** 
-
+Sean Nkosi ([@siphoxnkosi](https://github.com/siphoxnkosi))
 ## 8. Students explore
 
 ### Overview:
