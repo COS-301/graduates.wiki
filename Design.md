@@ -197,7 +197,7 @@ The following screenshots show the Student Explore page when just opened, with e
 
 **contributor** 
 
-Daniel Azmanov, u20441135 (@d-azmanov)
+Daniel Azmanov, u20441135 ([@d-azmanov](https://github.com/d-azmanov))
 
 ## 9. Company explore
 
