@@ -170,11 +170,33 @@ Sean Nkosi ([@siphoxnkosi](https://github.com/siphoxnkosi))
 
 ### Overview:
 The Student Explore page will serve as a platform to find potential future employees, or in the case of a student, to find potential business partners.  Based on the signed in user's tags (interests and/or achievements), relevant students profiles will be shown in a brief summary (card) format, detailing important information about the student.  This will aid Companies/Students in their recruitment process by helping them discover and contact graduates that suit their exact business needs.
+
 ### Documentation:
 **Wireframes**
+The following wireframes demonstrate the Student Explore feature layout, components and the flow of the website when certain components are clicked.
 ![COS 301 Student Explore](https://user-images.githubusercontent.com/75583949/159012208-f8f30572-5485-42bd-9fbb-ca34e87675ef.png)
-    **Mockups** 
+
+**Mockups** 
+### Please use the linked Figma project to demonstrate interactive components.
+https://www.figma.com/file/9t9FpGeWPWDKeCv4Y2HlKq/Student-Explore?node-id=0%3A1
+
+### Desktop Mock-ups
+The following screenshots show the Student Explore page when just opened, with expanded filter tabs as well as expanded navigation bar.
+![Screenshot 2022-03-22 at 8 19 21 PM](https://user-images.githubusercontent.com/75583949/159555727-0a07af83-a751-4a43-aad3-2ee833fd165a.png)
+![Screenshot 2022-03-22 at 8 19 57 PM](https://user-images.githubusercontent.com/75583949/159555760-b38bb131-9aa5-4f80-b5e5-add89c731514.png)
+![Screenshot 2022-03-22 at 8 20 13 PM](https://user-images.githubusercontent.com/75583949/159555776-363e725d-b5e4-4b14-99be-19801a193894.png)
+
+### Mobile Mock-ups
+The following screenshots show the Student Explore page when just opened, with expanded student information, with expanded navigation bar and with expanded filter tabs.
+![Screenshot 2022-03-22 at 8 28 21 PM](https://user-images.githubusercontent.com/75583949/159555830-e9d35982-2b66-485a-ac79-705c9fcbcebe.png)
+![Screenshot 2022-03-22 at 8 44 01 PM](https://user-images.githubusercontent.com/75583949/159555848-ae7785b3-bb95-499b-847d-684efbba2f37.png)
+![Screenshot 2022-03-22 at 8 44 11 PM](https://user-images.githubusercontent.com/75583949/159555858-10188d29-9f70-4bac-aeaf-12d443043041.png)
+![Screenshot 2022-03-22 at 8 44 21 PM](https://user-images.githubusercontent.com/75583949/159555871-f543bd4c-0fa4-408a-ae02-283872a43ff7.png)
+
+
+
 **contributor** 
+Daniel Azmanov, u20441135 (@d-azmanov)
 
 ## 9. Company explore
 
