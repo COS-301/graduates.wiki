@@ -137,9 +137,13 @@ The prisma folder will have the following structure:
 ├── prisma
 │   ├── migrations
 │       ├── 20220227164227_initial_user_entity
-│           ├── migration.sql //Contains code that functions as client-side delegate layers to server tier APIs.     
-|	├── 20220311085616_adding_test_entity
-│           ├── migration.sql //Contains code that functions as client-side delegate layers to server tier APIs.
+│           ├── migration.sql //Migration regarding the initial user entity of the database.
+|       ├── 20220227164227_adding_test_entity
+│           ├── migration.sql //Migration regarding the test entity.
+|       ├── 20220227164227_initial_design
+│           ├── migration.sql //Migration regarding the initial design of the database.
+|	├── 20220311085616_altered_blog_fixed_ids
+│           ├── migration.sql //Migration regarding the blog table for the database.
 ```
 
 ### Tools
