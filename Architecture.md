@@ -26,7 +26,7 @@
 5. [Data Architecture](#data-architecture)
 6. [API Architecture](#api-architecture)
 7. [DevOps Architecture](#devops-architecture)
-     - 7.1 [Git-Actions](#gitactions)
+     - 7.1 [Git-Actions](#git actions)
      - 7.2 [Subsystems](#subsystems)
 8. [Testing Architecture](#testing-architecture)
 
