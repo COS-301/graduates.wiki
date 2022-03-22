@@ -190,9 +190,8 @@ Default View:
 On Click/Hover:
 ![Mockup - on click and hover](https://user-images.githubusercontent.com/85834971/159164290-9722a60e-f2d7-47ec-8f72-47137fc948c3.png)
 **contributor** 
-Mobile - Default View:
+Mobile - Default View / On Click:
 ![Mobile Mockup - default](https://user-images.githubusercontent.com/85834971/159532467-0d725b0d-ad50-4d6c-83ba-c5c7e062addb.png)
-Mobile - On Click:
 ![Mobile Mockup - Clicked](https://user-images.githubusercontent.com/85834971/159532545-6f77f287-7a88-4214-b0b2-bc8c416a512a.png)
 
 Charlotte van Zyl ([@arlo216](https://github.com/arlo216))
