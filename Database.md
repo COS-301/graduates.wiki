@@ -24,6 +24,46 @@
 ## 4. Blog
 <img src="https://drive.google.com/uc?export=view&id=1AYXsKVp4VrfzofNy1LEqC1pj5Zz0uwXC">
 
+### 4.1 blog Table
+#### 4.1.1 Description
+Stores the data of blog posts.
+
+#### 4.1.2 Description of Fields
+
+| Field Name  | Description | Datatype |
+| --- | --- | --- |
+| blog_id | Primary key. Unique ID to intentify the blog post | String (cuid) |
+| user_id | Foreign key from user table. Unique ID to identify the author of the post | String |
+| title | The post title to be displayed when viewing | String |
+| content | The post data | String? |
+| date | Stores the date and time at which the blog post was created | DateTime |
+| archived | Indicates whether the post has been archived. Only non-archived blog posts are displayed | Boolean |
+
+### 4.2 blog_comment Table
+#### 4.2.1 Description
+Stores the data of comments made on blog posts.
+
+#### 4.2.2 Description of Fields
+
+| Field Name  | Description | Datatype |
+| --- | --- | --- |
+| comment_id | Primary Key. Unique ID to identify the comment | String (cuid) |
+| blog_id | Foreign key from blog table. Used to identify which blog the comment is posted on | String |
+| user_id | Foreign key from user table. Used to identify which user posted the comment | String |
+| content | The comment data | String |
+| date | Stores the date and time at which the comment was created | DateTime |
+
+### 4.3 blog_media Table
+#### 4.3.1 Description
+Stores information regarding the media used in blog posts.
+
+#### 4.3.2 Description of Fields
+
+| Field Name  | Description | Datatype |
+| --- | --- | --- |
+| blog_id | Partial Key. Foreign key from blog table. Used to identify which blog the media is used on | String |
+| media | Partial Key. Identifies the filename of the media | String |
+
 # Standards
 
 Document revision: 1.1
