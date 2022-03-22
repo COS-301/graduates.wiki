@@ -189,7 +189,7 @@ Default View:
 ![Mockup - default](https://user-images.githubusercontent.com/85834971/159164283-b7661322-4bc8-47e8-a72d-bbdaa2c393ac.png)
 On Click/Hover:
 ![Mockup - on click and hover](https://user-images.githubusercontent.com/85834971/159164290-9722a60e-f2d7-47ec-8f72-47137fc948c3.png)
-Mobile - Default View / On Click:
+Mobile - On Click/Default View:
 ![Combined Mobile mockups-1](https://user-images.githubusercontent.com/85834971/159533772-84946ddb-49a0-46c6-9112-b74c724214b0.png)
 
 **contributor:** 
