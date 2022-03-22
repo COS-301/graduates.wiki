@@ -775,15 +775,15 @@ post_notification (a table for all post notifications – when a company or user
 
 ## API Architecture
 ### Layers:
-#### 1.API Layer
+#### API Layer
 
 This layer contains the resolvers, these resolvers are used to resolve the data that is required and is also used to present the required data by using GraphQL. These resolvers do this by calling the Service layer.
 
-#### 2.Service Layer
+#### Service Layer
 
 This is the layer where all the CQRS services are located. They are the starting point for all the dispatched CQRS queries, events and commands. The services can however not do this directly to the databases, they resolve this problem by calling the Repository Layer.
 
-#### 3.Repository Layer
+#### Repository Layer
 
 This layer is responsible for the connection between the Service layer and the databases. Therefore only the Repository layer elements will be able to communicate with the databases and acquire/send data to the various databases. 
 
