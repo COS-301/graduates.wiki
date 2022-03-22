@@ -313,13 +313,21 @@ UI Kit adaptations for the mobile pwa
 ![image](https://user-images.githubusercontent.com/93663669/158793246-d5799c38-dbbf-4939-a05b-b153a809b4bc.png)
 
     **Mockups**
-![image](https://user-images.githubusercontent.com/93663669/159253558-d0768080-19c2-41ae-938f-5b5879444dae.png)
-![image](https://user-images.githubusercontent.com/93663669/159253583-195903bc-34c4-4ab2-ae32-b29256713285.png)
-![image](https://user-images.githubusercontent.com/93663669/159253609-6ab5a1d0-5af1-4852-af6a-5e6220911cb8.png)
-![image](https://user-images.githubusercontent.com/93663669/159253651-2803d12f-7121-425c-9bc5-649011fd818d.png)
-![image](https://user-images.githubusercontent.com/93663669/159253665-9c9e042f-2bc8-4c83-949b-046d63911562.png)
-![image](https://user-images.githubusercontent.com/93663669/159253691-3904f695-7390-41e2-a68f-3c539f11100f.png)
-![image](https://user-images.githubusercontent.com/93663669/159253710-22be4f87-d3da-4764-bce0-935a983dd726.png)
+![Create User](https://user-images.githubusercontent.com/93663669/159569788-a8b482c6-bbf5-498c-a812-3c239b4fd830.png)
+![Blogs](https://user-images.githubusercontent.com/93663669/159569901-c9c9cd8a-0cf3-48b6-ac67-5495756f3d74.png)
+![Story](https://user-images.githubusercontent.com/93663669/159569963-9a2b8f09-37b2-4e6e-9a2e-5ecfbf626cd4.png)
+![Shorts](https://user-images.githubusercontent.com/93663669/159570005-38848724-7480-4df0-9289-ec2ee21270ea.png)
+![User-A](https://user-images.githubusercontent.com/93663669/159570230-8743b743-fc68-43bb-aa7b-d046b9392a2a.png)
+![Users-B](https://user-images.githubusercontent.com/93663669/159570160-b3a7fca0-a099-40d6-8665-6d06818ba239.png)
+![Roles](https://user-images.githubusercontent.com/93663669/159570273-d523365e-a418-4758-86ad-8626cdc2a12e.png)
+![User-A-Mobile](https://user-images.githubusercontent.com/93663669/159570356-beb9e64d-9787-479b-944d-cea8e8d37796.png)
+![Users-B-Mobile](https://user-images.githubusercontent.com/93663669/159570393-97940c84-a152-47a1-b6ff-ff296c9b8c55.png)
+![Story-Mobile](https://user-images.githubusercontent.com/93663669/159570447-f5ca724d-3aa4-41ff-87c9-36df2ac9f85a.png)
+![Shorts-Mobile](https://user-images.githubusercontent.com/93663669/159570489-4e00f9b5-de12-4663-badf-dac603053ef1.png)
+![Role-Mobile](https://user-images.githubusercontent.com/93663669/159570543-d18bfa3a-10fd-451b-9aaf-4829342d5196.png)
+![CreateUser-Mobile](https://user-images.githubusercontent.com/93663669/159570585-8ff9983e-e4e1-4ed5-906d-44c519828476.png)
+![Blogs-Mobile](https://user-images.githubusercontent.com/93663669/159570618-fe880a58-5e3b-4180-aa73-579f782872ff.png)
+
 
 **contributor**
 Tariq Carrim 
