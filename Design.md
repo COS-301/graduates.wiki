@@ -196,6 +196,7 @@ The following screenshots show the Student Explore page when just opened, with e
 ![Screenshot 2022-03-22 at 8 44 21 PM](https://user-images.githubusercontent.com/75583949/159555871-f543bd4c-0fa4-408a-ae02-283872a43ff7.png)
 
 **contributor** 
+
 Daniel Azmanov, u20441135 (@d-azmanov)
 
 ## 9. Company explore
