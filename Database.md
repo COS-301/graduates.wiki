@@ -22,7 +22,7 @@
 <img src="https://drive.google.com/uc?export=view&id=1zrid_ctlCa8vwUX0sud5m_EoiVl5TeWv">
 
 ## 4. Blog
-<img src="https://drive.google.com/uc?export=view&id=1y4tPHWUF0HGhoFNKPVT5Aw6Zof_pW1g-">
+<img src="https://drive.google.com/uc?export=view&id=1AYXsKVp4VrfzofNy1LEqC1pj5Zz0uwXC">
 
 # Standards
 
