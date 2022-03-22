@@ -230,10 +230,10 @@ Notifications will be used in different aspects such as sign up and email valida
 **Mockups:** 
 **This was an initial Mockup using Angular Material without the UI Kit.**
 ![First Wireframe Mockup Prototype](https://user-images.githubusercontent.com/100368346/158453492-96c1fac6-a83d-4318-bacb-723b9b9c4952.PNG)
-**Using UI Kit 2.0.**
+**Using UI Kit 2.0 and Mobile version respectively**
 ![image](https://user-images.githubusercontent.com/100368346/159452986-d8deef8c-2a34-4064-bef1-f1d7e4cc0aa3.png)
-**Using PWA/Mobile team guidelines.**
 ![image](https://user-images.githubusercontent.com/100368346/159456070-dcb82084-bfcb-491e-8341-25be40d10cde.png)
+
 **Contributor:** 
 Aryan Ramnand (@Aramnand)
 
