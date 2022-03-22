@@ -10,12 +10,13 @@
     - 1.5 [Tools](#tools)
 2. [Design Architecture](#design-architecture)
 3. [UI Architecture](#ui-architecture)
+    - 3.1 [Shared Styling](#styling)
     - 3.2 [NGXS](#ngxs)
-       - 3.1.1 [Overview](#ngxs-overview)
-       - 3.1.2 [Store](#ngxs-store)
-       - 3.1.3 [Actions](#ngxs-actions)
-       - 3.1.4 [State](#ngxs-state)
-       - 3.1.5 [Selects](#ngxs-selects)
+       - 3.2.1 [Overview](#ngxs-overview)
+       - 3.2.2 [Store](#ngxs-store)
+       - 3.2.3 [Actions](#ngxs-actions)
+       - 3.2.4 [State](#ngxs-state)
+       - 3.2.5 [Selects](#ngxs-selects)
 4. [Service Architecture](#service-architecture)
     - 4.1 [NestJS CQRS](#nestjs-cqrs)
         - 4.1.1 [Commands](#commands)
@@ -161,6 +162,9 @@ The tools folder will have the following structure:
 ## Design Architecture
 
 ## UI Architecture
+##Styling
+For global styling that is constant throughout the solution, we will be using the ``styles.scss`` file located in ``graduates/apps/client/src/``
+This will also be the place where the global color pallet of the solution will reside
 ## NGXS
 ### NGXS Overview
 A very important aspect of our client is that is has to be Stateful. To ensure this we will be using NGXS and it’s 4 main concepts. Below is a very brief example of how the 4 concepts of NGXS work, but for more examples and more difficult features of NGXS state management, the documentation has a lot of examples and go into further depth.
