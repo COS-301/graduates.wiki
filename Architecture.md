@@ -770,10 +770,10 @@ post_notification (a table for all post notifications – when a company or user
 ```
 
 ## API Architecture
-### Layers:
-1.	API Layer
-2.	Service Layer
-3.	Repository Layer
+### Layers
+API Layer
+Service Layer
+Repository Layer
 
 ## DevOps Architecture
 
