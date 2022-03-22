@@ -26,6 +26,7 @@
 5. [Data Architecture](#data-architecture)
 6. [API Architecture](#api-architecture)
 7. [DevOps Architecture](#devops-architecture)
+     - 7.1 [GIT-FLOW](#gitflow)
 8. [Testing Architecture](#testing-architecture)
 
 ## Project Layout
