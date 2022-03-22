@@ -775,17 +775,18 @@ post_notification (a table for all post notifications – when a company or user
 
 ## API Architecture
 ### Layers:
+ The API architecture is devised into 3 main layers, which specify where their specific files and applications will be stored in the repository.These layers are namely:
 #### API Layer
 
-This layer contains the resolvers, these resolvers are used to resolve the data that is required and is also used to present the required data by using GraphQL. These resolvers do this by calling the Service layer.
+ This layer contains the resolvers, these resolvers are used to resolve the data that is required and is also used to present the required data by using GraphQL. These resolvers do this by calling the Service layer.
 
 #### Service Layer
 
-This is the layer where all the CQRS services are located. They are the starting point for all the dispatched CQRS queries, events and commands. The services can however not do this directly to the databases, they resolve this problem by calling the Repository Layer.
+ This is the layer where all the CQRS services are located. They are the starting point for all the dispatched CQRS queries, events and commands. The services can however not do this directly to the databases, they resolve this problem by calling the Repository Layer.
 
 #### Repository Layer
 
-This layer is responsible for the connection between the Service layer and the databases. Therefore only the Repository layer elements will be able to communicate with the databases and acquire/send data to the various databases. 
+ This layer is responsible for the connection between the Service layer and the databases. Therefore only the Repository layer elements will be able to communicate with the databases and acquire/send data to the various databases. 
 
 ## DevOps Architecture
 
