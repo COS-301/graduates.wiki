@@ -27,6 +27,7 @@
 6. [API Architecture](#api-architecture)
 7. [DevOps Architecture](#devops-architecture)
      - 7.1 [Git-flow](#gitflow)
+     - 7.2 [PipeLine](#pipeline)
 8. [Testing Architecture](#testing-architecture)
 
 ## Project Layout
@@ -774,6 +775,10 @@ post_notification (a table for all post notifications – when a company or user
 
 ### Gitflow
 https://nx.dev/ci/monorepo-ci-github-actions
+
+### Subsystems
+![image](https://user-images.githubusercontent.com/92848541/159452528-d890d182-5435-4eae-b30d-8d18c852e791.png)
+Image taken from CI/CD team documentation
 
 
 ## Testing Architecture
