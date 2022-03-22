@@ -26,7 +26,7 @@
 5. [Data Architecture](#data-architecture)
 6. [API Architecture](#api-architecture)
 7. [DevOps Architecture](#devops-architecture)
-     - 7.1 [GIT-FLOW](#gitflow)
+     - 7.1 [Git-flow](#gitflow)
 8. [Testing Architecture](#testing-architecture)
 
 ## Project Layout
@@ -772,7 +772,7 @@ post_notification (a table for all post notifications – when a company or user
 
 ## DevOps Architecture
 
-### Guide for Github actions
+### Gitflow
 https://nx.dev/ci/monorepo-ci-github-actions
 
 
