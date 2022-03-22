@@ -162,7 +162,7 @@ The tools folder will have the following structure:
 ## Design Architecture
 
 ## UI Architecture
-##Styling
+## Styling
 For global styling that is constant throughout the solution, we will be using the ``styles.scss`` file located in ``graduates/apps/client/src/``
 This will also be the place where the global color pallet of the solution will reside
 ## NGXS
