@@ -189,11 +189,10 @@ Default View:
 ![Mockup - default](https://user-images.githubusercontent.com/85834971/159164283-b7661322-4bc8-47e8-a72d-bbdaa2c393ac.png)
 On Click/Hover:
 ![Mockup - on click and hover](https://user-images.githubusercontent.com/85834971/159164290-9722a60e-f2d7-47ec-8f72-47137fc948c3.png)
-**contributor** 
 Mobile - Default View / On Click:
-![Mobile Mockup - default](https://user-images.githubusercontent.com/85834971/159532467-0d725b0d-ad50-4d6c-83ba-c5c7e062addb.png)
-![Mobile Mockup - Clicked](https://user-images.githubusercontent.com/85834971/159532545-6f77f287-7a88-4214-b0b2-bc8c416a512a.png)
+![Combined Mobile mockups-1](https://user-images.githubusercontent.com/85834971/159533772-84946ddb-49a0-46c6-9112-b74c724214b0.png)
 
+**contributor** 
 Charlotte van Zyl ([@arlo216](https://github.com/arlo216))
 
 ## 10. Students' blog
