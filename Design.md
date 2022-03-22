@@ -382,6 +382,6 @@ The status page displays what is being hosted, version number, health check and 
     **Mockups**
 ![Hosting Mockup](https://user-images.githubusercontent.com/93927619/159563519-7f51dcae-b332-4e2c-94bb-0cb6f0efc8bc.png)
 **contributor**
-Musa Mabasa
+Musa Besmond Mabasa
 
 
