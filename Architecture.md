@@ -782,15 +782,6 @@ https://nx.dev/ci/monorepo-ci-github-actions
 3.	End to End Testing Phase
 4.	Usability Testing Phase
 
-Unit Testing:
-Testing is done without dependencies on individual modules within the team’s environment.
-
-Integration Testing:
-Test interactions and dependencies between modules and libraries, prioritize the parts only dependent within your own team’s feature, then move toward testing integration with modules/libraries outside of your features. Communicate with the other teams’ testers.
-
-End-To-End Testing:
-Tests are run from start to end to ensure the program behaves as expected. Thus this would be a “completed” part of the program that needs to have its functionality checked. The testers will need to coordinate with each other on this.
-
 #### Steps to be performed at Phases 1 and 2 (Jest):
 1.	Libraries and modules are written and implemented, afterwards tests need to be written by the involved developer(s).
 2.	Upon completed implementation and written tests, the tester will review the modules and libraries and determine whether the tests are adequate or 
@@ -810,21 +801,24 @@ Tests are run from start to end to ensure the program behaves as expected. Thus 
 
 ### Protocol for logging tests:
 #### Format:
-Commit Hash:42eeff
-Status:Passed/Failed
-Date:yyyy/mm/dd
-Tester(s):Bob Ross, Ben Stiller
-Developer(s):Timbur Lee
-Description:Commit Title if passed and Error explanation if failed (short)
+
+```
+Commit Hash:          42eeff
+Status:               Passed/Failed
+Date:                 yyyy/mm/dd
+Tester(s):            Bob Ross, Ben Stiller
+Developer(s):         Timbur Lee
+Description:          Commit Title if passed and Error explanation if failed (short)
+```
 
 #### Procedures for tests:
 **1. Pass**
-i. Log the test with the given format.
-ii. Move the segment to the next phase if applicable.
+- i.  Log the test with the given format.
+- ii. Move the segment to the next phase if applicable.
 
 **2. Fail**
-i. Log the test with the given format.
-ii. Open a GitHub Issue with the same format and titled “Failed Test”.
-iii. Notify the involved developer(s).
-iv. Await valid and passed test results then close the GitHub Issue (only allowed by testers).
-v. Follow “Pass” step.
+- i.   Log the test with the given format.
+- ii.  Open a GitHub Issue with the same format and titled “Failed Test”.
+- iii. Notify the involved developer(s).
+- iv.  Await valid and passed test results then close the GitHub Issue (only allowed by testers).
+- v.   Follow “Pass” step.
