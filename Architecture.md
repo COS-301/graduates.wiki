@@ -27,7 +27,7 @@
 6. [API Architecture](#api-architecture)
 7. [DevOps Architecture](#devops-architecture)
      - 7.1 [Git-flow](#gitflow)
-     - 7.2 [PipeLine](#pipeline)
+     - 7.2 [Subsystems](#subsystems)
 8. [Testing Architecture](#testing-architecture)
 
 ## Project Layout
