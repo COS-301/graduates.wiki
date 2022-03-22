@@ -192,7 +192,8 @@ On Click/Hover:
 Mobile - Default View / On Click:
 ![Combined Mobile mockups-1](https://user-images.githubusercontent.com/85834971/159533772-84946ddb-49a0-46c6-9112-b74c724214b0.png)
 
-**contributor** 
+**contributor:** 
+
 Charlotte van Zyl ([@arlo216](https://github.com/arlo216))
 
 ## 10. Students' blog
