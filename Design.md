@@ -380,6 +380,7 @@ The status page displays what is being hosted, version number, health check and 
     **Wireframes**
 ![Hosting page1](https://user-images.githubusercontent.com/93927619/159130464-010dfa73-e64e-4c3f-bf2f-9455ee40de0f.png)
     **Mockups**
+![Hosting Mockup](https://user-images.githubusercontent.com/93927619/159563519-7f51dcae-b332-4e2c-94bb-0cb6f0efc8bc.png)
 **contributor**
 Musa Mabasa
 
