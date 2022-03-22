@@ -25,6 +25,10 @@
     - 4.2 [File Structure](#file-structure)
 5. [Data Architecture](#data-architecture)
 6. [API Architecture](#api-architecture)
+     - 6.1 [Layers](#layers)
+        - 6.1.1 [API Layer](#api-layer)
+        - 6.1.2 [Service Layer](#service-layer)
+        - 6.1.3 [Repository layer](#repository-layer)
 7. [DevOps Architecture](#devops-architecture)
      - 7.1 [Git-Actions](#git-actions)
      - 7.2 [Subsystems](#subsystems)
@@ -137,13 +141,9 @@ The prisma folder will have the following structure:
 ├── prisma
 │   ├── migrations
 │       ├── 20220227164227_initial_user_entity
-│           ├── migration.sql //Migration regarding the initial user entity of the database.
-|       ├── 20220227164227_adding_test_entity
-│           ├── migration.sql //Migration regarding the test entity.
-|       ├── 20220227164227_initial_design
-│           ├── migration.sql //Migration regarding the initial design of the database.
-|	├── 20220311085616_altered_blog_fixed_ids
-│           ├── migration.sql //Migration regarding the blog table for the database.
+│           ├── migration.sql //Contains code that functions as client-side delegate layers to server tier APIs.     
+|	├── 20220311085616_adding_test_entity
+│           ├── migration.sql //Contains code that functions as client-side delegate layers to server tier APIs.
 ```
 
 ### Tools
@@ -774,10 +774,18 @@ post_notification (a table for all post notifications – when a company or user
 ```
 
 ## API Architecture
-### Layers
-API Layer
-Service Layer
-Repository Layer
+### Layers:
+#### 1.API Layer
+
+This layer contains the resolvers, these resolvers are used to resolve the data that is required and is also used to present the required data by using GraphQL. These resolvers do this by calling the Service layer.
+
+#### 2.Service Layer
+
+This is the layer where all the CQRS services are located. They are the starting point for all the dispatched CQRS queries, events and commands. The services can however not do this directly to the databases, they resolve this problem by calling the Repository Layer.
+
+#### 3.Repository Layer
+
+This layer is responsible for the connection between the Service layer and the databases. Therefore only the Repository layer elements will be able to communicate with the databases and acquire/send data to the various databases. 
 
 ## DevOps Architecture
 
