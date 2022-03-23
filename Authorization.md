@@ -15,6 +15,10 @@
 ## Backend
 
 ## Database
+### Communication with Data-engineers
+Through splint 1 a large amount of communication was made with The Data-engineering team as to create a documentation for the standards
+of the database code and data calling the database.
+A meeting was held as to prepare the schema for the database and with our feature being authorization my 
 
 ## Testing Plan
    ### Unit Testing:
