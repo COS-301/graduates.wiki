@@ -44,6 +44,8 @@ listed companies. These companies will have to be thoroughly investigated as to 
 * Creating and inserting all mock test data for testing purposes.
 ### Problems
 The creation of all the edge cases as to be able to fully test the implementation of the authorization feature so that no unauthorized individuals may break the system.
+### Working on Problem
+As the implementation of the authorization feature continues most edge causes will be discovered with the communication between different groups i.e. the admin console group will need certain admin authorities and thus will need form new edge cases.
 
 
 
