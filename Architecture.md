@@ -866,6 +866,7 @@ blog_comment (the table used to store information on the comments left on user b
 https://nx.dev/ci/monorepo-ci-github-actions
 
 ### Subsystems
+![image](https://user-images.githubusercontent.com/92848541/159785799-6e5c76b2-74da-4026-81dc-22feeacb9e6e.png)
 
 Image taken from CI/CD team documentation
 
