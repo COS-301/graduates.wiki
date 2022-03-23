@@ -299,8 +299,10 @@ Default View:
 ![Mockup - default](https://user-images.githubusercontent.com/85834971/159164283-b7661322-4bc8-47e8-a72d-bbdaa2c393ac.png)
 On Click/Hover:
 ![Mockup - on click and hover](https://user-images.githubusercontent.com/85834971/159164290-9722a60e-f2d7-47ec-8f72-47137fc948c3.png)
-Mobile - On Click/Default View:
-![Combined Mobile mockups-1](https://user-images.githubusercontent.com/85834971/159533772-84946ddb-49a0-46c6-9112-b74c724214b0.png)
+Mobile - Default:
+![Mobile Mockup - Default](https://user-images.githubusercontent.com/85834971/159771201-ca2d9275-6353-430b-9d2d-85f6d8532d02.png)
+Mobile - On Click:
+![Mobile Mockup - On Click](https://user-images.githubusercontent.com/85834971/159771231-b300b3da-23dd-41e3-8067-83d54378179c.png)
 
 **contributor:** 
 
