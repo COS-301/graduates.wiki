@@ -3,4 +3,4 @@ This is the documentation following the SRS format
 
 [SRS document for Feature Group SQL.pdf](https://drive.google.com/file/d/1V3jbczTGuODSodD0VJpCCCpzXuQ-sha8/view?usp=sharing)
 
-[SRS document for Feature Group VisualBasic.pdf](https://drive.google.com/file/d/1V3jbczTGuODSodD0VJpCCCpzXuQ-sha8/view?usp=sharing))
+[SRS document for Feature Group VisualBasic.pdf](https://drive.google.com/file/d/1V3jbczTGuODSodD0VJpCCCpzXuQ-sha8/view?usp=sharing)
