@@ -11,27 +11,42 @@ The UI Kit design that will be used to create the UI Kit and its components for 
 ### Documentation:
 
 **First Draft:**
-This first draft was intended as a starting point for the UI Kit design.The UI Kit was designed by Matthew Marsden (u18080368) using Adobe XD for the creation of the wireframes. Inspiration was drawn from the Bootstrap UI Kit example in Adobe XD for the various components and the colour scheme used was taken from the UP Logo.
+This first draft was intended as a starting point for the UI Kit design.The UI Kit was designed using Adobe XD for the creation of the wireframes. Inspiration was drawn from the Bootstrap UI Kit example in Adobe XD for the various components and the colour scheme used was taken from the UP Logo.
 
 **First Draft Original Document:**
 https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sharing
 
-**First Draft Wireframes:**
-![Dropdown Menu](https://user-images.githubusercontent.com/100847114/158440294-60a8210f-e950-48a6-aaf0-912b9a041bb2.png)
-![Footer](https://user-images.githubusercontent.com/100847114/158440299-c9fe7b44-ef0f-4ad3-b920-e3cc13605317.png)
-![Header](https://user-images.githubusercontent.com/100847114/158440306-2a146ade-dcb5-4e3a-acce-5dc08070dee1.png)
-![Header-1](https://user-images.githubusercontent.com/100847114/158440312-3c629b21-6fbb-4b26-82a0-824eafb5203e.png)
-![Navigation Bar-Examples](https://user-images.githubusercontent.com/100847114/158440322-475ea871-0f2e-42e5-9176-9fc23ee0315e.png)
-![Cards-1](https://user-images.githubusercontent.com/100847114/158440328-46f35d17-c5c3-412b-ac10-1f847ebebcd2.png)
-![Footer-1](https://user-images.githubusercontent.com/100847114/158440331-4a9203b1-5591-44c8-aa45-fa4d6a38e789.png)
-![Header – 1](https://user-images.githubusercontent.com/100847114/158440342-b5ff4cf4-3b51-4c06-9219-6f895087e8dd.png)
-![Header – 2](https://user-images.githubusercontent.com/100847114/158440344-7c67c514-a1a1-4264-b658-7a841aac9746.png)
-![Navigation Bar-Horizontal](https://user-images.githubusercontent.com/100847114/158440346-45d484d1-9419-4916-8456-6c83876c9c4b.png)
-![Navigation Bar-Vertical](https://user-images.githubusercontent.com/100847114/158440350-41fd5105-c76e-4c1c-97da-2848d0116202.png)
-![Tabs](https://user-images.githubusercontent.com/100847114/158440358-d18d545c-d7f0-4d93-80b0-8d9704638e4d.png)
-![Buttons](https://user-images.githubusercontent.com/100847114/158440360-3e7fa2cc-6e55-434d-a3f8-aff6b4dbf28b.png)
-![Cards](https://user-images.githubusercontent.com/100847114/158440363-a5781e05-b701-4638-8aee-4581f25e6f72.png)
-![Colours](https://user-images.githubusercontent.com/100847114/158440369-494ed1ae-6396-4e5f-a289-c0bceb2462ac.png)
+**First Draft Wireframes Preview:**
+https://xd.adobe.com/view/708a8731-1ab7-402a-adfd-d691194b24b0-25d9/
+
+**Final Version 1.0:**
+The final version 1.0 was created based off the the first draft and the first designers meeting around the UI Kit design, the main changes were the removal of multiple designs for all UI Kit components, revision of header and footer designs and the addition of templates for possible design combinations.
+
+**Final Version 1.0 Original Document:**
+https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sharing
+
+**Final Version 1.0 Wireframes Preview:**
+https://xd.adobe.com/view/6e6af053-a90c-4ac9-9051-0e3a29915ded-3b39/
+
+**Final Version 2.0:**
+The final version 2.0 was the first complete design and the base for all additions to the UI Kit designs. Removal of all but one design for each component was done (card colour combinations were still present as they are interchangeable) as well as a final template design. Revision to the colour palate was also done both in presentation and in colour additions. As this is the first complete base design, images for it will be shown below.
+
+**Final Version 2.0 Original Document:**
+https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sharing
+
+**Final Version 2.0 Wireframes:**
+![Tabs](https://user-images.githubusercontent.com/100847114/159696495-3877f690-a9ee-43ab-897a-1c761241bae2.png)
+![Template](https://user-images.githubusercontent.com/100847114/159696507-bf3f2cd5-39fe-4821-958e-31c529558dd2.png)
+![Buttons](https://user-images.githubusercontent.com/100847114/159696509-0dd5db86-499d-40cf-a974-e4fe837cbfdb.png)
+![Cards](https://user-images.githubusercontent.com/100847114/159696512-6b8a5973-025f-485d-b3c0-ff69d2e63f40.png)
+![Colours](https://user-images.githubusercontent.com/100847114/159696517-358990da-1a0e-4255-9219-d46933d18394.png)
+![Dropdown Menu](https://user-images.githubusercontent.com/100847114/159696519-7664b5ae-dda7-4caf-a7d9-ebc3188c0c9d.png)
+![Footer](https://user-images.githubusercontent.com/100847114/159696521-56f45084-0110-4a9a-add4-bbc41cdd41ae.png)
+![Header](https://user-images.githubusercontent.com/100847114/159696524-7e34e4ca-e0ea-4ec7-b5a2-a1b703646e7f.png)
+![Navigation Bar](https://user-images.githubusercontent.com/100847114/159696527-b881d36f-994a-434f-9776-a1800a159652.png)
+
+
+**Contributor:**  Matthew Marsden
 
 
 ## 2. Mobile(PWA)
@@ -52,7 +67,6 @@ The Mobile/PWA Designer's responsibility is to ensure mobile-friendliness/respon
 ![mat2](https://user-images.githubusercontent.com/77021097/159168135-be1f5802-f500-4443-917b-7acfea762fc7.png)
 
 ![mat4](https://user-images.githubusercontent.com/77021097/159169881-09048be0-17ec-4d4d-8e82-2f7d0fba099c.png)
-
 
 **Mockups:**
 
