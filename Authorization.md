@@ -17,7 +17,7 @@
 ## Database
 ### Summary of what was done:
 * Communicated with the other data-engineer to create a format for which to code in the database schema and files.
-* Communicated and created the schema with the other data-engineers for the general permissions and roll permissions.
+* Communicated and created the schema with the other data-engineers for the general permissions and roll permissions of the different users.
 * Created mock entities to the state which permissions different users will have based on the request that they send through i.e.
 (Users can create stories, but can't create Admins) 
 * Created a mock repository to simulate getting data from a database using the basic CRUD operations.
