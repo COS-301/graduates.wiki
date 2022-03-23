@@ -530,18 +530,6 @@ The 1.0 version release will be focused on implementing the UI and basic infrast
 
         * FR5: All of the features of the web app should function as expected on a mobile app. 
 
-        * FR6: The web app should be student oriented, thus showing information related to the student.
-            
-            -The web page should display pages that relate to students. These are:
-                          
-                            -the login page 
-                            
-                            -Company explore page 
-                            
-                            -student profile page 
-                            
-                            -the splash screen 
-
 
     * Non-functional requirements:
         * NFR1: The web app should be linkable, the user should have the ability to link to the using a specific URL without the need for an app store or a complicated installation procedure.
@@ -549,12 +537,13 @@ The 1.0 version release will be focused on implementing the UI and basic infrast
         * NFR2: the web app should have a look that aligns with the UI of the graduates portal.
 
         * NFR3: The performance of the web app should be similar to that of a mobile app, hence the user experience should be similar. The following metrics can be considered to ensure the web app performs optimally: 
-            
-            -Loading speed: The speed at which a window's visual elements are loaded when the user is navigating through the web app on their local device. This should not falter when the network connection is inconsistent 
-            
-            -Smoothness: transitions and animations if the window should render at a consistent frame rate and appear to be seamless on the web app. 
-            
-            -Runtime Responsiveness: the speed at which the window can respond to the user's interaction should be similar or faster when compared to the web app. 
+          - Time to interactive: The time it takes from when the application loads to the user being able to interact with it should be under 3.8 seconds.
+         -First contentful paint: The time at which the first text or image is painted should be under 1.8 seconds.
+         -Speed Index: How quickly content is visually displayed during page load should be under 3.4 seconds.
+         -The largest contentful paint: The render time of the largest image or text block visible within the view-port, relative to when the page first started loading should be under 2.5 seconds.
+         -Total blocking time: The total amount of time that the application’s pages are blocked from responding to user input should be under 0.2 seconds.
+       -Cumulative layout shift: The largest burst of layout shift of layout shift scores for every unexpected layout shift that occurs during the entire lifespan of a page should have a score of 0.1 or less.  
+
 
     * Acceptance Criteria:
        -When the user clicks on the install icon on the URL bar, they should be able to see the web app icon on the home screen of the respective device. 
