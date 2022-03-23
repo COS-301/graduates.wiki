@@ -21,6 +21,21 @@
 ## 3. Notifications
 <img src="https://drive.google.com/uc?export=view&id=1zrid_ctlCa8vwUX0sud5m_EoiVl5TeWv">
 
+### 3.1 notifications Table
+#### 3.1.1 Description
+Stores the data of all user notification types.
+
+#### 3.1.2 Description of Fields
+
+| Field Name  | Description | Datatype |
+| --- | --- | --- |
+| notification_id | Primary key, used to uniquely identify notification. | CUID |
+| user_id_to | Foreign key from user table, used to identify the source(actor) of the notification. (Can be nullable; if null, notification is from the system) | CUID |
+| user_id_from | Foreign Key from user table, used to identify the destination(notifier) of the notification.  | CUID |
+| data | A JSON Object of varying formats with the relevant information: notification_type, etc. |JSON |
+| date | Stores the date and time of the notification creation. | DateTime |
+| seen | Indicates whether the notification has been marked as seen, only unseen notifications will be displayed in the notifications tab. | Boolean |
+
 ## 4. Blog
 <img src="https://drive.google.com/uc?export=view&id=1AYXsKVp4VrfzofNy1LEqC1pj5Zz0uwXC">
 
@@ -32,7 +47,7 @@ Stores the data of blog posts.
 
 | Field Name  | Description | Datatype |
 | --- | --- | --- |
-| blog_id | Primary key. Unique ID to intentify the blog post | String (cuid) |
+| blog_id | Primary key. Unique ID to identify the blog post | String (cuid) |
 | user_id | Foreign key from user table. Unique ID to identify the author of the post | String |
 | title | The post title to be displayed when viewing | String |
 | content | The post data | String? |
