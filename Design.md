@@ -72,7 +72,7 @@ https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sha
 **Final Version 4.0 (Mobile inclusion) Wireframes Preview:**
 https://xd.adobe.com/view/71851d74-ae93-4208-b7ea-146d761c4084-24d6/
 
-**Contributor:**  Matthew Marsden
+**Contributor:**  MatthewRobinMarsden (Matthew Marsden)
 
 
 ## 2. Mobile(PWA)
