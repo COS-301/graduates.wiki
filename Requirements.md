@@ -539,9 +539,13 @@ The 1.0 version release will be focused on implementing the UI and basic infrast
         * NFR3: The performance of the web app should be similar to that of a mobile app, hence the user experience should be similar. The following metrics can be considered to ensure the web app performs optimally: 
           - Time to interactive: The time it takes from when the application loads to the user being able to interact with it should be under 3.8 seconds.
          -First contentful paint: The time at which the first text or image is painted should be under 1.8 seconds.
+
          -Speed Index: How quickly content is visually displayed during page load should be under 3.4 seconds.
+
          -The largest contentful paint: The render time of the largest image or text block visible within the view-port, relative to when the page first started loading should be under 2.5 seconds.
+
          -Total blocking time: The total amount of time that the application’s pages are blocked from responding to user input should be under 0.2 seconds.
+
        -Cumulative layout shift: The largest burst of layout shift of layout shift scores for every unexpected layout shift that occurs during the entire lifespan of a page should have a score of 0.1 or less.  
 
 
