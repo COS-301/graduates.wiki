@@ -187,23 +187,21 @@ Primary page:
 Page when editing:
 ![Company Profile(editing)](https://user-images.githubusercontent.com/93655532/159214624-ede614a7-cb61-4a1f-9e26-a26694f87ec7.jpg)
 
--Banner changes colour when hovered over.
-
+-Banner changes colour when hovered over, once clicked the file explorer will open allowing the user to select a new image.
 -Buttons to save changes while editing the page are available.
-
 -The settings icon has become a save icon to save all changes and get out of editing mode.
 
 File explorer to upload new banner image:
-
 ![Image Explorer](https://user-images.githubusercontent.com/93655532/159214734-e7f7e904-3fe7-4950-b1d3-280f15df1ade.png)
 
 Popup to edit the company representatives:
-
 ![Representative Editor](https://user-images.githubusercontent.com/93655532/159214821-774b7969-d37d-45b9-be74-273db0613a7e.png)
 
 Popup to edit the company socials:
-
 ![Socials Editor](https://user-images.githubusercontent.com/93655532/159214875-9a373fc3-8b6c-4a17-a193-5b7956778ac8.png)
+
+Mobile version:
+![Company Profile(mobile)](https://user-images.githubusercontent.com/93655532/159706874-8b43792e-b1a9-4b4a-9ce2-aeda8e8f5e5b.png)
 
 **Contributor:**
 
