@@ -15,10 +15,21 @@
 ## Backend
 
 ## Database
-### Communication with Data-engineers
-Through splint 1 a large amount of communication was made with The Data-engineering team as to create a documentation for the standards
-of the database code and data calling the database.
-A meeting was held as to prepare the schema for the database and with our feature being authorization my 
+### Summary of what was done:
+* Communicated with the other data-engineer to create a format for which to code in the database schema and files.
+* Communicated and created the schema with the other data-engineers for the general permissions and roll permissions.
+* Created mock entities to the state which permissions different users will have based on the request that they send through i.e.
+(Users can create stories, but can't create Admins) 
+* Created a mock repository to simulate getting data from a database using the basic CRUD operations.
+* Created mock tests to simulate the calling of the repository functions and making sure that a desired response is received.
+* Started creating mock data for the database edge cases.
+### What has to be done for Splint 2
+* Creating a fully functional repository with all necessary CRUD operations.
+* Creating tests for the repository to fully test most if not all edge cases.
+* Creating and inserting all mock test data for testing purposes.
+###Problems
+The creation of all the edge cases as to be able to fully test the implementation of the authorization feature so that no unauthorized individuals may break the system.
+
 
 ## Testing Plan
    ### Unit Testing:
