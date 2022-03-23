@@ -61,7 +61,16 @@ https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sha
 **Final Version 3.0 Wireframes Preview:**
 https://xd.adobe.com/view/ee695777-1c99-4f58-bfe2-af89ad3d22bd-bb3a/
 
+&nbsp;&nbsp;&nbsp;&nbsp;
 
+**Final Version 4.0 (Mobile inclusion):**
+The final version 4.0 included mobile components that needed to be redesigned for scalability. The designs were based off of Tshego Manthata's (@SeePeeYou) designs as well as feedback.
+
+**Final Version 4.0 (Mobile inclusion) Original Document:**
+https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sharing
+
+**Final Version 4.0 (Mobile inclusion) Wireframes Preview:**
+https://xd.adobe.com/view/71851d74-ae93-4208-b7ea-146d761c4084-24d6/
 
 **Contributor:**  Matthew Marsden
 
