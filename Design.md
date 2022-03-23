@@ -300,7 +300,8 @@ Default View:
 On Click/Hover:
 ![Mockup - on click and hover](https://user-images.githubusercontent.com/85834971/159164290-9722a60e-f2d7-47ec-8f72-47137fc948c3.png)
 Mobile - Default/On Click:
-[Doc1.pdf](https://github.com/COS-301/graduates/files/8335705/Doc1.pdf)
+![Mobile Mockup - Default](https://user-images.githubusercontent.com/85834971/159773594-7075c64b-8902-44cc-91cd-3daf7356378e.png) 
+![Mobile Mockup - On Click](https://user-images.githubusercontent.com/85834971/159773648-e54d9f88-8155-4e18-91eb-0f7eae6e98cf.png)
 
 **contributor:** 
 
