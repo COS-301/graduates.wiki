@@ -418,6 +418,8 @@ The above page contains the name of file, file extension, the various icons (del
 
 Here is the link to the [Wireframes](https://www.figma.com/file/zs2o9pIHvW0vjsaflh3dKl/Wireframe?node-id=104%3A2)
 
+**Kindly zoom out to see all frames, both mobile and Desktop view are in the same page because of the limited access to certain features on the free subscription**
+
     **Mockups**
 Here are the Mockups
 ![image](https://user-images.githubusercontent.com/85843032/159142419-f126a9e9-7237-444f-a6da-6153a9adaa40.png)
@@ -460,6 +462,7 @@ Mobile view of link from clicking on any of the options in the picture above
 
 
 Here is the link to the [Mockups](https://www.figma.com/file/CV8NdCVQ3qRRASdhacoHIg/MockUp?node-id=8%3A873)
+
 **Kindly zoom out to see all starting frames of the prototypes, both mobile and Desktop view are in the same page because of the limited access to certain features on the free subscription**
 
 **contributor** 
