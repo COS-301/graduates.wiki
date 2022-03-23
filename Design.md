@@ -34,7 +34,39 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
 ![Colours](https://user-images.githubusercontent.com/100847114/158440369-494ed1ae-6396-4e5f-a289-c0bceb2462ac.png)
 
 
-## 2. Login 
+## 2. Mobile(PWA)
+
+### Overview:
+
+### Documentation:
+**Wireframes**
+
+**Mobile screen transitions**
+
+This is an example of the mobile interactions for the student interface.
+
+![flowofscreens](https://user-images.githubusercontent.com/77021097/159014372-2a6d9339-54a2-4d8c-8957-186835c6411f.png)
+
+
+**Mockups:**
+
+UI Kit adaptations for the mobile pwa
+
+![mat1](https://user-images.githubusercontent.com/77021097/159168132-243213ea-4ba5-4410-b910-6fce652654b6.png)
+
+![mat2](https://user-images.githubusercontent.com/77021097/159168135-be1f5802-f500-4443-917b-7acfea762fc7.png)
+
+![mat4](https://user-images.githubusercontent.com/77021097/159169881-09048be0-17ec-4d4d-8e82-2f7d0fba099c.png)
+
+![mat5](https://user-images.githubusercontent.com/77021097/159169883-0494216b-65eb-4bc0-900d-91aa0804e624.png)
+
+![monex1](https://user-images.githubusercontent.com/77021097/159170046-a6a729a3-3d6d-4347-b78b-7b85cd076d46.png)
+
+
+**contributor:** Tshego Manthata (@SeePeeYou)
+
+
+## 3. Login 
 The register page will allow users to register for access to the graduates portal.
 
 ### Overview:
@@ -52,7 +84,7 @@ The login page allows users to log into their existing accounts (created when re
 
 Reece Stephenson ([@ricecakesreece](https://github.com/ricecakesreece))
 
-## 3. Register
+## 4. Register
 
 ### Overview:
 The register page allows users to register for access to the graduates portal, this requires a name, surname, email and password.
@@ -68,7 +100,7 @@ The register page allows users to register for access to the graduates portal, t
 
 Reece Stephenson ([@ricecakesreece](https://github.com/ricecakesreece))
 
-## 4. Request For Access
+## 5. Request For Access
 
 ### Overview:
 
@@ -94,7 +126,7 @@ Request for Access within the Student Profile page:
 **Contributor:**
 Dylan Pietersen ([@dylan2894](https://github.com/dylan2894))
 
-## 5. Student profiles
+## 6. Student profiles
 
 ### Overview:
 ### Documentation: 
@@ -107,7 +139,7 @@ Dylan Pietersen ([@dylan2894](https://github.com/dylan2894))
 **contributor** 
 Mohamed Nizhar Aboobaker ([@NYZCoder](https://github.com/NYZCoder))
 
-## 6. Company profiles
+## 7. Company profiles
 
 ### Overview:
 The company profile is the place for companies to showcase themselves to prospective students looking for work. The design of the company profile page attempts to show what information will be present on the page(as decided by our Business Analyst) as well as how this information will be formatted. As you can see below there are 2 outlines of the design for the company profile. The first of these designs is what any user will see once they have clicked on a company profile to view. The second design is an outline of what the company profile will look like as it is being edited by an authorized company representative, this design includes rough versions of pop up menus that might need to be incorporated in order to allow for all data elements to be editable.
@@ -148,7 +180,7 @@ Popup to edit the company socials:
 
 Steven Schormann ([@Steven-Schormann](https://github.com/Steven-Schormann))
 
-## 7. Company rep profiles
+## 8. Company rep profiles
 
 ### Overview:
 ### Documentation: 
@@ -166,7 +198,7 @@ Edit Profile:
 **Contributor:**
  
 Sean Nkosi ([@siphoxnkosi](https://github.com/siphoxnkosi))
-## 8. Students explore
+## 9. Students explore
 
 ### Overview:
 The Student Explore page will serve as a platform to find potential future employees, or in the case of a student, to find potential business partners.  Based on the signed in user's tags (interests and/or achievements), relevant students profiles will be shown in a brief summary (card) format, detailing important information about the student.  This will aid Companies/Students in their recruitment process by helping them discover and contact graduates that suit their exact business needs.
@@ -199,7 +231,7 @@ The following screenshots show the Student Explore page when just opened, with e
 
 Daniel Azmanov, u20441135 ([@d-azmanov](https://github.com/d-azmanov))
 
-## 9. Company explore
+## 10. Company explore
 
 ### Overview:
 Students will make use of this feature to browse the companies that have signed up on the system. They will be able to search for a specific company or filter the companies by certain categories to be determined, e.g. industry. This feature will have its own page on the site where a feed of all the companies will be displayed as well as the search and filter options. A default feed will be displayed after opening the page that will update routinely to display newly registered companies.
@@ -219,7 +251,7 @@ Mobile - On Click/Default View:
 
 Charlotte van Zyl ([@arlo216](https://github.com/arlo216))
 
-## 10. Students' blog
+## 11. Students' blog
 
 ### Overview:
 ### Documentation:
@@ -239,7 +271,7 @@ Charlotte van Zyl ([@arlo216](https://github.com/arlo216))
 **contributor** 
 Mumtaz Malik (@MumtazMalik01)
 
-## 11. Stories (reels page)
+## 12. Stories (reels page)
 
 ### Overview:
 ### Documentation:
@@ -247,7 +279,7 @@ Mumtaz Malik (@MumtazMalik01)
     **Mockups**
 **contributor** 
 
-## 12. Notifications
+## 13. Notifications
 
 ### Overview: 
 Notifications will be used in different aspects such as sign up and email validation through the use of emails. A notifications tab where students can view posts by other student profiles.(in-app) A CV request notification for when a company requests to view the profile of the student. An upload notification to confirm the success of an upload by a user for example a document, photo or post.
@@ -263,46 +295,6 @@ Notifications will be used in different aspects such as sign up and email valida
 
 **Contributor:** 
 Aryan Ramnand (@Aramnand)
-
-## 13. Mobile(PWA)
-
-### Overview:
-
-### Documentation:
-**Wireframes**
-
-**Mobile screen transitions**
-
-This is an example of the mobile interactions for the student interface.
-
-![flowofscreens](https://user-images.githubusercontent.com/77021097/159014372-2a6d9339-54a2-4d8c-8957-186835c6411f.png)
-
-
-**Mockups:**
-
-UI Kit adaptations for the mobile pwa
-
-![mat1](https://user-images.githubusercontent.com/77021097/159168132-243213ea-4ba5-4410-b910-6fce652654b6.png)
-
-![mat2](https://user-images.githubusercontent.com/77021097/159168135-be1f5802-f500-4443-917b-7acfea762fc7.png)
-
-![mat4](https://user-images.githubusercontent.com/77021097/159169881-09048be0-17ec-4d4d-8e82-2f7d0fba099c.png)
-
-![mat5](https://user-images.githubusercontent.com/77021097/159169883-0494216b-65eb-4bc0-900d-91aa0804e624.png)
-
-![monex1](https://user-images.githubusercontent.com/77021097/159170046-a6a729a3-3d6d-4347-b78b-7b85cd076d46.png)
-
-
-
-
-
-
-
-
-
-
-
-**contributor:** Tshego Manthata (@SeePeeYou)
 
 ## 14. Admin console
 
