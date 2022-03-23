@@ -30,6 +30,7 @@ https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sha
 **Final Version 1.0 Wireframes Preview:**
 https://xd.adobe.com/view/6e6af053-a90c-4ac9-9051-0e3a29915ded-3b39/
 
+&nbsp;&nbsp;&nbsp;&nbsp;
 
 **Final Version 2.0:**
 The final version 2.0 was the first complete design and the base for all additions to the UI Kit designs. Removal of all but one design for each component was done (card colour combinations were still present as they are interchangeable) as well as a final template design. Revision to the colour palate was also done both in presentation and in colour additions. As this is the first complete base design, images for it will be shown below.
@@ -38,6 +39,7 @@ The final version 2.0 was the first complete design and the base for all additio
 https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sharing
 
 **Final Version 2.0 Wireframes:**
+
 ![Tabs](https://user-images.githubusercontent.com/100847114/159696495-3877f690-a9ee-43ab-897a-1c761241bae2.png)
 ![Template](https://user-images.githubusercontent.com/100847114/159696507-bf3f2cd5-39fe-4821-958e-31c529558dd2.png)
 ![Buttons](https://user-images.githubusercontent.com/100847114/159696509-0dd5db86-499d-40cf-a974-e4fe837cbfdb.png)
@@ -48,6 +50,7 @@ https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sha
 ![Header](https://user-images.githubusercontent.com/100847114/159696524-7e34e4ca-e0ea-4ec7-b5a2-a1b703646e7f.png)
 ![Navigation Bar](https://user-images.githubusercontent.com/100847114/159696527-b881d36f-994a-434f-9776-a1800a159652.png)
 
+&nbsp;&nbsp;&nbsp;&nbsp;
 
 **Final Version 3.0:**
 The final version 3.0 involved addition of colours for Notifications as well as a disabled version for buttons.
