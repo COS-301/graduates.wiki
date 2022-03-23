@@ -19,6 +19,7 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
 **First Draft Wireframes Preview:**
 https://xd.adobe.com/view/708a8731-1ab7-402a-adfd-d691194b24b0-25d9/
 
+
 **Final Version 1.0:**
 The final version 1.0 was created based off the the first draft and the first designers meeting around the UI Kit design, the main changes were the removal of multiple designs for all UI Kit components, revision of header and footer designs and the addition of templates for possible design combinations.
 
@@ -27,6 +28,7 @@ https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sha
 
 **Final Version 1.0 Wireframes Preview:**
 https://xd.adobe.com/view/6e6af053-a90c-4ac9-9051-0e3a29915ded-3b39/
+
 
 **Final Version 2.0:**
 The final version 2.0 was the first complete design and the base for all additions to the UI Kit designs. Removal of all but one design for each component was done (card colour combinations were still present as they are interchangeable) as well as a final template design. Revision to the colour palate was also done both in presentation and in colour additions. As this is the first complete base design, images for it will be shown below.
@@ -44,6 +46,17 @@ https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sha
 ![Footer](https://user-images.githubusercontent.com/100847114/159696521-56f45084-0110-4a9a-add4-bbc41cdd41ae.png)
 ![Header](https://user-images.githubusercontent.com/100847114/159696524-7e34e4ca-e0ea-4ec7-b5a2-a1b703646e7f.png)
 ![Navigation Bar](https://user-images.githubusercontent.com/100847114/159696527-b881d36f-994a-434f-9776-a1800a159652.png)
+
+
+**Final Version 3.0:**
+The final version 3.0 involved addition of colours for Notifications as well as a disabled version for buttons.
+
+**Final Version 3.0 Original Document:**
+https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sharing
+
+**Final Version 3.0 Wireframes Preview:**
+https://xd.adobe.com/view/ee695777-1c99-4f58-bfe2-af89ad3d22bd-bb3a/
+
 
 
 **Contributor:**  Matthew Marsden
