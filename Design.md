@@ -208,7 +208,7 @@ Popup to edit the company socials:
 
 Mobile version:
 
-![Company Profile(mobile)](https://user-images.githubusercontent.com/93655532/159707760-1a4108fb-96f8-4070-94d0-fd4645001def.png)
+![Company Profile(mobile)](https://user-images.githubusercontent.com/93655532/159708290-346a35d4-7c1e-45c9-b8b6-3b2bf96546a9.png)
 
 **Contributor:**
 
