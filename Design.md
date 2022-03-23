@@ -37,20 +37,15 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
 ## 2. Mobile(PWA)
 
 ### Overview:
+ 
+The Mobile/PWA Designer's responsibility is to ensure mobile-friendliness/responsiveness of the components designed throughout the whole application. As part of the designers' documentation, the Mobile/PWA Designer has to ensure that every webpage has a corresponding mobile design adaptation. To guarantee that the components used throughout are mobile-friendly, the PWA designer would have to collaborate extensively with the UI Kit Designer amongst other groups.    
 
 ### Documentation:
 **Wireframes**
 
-**Mobile screen transitions**
+**UI Kit mobile/PWA adaptations**
 
-This is an example of the mobile interactions for the student interface.
-
-![flowofscreens](https://user-images.githubusercontent.com/77021097/159014372-2a6d9339-54a2-4d8c-8957-186835c6411f.png)
-
-
-**Mockups:**
-
-UI Kit adaptations for the mobile pwa
+![mobcomponents](https://user-images.githubusercontent.com/77021097/159668974-33080e73-87b6-45c0-a3e3-b2a88771ef91.png)
 
 ![mat1](https://user-images.githubusercontent.com/77021097/159168132-243213ea-4ba5-4410-b910-6fce652654b6.png)
 
@@ -58,9 +53,12 @@ UI Kit adaptations for the mobile pwa
 
 ![mat4](https://user-images.githubusercontent.com/77021097/159169881-09048be0-17ec-4d4d-8e82-2f7d0fba099c.png)
 
-![mat5](https://user-images.githubusercontent.com/77021097/159169883-0494216b-65eb-4bc0-900d-91aa0804e624.png)
 
-![monex1](https://user-images.githubusercontent.com/77021097/159170046-a6a729a3-3d6d-4347-b78b-7b85cd076d46.png)
+**Mockups:**
+
+**A few Example pages for the PWA**
+
+![mobileexamplepages](https://user-images.githubusercontent.com/77021097/159670621-92f0c862-a7cb-4f61-95c9-c825dd470d5f.png)
 
 
 **contributor:** Tshego Manthata (@SeePeeYou)
