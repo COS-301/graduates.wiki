@@ -460,7 +460,7 @@ Mobile view of link from clicking on any of the options in the picture above
 
 
 Here is the link to the [Mockups](https://www.figma.com/file/CV8NdCVQ3qRRASdhacoHIg/MockUp?node-id=8%3A873)
-
+**Kindly zoom out to see all starting frames of the prototypes, both mobile and Desktop view are in the same page because of the limited access to certain features on the free subscription**
 
 **contributor** 
 GO (Olumayowa) Shoderu
