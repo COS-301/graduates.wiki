@@ -22,8 +22,9 @@
         - 4.1.1 [Commands](#commands)
         - 4.1.2 [Events](#events)
         - 4.1.3 [Queries](#queries)
-        - 4.1.2 [Putting it all together](#putting-it-all-together)
+        - 4.1.2 [Putting it all together](#putting-it-all-together) 
     - 4.2 [File Structure](#file-structure)
+    - 4.3 [Note on bundling](#note-on-bundling)
 5. [Data Architecture](#data-architecture)
 6. [API Architecture](#api-architecture)
      - 6.1 [Layers](#layers)
@@ -473,10 +474,8 @@ import { QueryHandlers } from './queries/handlers'; // For our queries
 
 @Module({
   imports: [CqrsModule],
-  controllers: [RegistrationController],
   providers: [
     UserRegistrationService,
-    UserRepository,
     ...CommandHandlers,
     ...EventHandlers,
     ...QueryHandlers,
@@ -492,6 +491,7 @@ These functions can now be called from the controller layer:
 registration.controller.ts
 */
 
+// This is an example using a REST API not graphql as being used in the project at this moment in time
 @Controller('registration')
 export class RegistrationController {
   constructor(
@@ -555,7 +555,29 @@ Each service layer file will have three directories for each of the CQRS pattern
 │   ├── models // Used for events, will inherit from the Aggregate Root class
 │   ├── interfaces // Contains DTO entities if necessary 
 ```
-These services will then be called by the controller layer, the controller layer will directly interact with the commands and queries which will then be executed by the api endpoint function.
+These services will then be called by the controller layer, the controller layer will directly interact with the commands and queries which will then be executed by the api query resolver function.
+
+### Note on Bundling
+Just a quick note on how to bundle everything, it would be a good idea to place a module(*.module.ts) file in the service directory, in the same directory as the service file. Then update the index.ts file in the directory one level up from the current one to export this module.
+
+```
+├── src
+│   ├── lib
+│       ├── commands
+│           ├── handlers // Contains the command handlers
+│           ├── impl // Contains the command objects 
+│       ├── queries
+│           ├── handlers // Contains the query handlers
+│           ├── impl // Contains the query objects 
+│       ├── events 
+│           ├── handlers // Contains the event handlers
+│           ├── impl // Contains the event objects 
+│       ├── models // Used for events, will inherit from the Aggregate Root class
+│       ├── interfaces // Contains DTO entities if necessary 
+│   ├── index.ts // Change export to say export * from './lib/api-registration-service.module';
+``` 
+
+The format of the service module file can be seen in the [Putting it all together](#putting-it-all-together). This module file should then be imported into a feature bundle alongside the controller and data-access files and should be added to the imports array in the module object.
 
 ## Data Architecture
 
