@@ -300,7 +300,7 @@ Default View:
 On Click/Hover:
 ![Mockup - on click and hover](https://user-images.githubusercontent.com/85834971/159164290-9722a60e-f2d7-47ec-8f72-47137fc948c3.png)
 Mobile - Default/On Click:
-![Doc2-1](https://user-images.githubusercontent.com/85834971/159777567-2a8e4e96-fa15-476a-a464-2cc1881682ce.png)
+![Doc2-1](https://user-images.githubusercontent.com/85834971/159777730-98edce16-517f-46f3-bd53-95831cc18095.png)
 
 **contributor:** 
 
