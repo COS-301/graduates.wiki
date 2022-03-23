@@ -384,6 +384,7 @@ The user will be redirected to this page upon completion of the whole process as
 ![image](https://user-images.githubusercontent.com/85843032/159142177-9bc924f6-5bd1-4465-92c1-31b0376946f5.png)
 
 On the mobile version though, there won't be the delete button, upload button, download button and file extension, it will just contain a list of files
+
 ![image](https://user-images.githubusercontent.com/85843032/159698764-876d127d-7e0f-4bde-b93e-197eae7277c6.png)
 
 upon clicking on file of choice, it will link to this page below
