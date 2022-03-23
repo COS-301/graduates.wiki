@@ -680,12 +680,75 @@ All the permissions for the system should not be accessible by all users, hence 
 #### User Profiles
 Since each user will have their own profile, it makes sense to create a database entry for each user’s profile information. The type of user and their respective profile information that will be depicted in the database representation is as shown below:
 
-##### Student Profile
 ```
-User (the table that holds the ID of each registered user in the system)
--	ID (Primary key, the ID of each user, used to differentiate each user)
--	user_token (a token for each user which is used for the authentication of new users)
--	user_token_expiration (the expiration time for the user_token)
+user (the table that holds the information of each registered user in the system)
+-       user_id (Primary Key, unique id used to differentiate each user)
+-       email
+-       password
+-       password_salt (for hashing)
+-       name
+-       date_of_birth
+-       company_id (Foreign Key, an id used to determine which company (if the user is part of a company) the user is a part of)
+-       date_created
+-       suspended (a flag to determine if the user's account has been suspended)
+
+user_profile (the table used to hold information for the user's accounts' profile)
+-       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's profile to use)
+-       profile_picture
+-       bio (a short description of the user)
+
+user_tag 
+-       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's tag to use)
+-       tag (Primary Key, used to determine defining features of the user)
+
+user_social_media
+-       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's social media to use)
+-       type (Primary Key, the type of Social Media)
+-       link (to the user's specific social media)
+
+user_location
+-       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's location to use)
+-       location (Primary Key)
+
+user_email
+-       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's email to use)
+-       contact email (Primary Key)
+
+user_student_profile (the table that holds student’s information)
+-	UserID (Foreign Key of ID in the ‘user’ table, used to differentiate each student)
+-	profile_picture (Foreign Key, A headshot of the student)
+-	first_name (Foreign Key)
+-	last_name (Foreign Key)
+-	dob ((Foreign Key) The date of birth of the student)
+-	cellphone_number (Foreign Key)
+-	bio ((Foreign Key) A short paragraph that the user can use to describe themselves and/or any accomplishments they may like to highlight)
+-	notable_achievements (Foreign Key of the achievement in the ‘achievements’ table -expanded below- to show the achievements of the student)
+-	story (Foreign Key of story_ID in the ‘story’ table -expanded below-, to link the student to any stories they may post)
+
+
+user_permission (a table used to determine which permissions a user has)
+-       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's permissions to use)
+-       permission_type (Primary Key)
+-       permission_category (Primary Key)
+-       permission_tenant (Primary Key)    
+
+user_validation (the table used to validate a user's account)
+-       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's validation to use)
+-       validated (a flag to determine if the user's account has been validated or not)
+
+user_scouted (the table used to determine if a user has been scouted by a company)
+-       user_id_scout (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's scouting to use)
+-       scouted (a flag to determine if a user has been scouted or not)
+
+user_role (the table to determine what roles a user has)
+-       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's role to use)
+-       role (Primary Key, the role of the user)
+
+role_permission (table for information about users roles)
+-       role (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's role to use)
+-       permission_type (Primary Key)
+-       permission_category (Primary Key)
+-       permission_tenant (Primary Key)
 
 student_profile (the table that holds the student’s information)
 -	u_num (Primary Key of the user’s number in the database)
@@ -708,21 +771,19 @@ story (the table that holds the information and metadata of the stories posted b
 -	story_ID (Primary Key, an ID used to differentiate each story)
 -	user_id (Foreign Key of User_ID in ‘student_profile’)
 -	media (the story itself)
--	tags (tags for the story)
--	reported (a flag to determine if the story is flagged or not)
--	rep_reason (the reason given if the story has been flagged)
--	timestamp
-```
+-       data
+-       date_posted
+-       archived (a flag used to determine if the story has been archived)
 
-##### Company Representative Profiles
-```
-Company_Reps (the table that holds the company representative’s information)
--	rep_id (Primary Key, an ID used to differentiate each unique representative)
--	company_id (Foreign Key, an ID used to link the representative to the company in which they are a part of)
--	name (the name of the representative)
--	surname
--	contact (a cellphone_number)
--	company (the name of the company which the representative works for)
+story_tag
+-       story_id (Primary Key, Foreign Key, used to differentiate each story and determine which user posted story to use)
+-       tag (Primary Key)
+
+story report (a table used to determine if a story has been reported)
+-       story_id (Primary Key, Foreign Key, used to differentiate each story and determine which user posted story to use)
+-       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's story to use)
+-       reason (the reason given for reporting the story)
+
 
 Company (the table that holds the information of the various companies)
 -	company_id (Primary Key to differentiate the different companies)
@@ -735,46 +796,31 @@ Company (the table that holds the information of the various companies)
 -	company_filter (allows students to filter the company into categories – e.g., industry)
 -	company_signed_up (the date on which the company signed up for the portal)
 
-Reps_Accounts (the table that holds the login details of each Company Representative)
--	rep_id (Foreign Key of rep_id in ‘Company_Reps’)
--	username
--	password (hashed for security)
--	
-Rep_scouted (a table that shows the information of each student that the Company Representative has scouted)
--	student_id (Foreign Key of User_ID in ‘student_profile’)
--	name
--	surname
--	contact
-```
-##### Notifications
-Notification functionality for the Graduates Portal will require a Database Representation to function as intended. Such representation can be seen below:
-
-```
-notifications (the table that holds the information about the notifications)
+notifications (the table that holds the information about notifications for users)
 -	notification_id (Primary Key, used to differentiate each unique notification)
--	user_id (Foreign Key, used to show which user to send the notification to)
--	type_id (Foreign Key used to select what type of notification it is)
--	notification_type (the type of notification to be sent)
+-	user_id_from (Foreign Key, used to show which user sent the notification)
+-	user_id_from (Foreign Key, used to show which user to send the notification to)
+-	data (the actual data of the notification)
+-	date (the date and time the notification was sent)
 -	seen (a flag to determine if the user has viewed the notification or not)
 
-request_notification (the table for requests – when the company requests a student’s documentation)
--	request_id (Primary Key, used to differentiate all the unique request notifications)
--	sender_id (Foreign Key, used to determine which Company has sent the request)
--	request_type (determines which documentation the company wishes to see)
+blog (the table used to hold information about blogs users have posted)
+-       id (a unique id used to differentiate blogs)
+-       user_id (Foreign Key used to determine which user the blog belongs to)
+-       title 
+-       content
+-       date
+-       archived (a flag used to determine if the blog is archived)
 
-validation_notification (the table for validations – when user signs up and needs to validate their credentials)
--	validation_id (Primary Key, used to differentiate the unique validation notification)
--	valid (a flag to determine if the user has completed the validation)
+blog_media (the table used to store the media of user posted blogs)
+-       blog_id (Primary Key/Foreign Key, an id used to differentiate each blog and to determine which user posted blog is being used)
+-       media (Primary Key, used to differentiate between the different media used in the blogs)
 
-upload_notification (the table for upload notifications – when a student adds something to their profile, the student should receive confirmation that the upload was successful, and any interested companies should be verified)
--	upload_id (Primary Key, to differentiate each unique upload notification)
--	uploaded (a flag to determine if all the intended parties have received the notification)
-
-post_notification (a table for all post notifications – when a company or user posts a blog post, all interested parties must be notified)
--	post_notification_id (Primary Key, to differentiate each post notification)
--	origin_user_id (Foreign Key, an ID which links the post to the origin user)
--	post_id (Foreign Key, an ID which links the post notification to the actual post)
--	content (the content of the post to be included in the post)
+blog_comment (the table used to store information on the comments left on user blogs)
+-       comment_id (Primary Key, a unique id used to differentiate each comment)
+-       blog_id (Foreign Key, used to determine which blog the comment pertains to)
+-       user_id (Foreign Key used to determine which user left the comment)
+-       date_posted
 ```
 
 ## API Architecture
