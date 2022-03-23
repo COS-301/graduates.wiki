@@ -532,7 +532,7 @@ The 1.0 version release will be focused on implementing the UI and basic infrast
 
 
     * Non-functional requirements:
-        * NFR1: The web app should be linkable, the user should have the ability to link to the using a specific URL without the need for an app store or a complicated installation procedure.
+        * NFR1: The web app should be linkable, the user should have the ability to link to the web app using a specific URL without the need for an app store or a complicated installation procedure.
 
         * NFR2: the web app should have a look that aligns with the UI of the graduates portal.
 
