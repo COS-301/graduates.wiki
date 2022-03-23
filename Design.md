@@ -502,7 +502,13 @@ The status page displays what is being hosted, version number, health check and 
     **Wireframes**
 ![Hosting page1](https://user-images.githubusercontent.com/93927619/159130464-010dfa73-e64e-4c3f-bf2f-9455ee40de0f.png)
     **Mockups**
+
 ![Hosting_Status_Page](https://user-images.githubusercontent.com/93927619/159753739-6dfc319d-35db-48c4-8dfc-6ba186757c78.png)
+    **Mobile View**
+
+![Status_Page1(mobile)](https://user-images.githubusercontent.com/93927619/159798713-d0905cb9-5485-46de-b13f-57904e2dce48.png) 
+![Status_Page2(mobile)](https://user-images.githubusercontent.com/93927619/159798737-7e801683-36b4-4c20-82ea-36a7563e4f18.png)
+
 **contributor**
 Musa Besmond Mabasa
 
