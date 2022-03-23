@@ -300,8 +300,7 @@ Default View:
 On Click/Hover:
 ![Mockup - on click and hover](https://user-images.githubusercontent.com/85834971/159164290-9722a60e-f2d7-47ec-8f72-47137fc948c3.png)
 Mobile - Default/On Click:
-![Artboard – 1](https://user-images.githubusercontent.com/85834971/159773888-825c226b-23a6-444c-8862-557462e7d942.png)
-![Artboard – 2](https://user-images.githubusercontent.com/85834971/159773902-898a3a3e-1f18-434a-ae01-1a8fb16e2279.png)
+<img width="326" alt="Screenshot 2022-03-23 205402" src="https://user-images.githubusercontent.com/85834971/159774858-e8fea7fb-9d7f-4344-a9dd-af01f1640824.png">
 
 **contributor:** 
 
