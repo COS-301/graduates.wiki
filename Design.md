@@ -383,6 +383,14 @@ Once the file is done uploading, a status message will be given to show that the
 The user will be redirected to this page upon completion of the whole process as shown below 
 ![image](https://user-images.githubusercontent.com/85843032/159142177-9bc924f6-5bd1-4465-92c1-31b0376946f5.png)
 
+On the mobile version though, there won't be the delete button, upload button, download button and file extension, it will just contain a list of files
+![image](https://user-images.githubusercontent.com/85843032/159698764-876d127d-7e0f-4bde-b93e-197eae7277c6.png)
+
+upon clicking on file of choice, it will link to this page below
+![image](https://user-images.githubusercontent.com/85843032/159698862-8d042c78-0be0-4e83-bd70-36ee56576a24.png)
+
+The above page contains the name of file, file extension, the various icons (delete, upload and download buttons)
+
 Here is the link to the [Wireframes](https://www.figma.com/file/zs2o9pIHvW0vjsaflh3dKl/Wireframe?node-id=104%3A2)
 
     **Mockups**
