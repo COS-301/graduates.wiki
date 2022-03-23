@@ -20,6 +20,7 @@ https://drive.google.com/drive/folders/1Zn1WLGapaXL-ddRL6HaUzjWKPAsotTZ2?usp=sha
 https://xd.adobe.com/view/708a8731-1ab7-402a-adfd-d691194b24b0-25d9/
 
 
+
 **Final Version 1.0:**
 The final version 1.0 was created based off the the first draft and the first designers meeting around the UI Kit design, the main changes were the removal of multiple designs for all UI Kit components, revision of header and footer designs and the addition of templates for possible design combinations.
 
