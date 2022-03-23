@@ -98,7 +98,7 @@ Welcome to the Requirements Wiki!
             *  Company representatives will NOT be authorized to change any student’s or graduate’s details.
 
         * FR3 : The system will permit authenticated Admins
-            ! to change details no other user(student’s ,graduates and company’s) can change or delete.Such as:
+            ! to change details no other user(student’s, graduates and company’s) can change or delete. Such as:
 
     * Non-functional requirements:
 
