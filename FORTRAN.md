@@ -52,4 +52,15 @@ As a Project Manager, any type of organization responsibilities fell into my dom
 - Initiating and maintaining communication on GitHub and setting reminders for everyone to upload all their documentation to the discussion area.
 - Updated project board and set clear deadlines for tasks that needed completing.
 
+#### Business Analyst - Christian Kenan Devraj
+#### u20504552
+My responsibilities as a Business Analyst (BA) primarily consisted of writing up documentation and planning how exactly our team would tackle the designated feature.  A few of my responsibilities included:
+- Providing basic Functional Requirements for potential  features, this took place prior to the meeting where team features were allocated by the head PM.
+- Drafting a preliminary Requirements list as our feature was assigned to FORTRAN 
+- Cooperating with other teams' BAs to provide clarity regarding our features. This included minimizing any overlap between the teams and confirming whose jurisdiction certain functional requirements fall under.
+- Providing an extensive SRS (using the textbook as a guideline) that also includes a database schema, suggested security measures , acceptance criteria ect. 
+- Maintaining team FORTRAN’s portion of the GitHub Wiki, this included constant updates as our features functional requirements were clarified and adjusted over time.
+- **NOTE** all above-mentioned documentation can be found in Team FORTRAN’s discussion page on GitHub
+
+
 
