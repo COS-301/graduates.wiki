@@ -4,7 +4,7 @@
   view, where the representative is able to upload media , profile information, view graduates profile information, and have access to registration and 
   login. Company representatives will also be able to access graduate profiles when in need to view a graduates information and/or contact them.
 
-# **Functional Requirements and Use Case Diagrams**
+# **Functional Requirements and Use Case Diagram**
 > ## Functional Requirements:
 > > 1. The company representative must have the ability to create a profile.
 > > 2. The company representative must have the ability to delete a profile.
