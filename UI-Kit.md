@@ -35,19 +35,19 @@ The other feature teams can apply the components in the UI Kit as they see fit a
 * The UI kit will require/contain the following UI components:
 
    * Navigation bar
-    * Functional requirement(s)
-      * Display tabs to different webpages
-      * Indicate a way to show that a mouse is currently hovering a tab
+     * Functional requirement(s)
+       * Display tabs to different webpages
+       * Indicate a way to show that a mouse is currently hovering a tab
 
    * Header
-    * Functional requirement(s)
-     * Display introductory content (e.g. logo)
-     * Display any navigational aids
+     * Functional requirement(s)
+       * Display introductory content (e.g. logo)
+       * Display any navigational aids
 
    * Footer
-    * Functional requirement(s)
-      * Display links to webpages
-      * Display any copyright data
+     * Functional requirement(s)
+       * Display links to webpages
+       * Display any copyright data
 
     * Buttons
       * Functional requirement(s)
