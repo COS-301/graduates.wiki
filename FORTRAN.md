@@ -62,5 +62,44 @@ My responsibilities as a Business Analyst (BA) primarily consisted of writing up
 - Maintaining team FORTRAN’s portion of the GitHub Wiki, this included constant updates as our features functional requirements were clarified and adjusted over time.
 - **NOTE** all above-mentioned documentation can be found in Team FORTRAN’s discussion page on GitHub
 
+#### Designer - GO Olumayowa Shoderu
+#### u16186258
+My core responsibilities in Sprint 1  as team FORTRAN’s designer was to first conceptualize the UI for our team before implementing it. By gathering and evaluating the functional requirements given in collaboration with the PM and BA I was able to complete my responsibilities which consisted of:
+- Designing the UI elements through sketches at first.
+- Designing wireframes based on feedback received and presenting it as a rough draft to the team as well as the Designers across the entire Mini-project as well as the project owners.
+- Designing extensive mockups and prototypes that clearly illustrate how the Storage site functions and looks.
+- Collaborating with every other team’s Designer and the UI-Kit team to establish consistency between our features UI and the entire Mini-Projects UI.
+- Collaborating with the mobile Development feature in order to stick to the features that are to be implemented in the mobile UI and also to maintain consistency across all other features.
+- Did some layout adjustment to accommodate the mobile view and also further made additional adjustment based on feedback received.
+
+#### UI Engineer - GO Olumayowa Shoderu
+#### u16186258
+My responsibilities as a UI Engineer in the first sprint was to start with the implementation of the Designs as well as plan the layout of the webpage.
+So far I have looked into the Angular framework, material, NGXs and so on. Based on my research on angular, I decided that I’m gonna make certain parts of the page components. The black bordered parts of the page in the picture will be developed by the UI Kits team as general components that can be reused by every other feature. The blue and purple bordered parts will be developed by me. I decided to make these components because of the responsiveness of the page, when the page shrinks into a mobile view, the purple components disappear as shown to the left.
+
+#### API Engineer - Muziwandile Ndlovu
+#### u20469366
+My responsibilities as API Engineer in the first sprint was to build a schema and create a mock API which had the core functionality of being able to be called for an outside source when running. Furthermore I had to get the understanding of what the Lead Front-end Developer would need in terms of data to be requested and also consult with the service engineers on what services would be needed. 
+Items Completed:
+- Created the mock API that is callable 
+- Collaborated with other API engineers to get our schemas established 
+- Short draft of how General Storage works (On Fortran Discussion board)
+- Ehlpin
+
+#### Backend/Service Engineer - Omolemo Mashigo
+##### u19044233
+As the Backend/Service Engineer, my respo
+
+#### Data Engineer - Larisa Botha
+#### u20522623
+As the data engineer of the storage team I am responsible for accessing and managing  any data from external sources which in our case included the PostgreSQL database as well as a third party storage tool. During this first sprint I accomplished the following:
+- Designed a file upload relation that will simplify the database query process while increasing the adaptability thereof. (ie one can easily alter the files allowed for upload without changing the structure of the relation).
+- Established connections with both external data sources situated under the repository folder.
+- Experimented with a mock PostgreSQL database and a Firebase bucket in order to write template/example  functions on how to use the above mentioned connections thus maximizing productivity in the next sprint.
+- Developed a manner in which other features will interact with the temporary Firebase storage solution for various external storage purposes such as student story videos and database dumps.
+
+
+
+
 
 
