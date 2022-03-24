@@ -106,8 +106,8 @@ The creation of all the edge cases as to be able to fully test the implementatio
 ### Working on Problem
 As the implementation of the authorization feature continues most edge causes will be discovered with the communication between different groups i.e. the admin console group will need certain admin authorities and thus will need form new edge cases.
 
-# Developer-Operations
-## Summary of what was done:
+#£ Developer-Operations
+### Summary of what was done:
 * Joined this aspect late due to a team member dropping the module, had to get caught up through the meeting ideas and seeing what the other developer operations decided to do.
 * Implemented the structure of the authorization feature and pushed to github following the lint and gitmoji strategy that was decided on through the other developer operation engineers.
 * Ran test to see if the mock data for the repository will function.
@@ -116,7 +116,7 @@ As the implementation of the authorization feature continues most edge causes wi
 > > The rest of the Developer Operation team will inform their feature teams not to except pull requests while the pipeline is broken(as not to cause panic in teams who did not create the break)
 > > > If it is in the repository the CI/CD Developer Operator will communicate with the rest of their team to be able to fix the error or find the cause of the error.
 > > > > If the error is on the side of the Authorization team then then the Developer-Operator (Raymond Boonzaier) and the team member whose files broke the pipeline's responsibility so fix their errors. 
-## What will be done for Splint 2
+### What will be done for Splint 2
 * Continuous integration with the working aspects of the working requirements into the main developer branch.
 * Creation of new file layouts if some file structure changes or new file structures are added.
 * Testing the pull request code to uphold all testing requirements.
