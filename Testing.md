@@ -1,23 +1,23 @@
 # 1. Final Testing Plan
 The following document describes the process which you need to go through in order to complete the testing process.
 
-##**Phases:**
+## Phases:
 1. Unit Testing Phase
 2. Integration Testing Phase
 3. End to End Testing Phase
 4. Usability Testing Phase
 
-##**Steps to be performed at Phases 1 and 2(Jest):**
+## Steps to be performed at Phases 1 and 2(Jest):
 1. Libraries and modules are written and implemented, whereafter tests need to be written by the involved developer(s).
 2. Upon completed implementation and written tests, the tester will review the modules and libraries and determine whether the tests are adequate or if more tests are needed, also providing Quality Assurance.
 3. Once reviewed and the tests are proper and complete, the tester will log the results of each test using the protocol defined on the next page.
 4. No module or library may leave the current phase or be pushed until a tester has reviewed and logged the results for the test.
 
-##**Steps to be performed at Phase 3 (Cypress):**
+## Steps to be performed at Phase 3 (Cypress):
 1. Testers will coordinate to effectively test the system’s features from start to end, ensuring the expected functionality is achieved.
 2. More details on steps to follow in next Sprints.
 
-##**Steps to be performed at Phase 4:**
+## Steps to be performed at Phase 4:
 1. Testers will coordinate to test the UI and feel of the system, ensuring it delivers aesthetical as well as functional quality and testing the system’s usability.
 2. More details on steps to follow in next Sprints.
 
