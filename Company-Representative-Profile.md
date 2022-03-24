@@ -44,15 +44,17 @@
 > > * was responsible for the management of all the roles in the Ada team. [Project board](https://github.com/COS-301/graduates/projects/3)
 > > * Helped 
 
-> ## 2. Ms Rachel Hamilton [Business Analyst] - u20453478:
+> ## 2. Ms Rachel Hamilton [Business Analyst] 
+- u20453478:
 > > ### Task:
 > > > 
+
 > ## 3. Mr Sean Nkosi [Designer] - u19107383:
 > > ### Task:
 > > > responsible for the design (wireframes and mockups of the user interface) of the company representative profile for the UI Engineer to use as a guideline to build the UI.
 > > ### Contributions:
-Wireframes for the User Interface.
-
+> > > Wireframes for the User Interface.
+> > > ![Company_Representative Profile](https://user-images.githubusercontent.com/93042354/160027921-8475cff3-88b1-4d21-9bf1-a1493854df39.JPG)
 > > ### Meeting(s):
 > > > * 11 March 2022 (09:30 - 10:05)
 > > > * 14 March 2022 (13:30 - 14:02)
