@@ -126,6 +126,9 @@
 > > > * Organized a meeting with testers for further clarification on the test documentation layout as well as workflow. 
 > > > * Proposed testing and feedback tools to the project owners for approval and relayed the proposed tools to other testers for further approval.
 > > > * More research was done than coding in the first sprint as this was required from the testers by the project owners.
+> > > https://user-images.githubusercontent.com/100704268/159188459-ad2570b3-ac5c-4a50-8b1f-fbdc83a4d80c.png
+> > > https://user-images.githubusercontent.com/100704268/159188496-91ad318b-2513-4f6a-90b8-1d61b71e90b8.png
+> > > https://user-images.githubusercontent.com/100704268/159188529-58476a96-85ab-4a50-b9cc-304b39b04830.png
 > ### Meeting(s):
 > > * 14 march 2022: Proposing standardization, documentation, and type of tests to be carried out as well as tools and texting extensions to be used by testers and developers.
 > > * 21 March 2022: Finalizing the type of tests, how to document the case in which a test pass/fails. What tools to use for writing and running tests, the workflow of testers and most importantly, who writes that test.
