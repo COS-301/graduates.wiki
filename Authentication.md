@@ -32,8 +32,7 @@ API Engineer
 
 
 ### Mxolisi Mkanzi -
- Backend/Service Engineer
-###Created the structure for the Backend.
+ Backend/Service Engineer- Created the structure for the Backend.
 Implemented the entities, commands and queries that will be required for user registration and authentication. I also researched how tokens can be created for authentication using Passport from NestJS.
 
 
