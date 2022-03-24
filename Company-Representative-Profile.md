@@ -50,6 +50,17 @@
 > ## 7. Mr Sechaba Mache [Data Engineer] - u19367211: 
 > > ### Tasks:
 > > > As a data engineer of the company representative profile, I was in charge of creating the database that would store all their information that they gave to us. The development tools that were used for this database were PostgreSQL, to store all the user information, and Prisma for the data introspection with Typescript for endpoint CRUD operations (Creation, Reading, Updating and Deletion) for the database.
+> > ### Contributions:
+> > > * Did research on all the frameworks used as a data engineer.
+> > > * Brainstormed sub-features for our feature (namely the user_scouted table which is used to store all the student users who have been scouted by individual representatives)
+> > > * Helped the team determine functional and non-functional requirements for our feature.
+> > > * Created the database schema for our feature.
+> > > * Created a mock database which maps out all respective data and how it would be stored (locally, not on the main repo)
+> > > * Initial Schema:
+> > > ![image](https://user-images.githubusercontent.com/93042354/159978083-2f39c83e-a656-4eb4-8fef-ddd0bea430c7.png)
+
+
+
 
 
 
