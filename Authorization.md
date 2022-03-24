@@ -146,3 +146,5 @@ site should access these resources instantly. This is to say authorization shoul
 ### Tester role completed by Miss PV(Phumudzo) Ndou - u19050993
 
 ### Service Engineer completed by Mr KM(Khotso) Bore - u19180642
+* Communicated and collaborated with other Service Engineers to establish the groundwork for the service layer
+* Worked together with APi engineer to map commands,queries and handlers to the api
