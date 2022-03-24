@@ -202,10 +202,13 @@ _Test Plan:_
 https://github.com/COS-301/graduates/wiki/Testing  
 
 **4.9 AI (Andrey) Omeltchenko - u04534205 (UI Engineer**)
+
 _Research:_
+
 The necessary technologies required for the implementation were researched which included Angular, Angular Material, SCSS and Tailwind.
 
-_Collaboration_
+_Collaboration:_
+
 A meeting was held with all the UI Engineers where it was discussed that for the first sprint the UI Engineers would need to wait for designs to be finalized by designers, and in the meanwhile research was to be done. I informed the UI Engineers that the implementation needed to account for mobile friendliness in regards to the platform being a PWA.
 Additionally, there was collaboration with the designer of the team where ideas were shared in order to find an optimal representation of the PWA when interacting with it on mobile devices.
 
