@@ -17,6 +17,8 @@ Specifications:
 * [Requirements](https://github.com/COS-301/graduates/wiki/Requirements)
 * [Design](https://github.com/COS-301/graduates/wiki/Design)
 * [Architecture](https://github.com/COS-301/graduates/wiki/Architecture)
+* [Authentication](https://github.com/COS-301/graduates/wiki/Authentication)
+
 
 Manuals:
 * [User Manual](https://github.com/COS-301/graduates/wiki/User-Manual)
