@@ -89,7 +89,21 @@ site should access these resources instantly. This is to say authorization shoul
 ## 4. Components/services
 ### Project Manager role completed by Miss PV(Phumudzo) Ndou u19050993
 * As a Project manager, I maintained communication between the PO's and my team, as well as between other teams and my own team. Where ever there was a need for collaboration contact would be made with the PM of the feature team we need to collaborate with.
-* 
+* Being a representative for my feature team
+* I created and maintain the authorization project, to keep track who is doing what and when.
+* Reviewing of Pull Requests
+
+> **What has to be done for Splint 2**
+> > * Implementation has to start in the second sprint
+> > * Delegating the designer to help where needed with other roles within the team
+
+> **Problems**
+> > Communication between PM's 
+> > Organizing meetings that suit everyone on a weekly basis
+
+> **Working on Problem**
+> > Having a set schedule, knowing that every Monday and Friday we should actually have a meeting
+
 ### Business Analyst role completed by Miss KC(Kudakwashe) Chivunga u19068752
 
 ### Designer role completed by Mr H(Hamza) Allimia u18219919 
@@ -157,4 +171,19 @@ site should access these resources instantly. This is to say authorization shoul
 > > The best cause of action for this will be to work closely with the developer who cause the problem as well as to see what might have occurred and then working with the CI/CD teams to make as little impact on the rest of the feature groups. 
 
 ### Tester role completed by Miss PV(Phumudzo) Ndou - u19050993
+* As the the collective of testers, we were able to come up with a testing plan, which includes types of tests that will be done and how they should be completed.  
+* We came up with a testing protocol which shows how to log the tests that will be done 
+* I added a test plan specific to my team to make it easier for the engineers in this team to come up with feature specific test
+
+> **What will be done for Splint 2**
+> > Making sure that the actual code implementations are tested and result in a pass, before being committed to the repo
+> > If a test does fail, helping to solve the issue
+
+> **Problems**
+> > The Wi-Fi in my building isn't the greatest which makes it hard to hear anything during meetings with the other testers  
+> > There was a lot of confusion with some of the testers on what was agreed upon   
+
+> **Working on Problem**
+> > Asking questions when there is still time
+
 
