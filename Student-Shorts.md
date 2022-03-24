@@ -12,6 +12,8 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 * FR8: Stories can be searched by tags from Shorts explore page.
 
 ### Use case diagrams
+![image](https://user-images.githubusercontent.com/93339899/160000290-b0f6ee4a-e1e6-4080-872d-81f5bc6842eb.png)
+![image](https://user-images.githubusercontent.com/93339899/160000322-3781b59d-0700-4d80-8519-594d03446061.png)
 
 ## Non-functional requirements
 ### Quality requirements:
