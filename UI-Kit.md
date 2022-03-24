@@ -31,7 +31,7 @@ The other feature teams can apply the components in the UI Kit as they see fit a
 
 ## Functional requirements
 
-### Requirements:
+# Requirements:
 * The UI kit will require/contain the following UI components:
 
    * Navigation bar
@@ -59,7 +59,7 @@ The other feature teams can apply the components in the UI Kit as they see fit a
       * Functional requirement(s)
         * Clickable
         * Display a list of options
-        * The items on the list once clicked should lead to either new webpages or an event.
+        * The items on the list once clicked should lead to either new webpages o non-functional requirementsr an event.
 
    * Cards
      * Functional requirement(s))
@@ -81,8 +81,10 @@ The other feature teams can apply the components in the UI Kit as they see fit a
        * Display a number symbolizing the number of unread notifications
        * Once clicked must lead to a webpage where the unread notifications are situated. 
 
-### Use case diagram
+# Use case diagram
 ![Screenshot from 2022-03-24 15-45-28](https://user-images.githubusercontent.com/100767058/159931359-386e42da-b992-4ae8-a86a-24a8ec5f54db.png)
+
+###  Non-Functional Requirements
 
 
 
