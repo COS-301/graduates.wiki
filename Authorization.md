@@ -114,8 +114,8 @@ As the implementation of the authorization feature continues most edge causes wi
 * Had a meeting in which was decide how errors on that will break the repository:
 > We will notify the rest of the Developer Operation team that an error occurred and that the pipeline was broken then the main CI/CD team will work with the authorization team to see if the problem is in the repository or if it is the fault of the authorization team.
 > > The rest of the Developer Operation team will let their teams know not to except pull requests while the pipeline is broken(as not to cause panic in teams who did not create the break)
-> If it is the fault of the repository the CI/CD will communicate with the rest of their team to be able to fix the error or find the error where it occurred.
-> If the error is in the side of the Authorization team then then the Developer-Operations (Raymond Boonzaier) and the person whose files broke the pipeline's responsibility so fix their errors. 
+> > > If it is the fault of the repository the CI/CD will communicate with the rest of their team to be able to fix the error or find the error where it occurred.
+> > > >If the error is in the side of the Authorization team then then the Developer-Operations (Raymond Boonzaier) and the person whose files broke the pipeline's responsibility so fix their errors. 
 ## What will be done for Splint 2
 * Continuous integration with the working aspects of the working requirements into the main developer branch.
 * Creation of new file layouts if some file structure changes or new file structures are added.
