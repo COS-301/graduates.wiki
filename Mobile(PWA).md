@@ -141,7 +141,9 @@ I have worked together and am still working with my team members, K Haarhoff, K 
 I’ve assisted the Designer, TS Manthata, with the wireframe designs of how the website should look on a mobile device.
 
 _Meeting Minutes:_
+
 https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/6
+
 https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/14
 
 
