@@ -19,4 +19,4 @@
 > > 5. The company representative must have the ability to contact graduates they have scouted.
 > > 6. The profile must be graduate oriented, thus showing information related to the student.
 > ## Use Case Diagram:
-> > 
+> > ![Use Case Diagram](https://user-images.githubusercontent.com/93042354/159913904-da4a37fa-a285-4c7f-b5fd-a1bc8ac11a29.PNG)
