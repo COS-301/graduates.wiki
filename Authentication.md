@@ -51,4 +51,11 @@ I had a meeting with the CI/CD team and did Research and planning for the github
 Managing and reviewing pull requests on github to ensure that the pipeline remains intact while continuing to push code the the repository.
 A meeting with other developer operations to establish operational protocol for pull requests and breakage of the pipeline.
 
+## UI Engineer
+### Component Structure Diagrams 
+![Login](https://user-images.githubusercontent.com/100567494/159992040-9b1e13ec-a46a-4285-bbb4-679c92dc8d32.jpg)
+![LoggedOut](https://user-images.githubusercontent.com/100567494/159992084-81dd305b-e197-4a23-8a42-8a87eb814f64.jpg)
+![Register](https://user-images.githubusercontent.com/100567494/159992215-67bc3409-353e-4102-95b1-bce850f30f66.jpg)
+![PostRegistration](https://user-images.githubusercontent.com/100567494/159992300-7907cb01-b0c8-4fdb-a187-322a5f73fd56.jpg)
+![PostLogin](https://user-images.githubusercontent.com/100567494/159992311-681a9f94-52f7-4198-9545-b8bc6549d9a3.jpg)
 
