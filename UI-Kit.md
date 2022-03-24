@@ -33,45 +33,53 @@ The other feature teams can apply the components in the UI Kit as they see fit a
 
 ### Requirements:
 * The UI kit will require/contain the following UI components:
-        * Navigation bar
-            * Functional requirement(s)
-              * Display tabs to different webpages
-              *  Indicate a way to show that a mouse is currently hovering a tab
-        * Header
-            * Functional requirement(s)
-              * Display introductory content (e.g. logo)
-              * Display any navigational aids
-        * Footer
-            * Functional requirement(s)
-              * Display links to webpages
-              * Display any copyright data
-        * Buttons
-            * Functional requirement(s)
-              * Clickable
-              * Display a possible action name
-              * Deliver an event once clicked on
-        * Dropdown menu
-            * Functional requirement(s)
-              * Clickable
-              * Display a list of options
-              * The items on the list once clicked should lead to either new webpages or an event.
-        * Cards
-            * Functional requirement(s))
-              * Display a descriptive image related to its purpose
-              * Provide any necessary text to further describe its purpose
-              * Clickable
-              * Indicate a way to show that a mouse is currently hovering over it
-              * Once clicked an event/action should be delivered.
-        * Tabs
-            * Functional requirement(s)
-              * Clickable
-              * Lead to different webpages once clicked
-              * Display a descriptive name of a webpage it will lead to once clicked
-        * Notifications
-            * Functional requirement(s)
-              * Clickable
-              * Display a number symbolizing the number of unread notifications
-              * Once clicked must lead to a webpage where the unread notifications are situated. 
+
+   * Navigation bar
+    * Functional requirement(s)
+      * Display tabs to different webpages
+      * Indicate a way to show that a mouse is currently hovering a tab
+
+   * Header
+    * Functional requirement(s)
+     * Display introductory content (e.g. logo)
+     * Display any navigational aids
+
+   * Footer
+    * Functional requirement(s)
+      * Display links to webpages
+      * Display any copyright data
+
+    * Buttons
+      * Functional requirement(s)
+        * Clickable
+        * Display a possible action name
+        * Deliver an event once clicked on
+
+    * Dropdown menu
+      * Functional requirement(s)
+        * Clickable
+        * Display a list of options
+        * The items on the list once clicked should lead to either new webpages or an event.
+
+   * Cards
+     * Functional requirement(s))
+       * Display a descriptive image related to its purpose
+       * Provide any necessary text to further describe its purpose
+       * Clickable
+       * Indicate a way to show that a mouse is currently hovering over it
+       * Once clicked an event/action should be delivered.
+
+    * Tabs
+      * Functional requirement(s)
+       * Clickable
+       * Lead to different webpages once clicked
+       * Display a descriptive name of a webpage it will lead to once clicked
+
+   * Notifications
+     * Functional requirement(s)
+       * Clickable
+       * Display a number symbolizing the number of unread notifications
+       * Once clicked must lead to a webpage where the unread notifications are situated. 
 
 ### Use case diagram
 ![Screenshot from 2022-03-24 15-45-28](https://user-images.githubusercontent.com/100767058/159931359-386e42da-b992-4ae8-a86a-24a8ec5f54db.png)
