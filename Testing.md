@@ -7,7 +7,7 @@ The following document describes the process which you need to go through in ord
 3. End to End Testing Phase
 4. Usability Testing Phase
 
-## Steps to be performed at Phases 1 and 2(Jest):
+## Steps to be performed at Phases 1 and 2 (Jest):
 1. Libraries and modules are written and implemented, whereafter tests need to be written by the involved developer(s).
 2. Upon completed implementation and written tests, the tester will review the modules and libraries and determine whether the tests are adequate or if more tests are needed, also providing Quality Assurance.
 3. Once reviewed and the tests are proper and complete, the tester will log the results of each test using the protocol defined on the next page.
@@ -20,6 +20,17 @@ The following document describes the process which you need to go through in ord
 ## Steps to be performed at Phase 4:
 1. Testers will coordinate to test the UI and feel of the system, ensuring it delivers aesthetical as well as functional quality and testing the system’s usability.
 2. More details on steps to follow in next Sprints.
+
+## Protocol for logging tests:
+**Format:**
+```
+Commit Hash:         42eeff
+Status: 	     Passed/Failed
+Date:		     yyyy/mm/dd
+Tester(s):	     Bob Ross, Ben Stiller
+Developer(s):	     Timbur Lee
+Description:         Commit Title if passed and Error explanation if failed (short)
+```
 
 
 
