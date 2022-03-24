@@ -57,7 +57,24 @@ Test interactions and dependencies between modules and libraries, prioritize the
 Tests are run from start to end to ensure the program behaves as expected. Thus this would be a “completed” part of the program that needs to have its functionality checked. The testers will need to coordinate with each other on this.
 ![image](https://user-images.githubusercontent.com/93669589/159874616-61c3cc64-4876-4e87-b312-f4ff1c4a671d.png)
 
-## 8. Jest setup and how to guide (u20586737 has a document ready, will add it later today)
+# Jest setup and how to guide
+## What is Jest
+Jest is the testing framework that will be used in Phase 1 and 2 during the testing phase described above.
+Jest is a JavaScript testing framework maintained by Meta, designed with a focus on simplicity and support for large web applications. It works with projects using Babel, TypeScript, Node.js, React, Angular, and more…
+
+## 8.1 How to Jest
+### 8.1.1 Installing JavaScript on Windows 10
+First you need to install JavaScript. The majority of the coding will be done in TypeScript but for this example I will be using NodeJS.
+Install NodeJS on your device from https://nodejs.org/en/download/
+Install VSCode on your device from https://code.visualstudio.com/download
+(win10) Open CMD and running the following commands to make sure that everything is installed correctly, you should get a version number after you run the command:
+•	node --version
+•	npm --version
+Open VSCode and Install the following extensions:
+•	JavaScript (ES6) by charalampos karypidis
+•	Code Runner by Jun Han
+Restart your computer and now you should be ready to run JavaScript programs.
+The following Youtube video was used as reference, if you struggle refer to this link : https://www.youtube.com/watch?v=x_2sYpk75Ic&t=350s
 
 
 
