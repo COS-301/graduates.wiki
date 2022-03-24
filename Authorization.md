@@ -78,26 +78,23 @@ authorized.
 > ### Use case diagrams   
 
 ## 3. Non-functional requirements
-## Designs  
-[Designs.pdf](https://github.com/COS-301/graduates/files/8342670/Designs.pdf)
+### Quality requirements
+> **NFR1** - Speed : Users who want to access certain resources on the
+site should access these resources instantly. This is to say authorization should take place instantly, or at least the process should start instantly. This is to also say users can view/access any resources they are eligible for at any given day/time.   
 
-* Designs for 403 page.
-* Access Denied prompt and pop-up.
+> **NFR2** - Capacity: The system should be able to cater/ authorize more or less students each year as the number of students registered in the system may increase/decrease each year.  
+ 
+> **NFR3** - Scalability: The resources which can be requested for can grow as new information sources are made available on the system.   
 
-**UI Designs**  
-https://xd.adobe.com/view/23ca7da0-ce94-404b-983d-2fd6c86487ff-7699/
+##Components/services
+### Business Analyst role completed by Miss KC(Kudakwashe) Chivunga u19068752
 
+### Designer role completed by Mr H(Hamza) Allimia u18219919 
+### UI Engineer role completed by Mr MG(Gift) Monwa u18196366
+### API Engineer role completed by Miss KC(Kudakwashe) Chivunga u19068752
+### Service Engineer role completed by Mr KM(Khotso) Bore u19180642
 
-## UI
-   ### Mocks
-
-## API 
-   ### Mocks
-
-## Backend
-
-## Database
-### Summary of what was done:
+### Data Engineer role completed by Mr R(Raymond) Boonzaier u19014725
 * Communicated with the other data-engineer to create a format for which to code in the database schema and files.
 * Communicated and created the schema with the other data-engineers for the general permissions and roll permissions of the different users.
 * Created mock entities to the state which permissions different users will have based on the request that they send through i.e.
@@ -114,8 +111,7 @@ The creation of all the edge cases as to be able to fully test the implementatio
 ### Working on Problem
 As the implementation of the authorization feature continues most edge causes will be discovered with the communication between different groups i.e. the admin console group will need certain admin authorities and thus will need form new edge cases.
 
-## Developer-Operations
-### Summary of what was done:
+### Developer-Operations role completed by Mr R(Raymond) Boonzaier u19014725
 * Joined this aspect late due to a team member dropping the module, had to get caught up through the meeting ideas and seeing what the other developer operations decided to do.
 * Implemented the structure of the authorization feature and pushed to github following the lint and gitmoji strategy that was decided on through the other developer operation engineers.
 * Ran test to see if the mock data for the repository will function.
@@ -130,7 +126,7 @@ As the implementation of the authorization feature continues most edge causes wi
 * Testing the pull request code to uphold all testing requirements.
 * Fixing the errors that the team may cause that will break the pipe line.
 
-
+### Tester role completed by Miss PV(Phumudzo) Ndou - u19050993
 
 ## Testing Plan
    ### Unit Testing:
