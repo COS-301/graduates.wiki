@@ -185,6 +185,8 @@ Request for access within the mobile Student profile page:
 
 ![Mobile + RFA Mockup](https://user-images.githubusercontent.com/61905387/159879019-c569bf4a-59e6-4a54-801c-d78cce8bf7fd.PNG)
 
+*The mobile student profile page will be scrollable, allowing for the request for access feature to sit slightly off-screen at the bottom.
+
 **Contributor:**
 Dylan Pietersen ([@dylan2894](https://github.com/dylan2894))
 
