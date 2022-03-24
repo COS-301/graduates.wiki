@@ -27,3 +27,12 @@
 > > 2. Data integrity - The company representative must have access to certain information on the graduates such as their academic record. This information cannot be leaked and should only be accessed by the company representative.
 > > 3. Security - Certain information on the company representatives profile that needs to remain private, for the company representative's eyes only, can not be accessed by anyone else unless they login to the company representatives profile.
 > > 4. Performance - All the features of the company representative profile must function as expected just as any profile on a web app should.
+
+# Constraints
+> 1. The profile must be maintained and managed by the Ada team.
+> 2. All profile implementation and documentation must be done by the Ada team.
+> 3. The company representative profile design (wireframes and mocks) created by the team designer, must be the design the Ada team follows.
+> 4. The UI must be built using nwrl/Angular.
+> 5. The API must be built using GraphQl.
+> 6. The Data Engineer of Ada must use Prisma, NestJS and Postgre to complete this feature.
+> 7. Services Engineer of Ada must use NestJS and CQRS to complete this project.
