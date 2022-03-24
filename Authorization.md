@@ -134,6 +134,27 @@ site should access these resources instantly. This is to say authorization shoul
 TBD
 
 ## 7. UI Engineer role completed by Mr MG(Gift) Monwa u18196366
+* Collaborated with the Designer for the designs and had multiple discussions on how would implement our pop ups and error messages
+* Did some research and video tutorials on building apps with Angular, tailwindcss and all the other related frameworks.
+* Did some mock code that helps put how we are going to implement the authorization feature into perspective.
+![Student Profile](https://user-images.githubusercontent.com/84226371/159981389-4a0dfc2a-60a3-41f1-b9af-b6603cf2f5d6.png)
+![PopUp](https://user-images.githubusercontent.com/84226371/159981446-ad6ae929-57e0-4a70-9333-24f2e4318cc0.png)
+
+* Used json-server to create a mock API that aided in the implementation of the mock code since I had to demonstrate how we will use HTTPClient to make calls to our API(in this case a mock API) and how we are going to use the response to check if a User has the necessary permissions to access a certain feature of our Graduates App. Below is A snippet of how most of our functions will be like when they check a user's permissions.
+![CodeSnippet](https://user-images.githubusercontent.com/84226371/159982842-fbed7f43-2a21-4464-a2bd-d7859b7169b8.png)
+* The JSON-Server and the mock
+![JSON SERVER](https://user-images.githubusercontent.com/84226371/159983038-315c0a44-2d9a-4aed-ba7f-83bae4993951.png)
+![JSON](https://user-images.githubusercontent.com/84226371/159983053-f5a5368b-939a-4813-ac60-3a30989f8ccd.png)
+
+> **What has to be done for Splint 2**
+> > * Making sure that all the popups are designed implemented and ready to be integrated into our Graduates portal.
+> > * Brushing Up the UI interface and updating the mock code to work with our real API instead of the Mock.
+> > * Ensuring that our feature integrates well into the Graduates system
+
+> **Problems**
+> >* Learning Angular has been a long journey since It has been a while since I past COS216 so I had to brush up my traditional web development skills first (HTML,CSS AND JS) before I could dive into this new Framework.
+> > * Setting up a local json-server to provide us with mock JSON response.
+> > * Installing tailwind(Still a problem) and all other components such as Angular Material and Angular CLI.
 
 ## 8. API Engineer role completed by Miss KC(Kudakwashe) Chivunga u19068752
 > > Mocked API 
