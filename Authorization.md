@@ -99,6 +99,19 @@ site should access these resources instantly. This is to say authorization shoul
 ### API Engineer role completed by Miss KC(Kudakwashe) Chivunga u19068752
 
 ### Service Engineer role completed by Mr KM(Khotso) Bore u19180642
+* Communicated and collaborated with other Service Engineers to establish the groundwork for the service layer
+* Worked together with API engineer to map commands, queries and handlers to the API
+* Researched CQRS pattern and how to implement it to be better prepared for working on the service layer
+
+> **What has to be done for Splint 2**
+> > * Applying functionality to handlers and integrating them with the repository .
+> > * Working with API Engineer to apply error handling, validation and providing responses.
+
+> **Problems**
+> > Not having a full grasp of how handlers will interact with repository and API.
+
+> **Working on Problem**
+> > Moving forward with integration the communication of different systems will be made much clearer. 
 
 ### Data Engineer role completed by Mr R(Raymond) Boonzaier u19014725
 * Communicated with the other data-engineer to create a format for which to code in the database schema and files.
@@ -145,6 +158,3 @@ site should access these resources instantly. This is to say authorization shoul
 
 ### Tester role completed by Miss PV(Phumudzo) Ndou - u19050993
 
-### Service Engineer completed by Mr KM(Khotso) Bore - u19180642
-* Communicated and collaborated with other Service Engineers to establish the groundwork for the service layer
-* Worked together with APi engineer to map commands,queries and handlers to the api
