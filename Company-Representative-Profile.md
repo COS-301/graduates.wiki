@@ -57,12 +57,17 @@
 > > > * Created the database schema for our feature.
 > > > * Created a mock database which maps out all respective data and how it would be stored (locally, not on the main repo)
 > > > * **Initial Schema:**
-> > > ![image](https://user-images.githubusercontent.com/93042354/159978083-2f39c83e-a656-4eb4-8fef-ddd0bea430c7.png)
-
-
-
-
-
+> > > > ![image](https://user-images.githubusercontent.com/93042354/159978083-2f39c83e-a656-4eb4-8fef-ddd0bea430c7.png)
+> > > * **Explaination of tables:**
+> > > > 1. Company_Reps:
+> > > > > * This table was to be used to store all the company representatives and the respective data associated with them.
+> > > > > > * rep_id: Used as an ID to distinguish the different representatives in the database
+> > > > > > * Company_id: Defines the company, by its id, that the representative is associate with
+> > > > > > * Name: name of the representative
+> > > > > > * Surname: surname of the representative
+> > > > > > * Contact: representative’s contact information (telephone number)
+> > > > > > * Company: name of the company the representative is associated with
+> > > > > > * Company_location:  were the company the representative works for is located
 
 
 # **Acceptance Criteria**
