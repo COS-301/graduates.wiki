@@ -119,6 +119,15 @@ site should access these resources instantly. This is to say authorization shoul
 > > * Worked hand in hand to ensure that the back-end's designs and mocks would meet the clients standards.
 
 ## 6. Designer role completed by Mr H(Hamza) Allimia u18219919 
+**Design requirements completed for splint 1**
+* User flow diagrams
+* Design wireframes and mockups for:
+> * Access Denied pop-ups and prompts.
+> * Forbidden Error - 403 page.
+* Adapting designs for mobile.  
+
+**Goals for splint 2**  
+TBD
 
 ## 7. UI Engineer role completed by Mr MG(Gift) Monwa u18196366
 
