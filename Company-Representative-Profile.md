@@ -1,3 +1,5 @@
+# **_This wiki document was compiled by Isheanesu Joseph Dzingirai using information from all other team members._**
+
 # **Introduction**
   The profile page for the representative of a company. Company Representatives will be able to sign up and sign into their account and have access to 
   their profile where they are able to update and change the data they want on it. The goal is to create a profile that will consist of a company page 
