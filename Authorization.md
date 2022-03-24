@@ -1,9 +1,83 @@
 # Documentation
 
-## Roles
+## 1. Introduction
+Authorization is officially giving permissions and privileges to a user in the system to access resources related to the system, e.g. a company having access to view a graduates profile.  
+Within authorization, there are access levels, which brings in the concept of roles in a system, where one user may have more privileges than another user.
+### Roles
+> 1. User
+> > General users of the system. This role is the general user of the system and will have limited permissions with the system.
+> 2. Student
+> > These are the roles reserved for University of Pretoria Computer Sciences graduates and will have more permissions to view other
+users and companies.  
+> 3. Company 
+> > These users are the general companies that will search for employees and the STUDENT role will be able to search for employment at the 
+listed companies. These companies will have to be thoroughly investigated as to not make it possible for malicious users to acquire the users of the systems information. These users will only have a very limited set of permissions before and during the vetting process.   
+> 4. Representative
+> > These as the representatives of the different companies that will have high level authorities with only the companies account as well as the users accounts under the company. 
+> 5. Admin
+> > The Admins will perform the vetting of the company role as well as perform the general administrative role in the system. The Admin role will be able to perform any task that requires permission except for creating new admins. The admin creation role will only be perform by the super admin account of University of Pretoria.  
+> 6. Suspended
+> > This is a role reserved for either companies who have not been vetted yet or suspicious accounts as to make sure that those users will not be able to access any information they shouldn't have. 
 
-## System Requirements Specification
+## 2. Functional requirements
+> **FR1** - The system will give Students/Graduates the permission to edit their profiles and delete their profiles.   
+> > **Constraints for editing profile**:
+> > > * When editing profiles, Users will ONLY be authorized to edit changing attributes such as:
+> > > > - Contact details.
+> > > > - And/ Uploaded documents such as CVs, Profile Pictures etc.
+> > > > - Non-changing attributes will Not be tempered with.
+> > > * Users will only also be authorized to change ONLY their profile details. 
+ 
+> > **Inputs**: Click to the edit profile button  
 
+> > **Process**: - Check if the user is authorized to edit the profile.  
+
+> > **Outputs**: Edit profile page(s).  
+
+> **FR2** - The system will authorize or give company representatives permission to scout for prospective employees and view student’s/graduate’s profiles. By:  
+> > * Allowing company representatives(users) to request for profile viewing.  
+> > * Once the student/graduate has accepted the request, the company will be given further access rights. 
+    
+> > **Rights to**:
+> > > * Potentially communicate further details on their recruitment process
+> > > * AND/OR query for missing information.  
+
+> > **Constraints**:
+> > > * Company representatives can Only view the student’s profile once the user (student/graduate) has given them access to.  
+> > > * Company representatives will NOT be authorized to change any student’s or graduate’s details.   
+
+> > **Inputs**: Click ‘view student’s profile’ button or related button  
+
+> > **Process**:   
+> > > - Check if the user is a company’s profile.  
+> > > - Allow for request to be sent to the specific student(Student)  
+ 
+> > **Outputs**: View to Student’s profile.  
+
+> **FR3** - The system will permit authenticated Admins:  
+> > * to create, edit and delete users(student’s ,graduates and company’s) profiles, posts etc.  
+  
+> **FR4** - The system should be able to inform users that they are not
+authorized to access certain pages/resources when they are not
+authorized.  
+
+> > **Inputs**: Clicks on permission buttons on the User Interface 
+ 
+> > **Process**: Check if the user is authorized to access the resource on site 
+ 
+> > **Outputs**: Pages or messages such as 403 error.   
+
+> **FR5** - The system will give users-Suspended the permission to edit their profiles and delete their profiles  
+
+> > **Inputs**: Clicks on buttons on the User Interface
+  
+> > **Process**: Check if the user is authorized to access the resource on site 
+ 
+> > **Outputs**: Pages or messages such as 403 error.  
+
+> ### Use case diagrams   
+
+## 3. Non-functional requirements
 ## Designs
 
 ## UI
@@ -22,22 +96,7 @@
 (Users can create stories, but can't create Admins) 
 * Created a mock repository to simulate getting data from a database using the basic CRUD operations.
 * Created mock tests to simulate the calling of the repository functions and making sure that a desired response is received.
-* Started creating mock data for the database edge cases.
-### Roles
-  USER : 
-General users of the system. This role is the general user of the system and will have limited permissions with the system.
-  STUDENT : 
-These are the roles reserved for University of Pretoria Computer Sciences graduates and will have more permissions to view other
-users and companies.  
-  COMPANY : 
-These users are the general companies that will search for employees and the STUDENT role will be able to search for employment at the 
-listed companies. These companies will have to be thoroughly investigated as to not make it possible for malicious users to acquire the users of the systems information. These users will only have a very limited set of permissions before and during the vetting process.   
-  REPRESENTATIVE :
- These as the representatives of the different companies that will have high level authorities with only the companies account as well as the users accounts under the company. 
-  ADMIN :
- The Admins will perform the vetting of the company role as well as perform the general administrative role in the system. The Admin role will be able to perform any task that requires permission except for creating new admins. The admin creation role will only be perform by the super admin account of University of Pretoria.  
-  SUSPENDED :
- This is a role reserved for either companies who have not been vetted yet or suspicious accounts as to make sure that those users will not be able to access any information they shouldn't have. 
+* Started creating mock data for the database edge cases.  
 ### What has to be done for Splint 2
 * Creating a fully functional repository with all necessary CRUD operations.
 * Creating tests for the repository to fully test most if not all edge cases.
