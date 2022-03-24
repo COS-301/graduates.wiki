@@ -539,4 +539,22 @@ The status page displays what is being hosted, version number, health check and 
 **contributor**
 Musa Besmond Mabasa
 
+## 17. Authorization
 
+### Overview:
+Attempts to access unauthorized pages will be met with either a 403 page or error pop-ups.
+
+**Desktop**
+
+![403 - Page](https://user-images.githubusercontent.com/93662311/159931181-dafe8160-12ba-42ab-865d-4a94eb005fc9.png)
+
+Pop-ups
+
+![Artboard 1 copy@0 5x2](https://user-images.githubusercontent.com/93662311/159931214-e6ecf855-294a-4aa3-8890-a27143dfac2a.png)
+
+**Mobile**
+
+![Artboard 1@0 5x](https://user-images.githubusercontent.com/93662311/159931250-1ad64e41-46ea-4346-8ea6-e30578bc2f79.png)
+
+**contributor**
+hamza-torres 
