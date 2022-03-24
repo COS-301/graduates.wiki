@@ -86,7 +86,7 @@ site should access these resources instantly. This is to say authorization shoul
  
 > **NFR3** - Scalability: The resources which can be requested for can grow as new information sources are made available on the system.   
 
-##Components/services
+## 4. Components/services
 ### Business Analyst role completed by Miss KC(Kudakwashe) Chivunga u19068752
 
 ### Designer role completed by Mr H(Hamza) Allimia u18219919 
@@ -102,14 +102,17 @@ site should access these resources instantly. This is to say authorization shoul
 * Created a mock repository to simulate getting data from a database using the basic CRUD operations.
 * Created mock tests to simulate the calling of the repository functions and making sure that a desired response is received.
 * Started creating mock data for the database edge cases.  
-### What has to be done for Splint 2
-* Creating a fully functional repository with all necessary CRUD operations.
-* Creating tests for the repository to fully test most if not all edge cases.
-* Creating and inserting all mock test data for testing purposes.
-### Problems
-The creation of all the edge cases as to be able to fully test the implementation of the authorization feature so that no unauthorized individuals may break the system.
-### Working on Problem
-As the implementation of the authorization feature continues most edge causes will be discovered with the communication between different groups i.e. the admin console group will need certain admin authorities and thus will need form new edge cases.
+
+> **What has to be done for Splint 2**
+> > * Creating a fully functional repository with all necessary CRUD operations.
+> > * Creating tests for the repository to fully test most if not all edge cases.
+> > * Creating and inserting all mock test data for testing purposes.
+
+> **Problems**
+> > The creation of all the edge cases as to be able to fully test the implementation of the authorization feature so that no unauthorized individuals may break the system.
+
+> **Working on Problem**
+> > As the implementation of the authorization feature continues most edge causes will be discovered with the communication between different groups i.e. the admin console group will need certain admin authorities and thus will need form new edge cases.
 
 ### Developer-Operations role completed by Mr R(Raymond) Boonzaier u19014725
 * Joined this aspect late due to a team member dropping the module, had to get caught up through the meeting ideas and seeing what the other developer operations decided to do.
@@ -119,43 +122,12 @@ As the implementation of the authorization feature continues most edge causes wi
 > The Developer Operation team will be notified immediately that an error occurred and that the pipeline was broken. Then the main CI/CD team will work with the authorization team to see if the problem is in the repository or if it is the fault of the authorization team.
 > > The rest of the Developer Operation team will inform their feature teams not to except pull requests while the pipeline is broken(as not to cause panic in teams who did not create the break)
 > > > If it is in the repository the CI/CD Developer Operator will communicate with the rest of their team to be able to fix the error or find the cause of the error.
-> > > > If the error is on the side of the Authorization team then then the Developer-Operator (Raymond Boonzaier) and the team member whose files broke the pipeline's responsibility so fix their errors. 
-### What will be done for Splint 2
-* Continuous integration with the working aspects of the working requirements into the main developer branch.
-* Creation of new file layouts if some file structure changes or new file structures are added.
-* Testing the pull request code to uphold all testing requirements.
-* Fixing the errors that the team may cause that will break the pipe line.
+> > > > If the error is on the side of the Authorization team then then the Developer-Operator (Raymond Boonzaier) and the team member whose files broke the pipeline's responsibility so fix their errors.   
+
+> **What will be done for Splint 2**
+> > * Continuous integration with the working aspects of the working requirements into the main developer branch.
+> > * Creation of new file layouts if some file structure changes or new file structures are added.
+> > * Testing the pull request code to uphold all testing requirements.
+> > * Fixing the errors that the team may cause that will break the pipe line.
 
 ### Tester role completed by Miss PV(Phumudzo) Ndou - u19050993
-
-## Testing Plan
-   ### Unit Testing:
-        Tools: Jest (https://jestjs.io/docs/getting-started )
-
-        What to test: 
-            * Permissions granted i.e. After request for access has been given, is the company able to see the graduate/students profile
-            * Permissions revoked i.e. when a user is suspended
-            * Admin rights
-            * Logging Tests
-   
-   ### Integration testing:
-        Tools: Jest (https://jestjs.io/docs/getting-started )
-        
-        What is integration testing: 
-            * Testing interdependencies of modules/libraries, in layman's terms, see if different modules that need each other actually work properly when integrated
-
-   ### End-to-End Testing
-        Tools: Cypress  (https://medium.com/joolsoftware/unittesting-angular-components-with-cypress-202a38d9f81a)
-
-   ### Testing Protocols
-        Standard Format to be followed:
-            * Pass: Date, Description, Developer, Tester, Commit hash, test status (Pass/Fail) 
-            * Fail: Date, Description, Details of the Error, Developer, Tester, Commit hash, test status (Pass/Fail) 
-
-        Include Code coverage report 
-            * Use the following command to generate a code coverage report:
-                * ng test  - -no-watch - -code-coverage
-
-        Tests and testing logs (including unit tests) will be stored in a subdirectory of the repository with the same standard format as the libs.
-        All tests listed above should passed before PR is merged
-
