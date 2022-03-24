@@ -3,3 +3,17 @@
   their profile where they are able to update and change the data they want on it. The goal is to create a profile that will consist of a company page 
   view, where the representative is able to upload media , profile information, view graduates profile information, and have access to registration and 
   login. Company representatives will also be able to access graduate profiles when in need to view a graduates information and/or contact them.
+
+#.  Functional Requirements:
+> 1. The company representative must have the ability to create a profile.
+> 2. The company representative must have the ability to delete a profile.
+        =>      The company representative must have the ability to edit the profile. 
+                        * add/remove media (profile picture, company logo, company feature videos) 
+                        * add/remove basic profile information
+                        * add/remove links 
+                        * add/remove company contact details (email, tel, branch locations) 
+                        * add a short Company description 
+                        * general information on the company representative
+        =>      The profile must include a private interface that only the company representatives can see which stores their prospective graduates they have scouted.
+        =>      The company representative must have the ability to contact graduates they have scouted.
+        =>      The profile must be graduate oriented, thus showing information related to the student.
