@@ -20,3 +20,10 @@
 > > 6. The profile must be graduate oriented, thus showing information related to the student.
 > ## Use Case Diagram:
 > > ![Use Case Diagram](https://user-images.githubusercontent.com/93042354/159913904-da4a37fa-a285-4c7f-b5fd-a1bc8ac11a29.PNG)
+
+# Non-Functional Requirements
+> ## Quality Requirements:
+> > 1. The basic design of the representatives profile should have a look that aligns with the UI of the company's portal.
+> > 2. Data integrity - The company representative must have access to certain information on the graduates such as their academic record. This information cannot be leaked and should only be accessed by the company representative.
+> > 3. Security - Certain information on the company representatives profile that needs to remain private, for the company representative's eyes only, can not be accessed by anyone else unless they login to the company representatives profile.
+> > 4. Performance - All the features of the company representative profile must function as expected just as any profile on a web app should.
