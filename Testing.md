@@ -128,6 +128,26 @@ test('adds 1 + 2 to equal 3', () => {
   expect(sum(1, 2)).toBe(3);
 });
 ```
+And then finally. In the terminal. Write the following: `npm run test`
+This will run the test and test if the code has passed or failed! It will look something like this:
+```
+PS D:\Tuks\2022\COS 301\Mini Project\Jest> npm run test
+
+> jest@1.0.0 test
+> jest
+
+ PASS  ./sum.test.js
+  √ adds 1 + 2 to equal 3 (2 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       1 passed, 1 total
+Snapshots:   0 total
+Time:        0.568 s
+Ran all test suites.
+```
+
+The following Youtube video was used as reference, great to follow and shows a lot more about jest:
+https://www.youtube.com/watch?v=FgnxcUQ5vho&t=99s
 
 
 
