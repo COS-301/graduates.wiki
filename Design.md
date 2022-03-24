@@ -261,7 +261,7 @@ The Student Explore page will serve as a platform to find potential future emplo
 ### Documentation:
 **Wireframes**
 The following wireframes demonstrate the Student Explore feature layout, components and the flow of the website when certain components are clicked.
-![COS 301 Student Explore](https://user-images.githubusercontent.com/75583949/159012208-f8f30572-5485-42bd-9fbb-ca34e87675ef.png)
+![COS 301 Student Explore](https://user-images.githubusercontent.com/75583949/159868058-124162c0-cbf4-49f6-b273-be195e7f998f.png)
 
 **Mockups** 
 ### Please use the linked Figma project to demonstrate interactive components.
