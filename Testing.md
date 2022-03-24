@@ -32,6 +32,17 @@ Developer(s):	     Timbur Lee
 Description:         Commit Title if passed and Error explanation if failed (short)
 ```
 
+## 6. Procedures for tests:
+1. **Pass:**
+    i.	 Log the test with the given format.
+    ii.	 Move the segment to the next phase if applicable.
+
+2. **Fail:**
+    i.	 Log the test with the given format.
+    ii.	 Open a GitHub Issue with the same format and titled “Failed Test:<Pull Request Title>”.
+    iii. Notify the involved developer(s).
+    iv.	 Await valid and passed test results then close the GitHub Issue (only allowed by testers).
+    v.	 Follow “Pass” step
 
 
 
