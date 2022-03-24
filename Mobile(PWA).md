@@ -104,25 +104,9 @@ The colour scheme the @COS-301/Designers chose from were from the colour options
 https://www.figma.com/file/Cf4kPiiGSrvITHUzbtzydC/Untitled?node-id=0%3A1 
 
 _@COS-301/Designers Documentation_  
-WireFrames:    
-UI Kit adaptations:  
-![image](https://user-images.githubusercontent.com/93667417/159972321-b0b62c81-56f3-45e5-9afe-12a77af27a8d.png)
-![image](https://user-images.githubusercontent.com/93667417/159972339-2b67f35c-c998-462a-ab23-195dc8f1aea3.png)
-![image](https://user-images.githubusercontent.com/93667417/159972377-e881fe66-0e87-4dfa-affd-d8ca14b1fc73.png)
 
-Wireframe templates I created for other designers to draw inspiration from:
-![image](https://user-images.githubusercontent.com/93667417/159972480-fc10b58e-b0e3-4182-8847-59d01518d43c.png)
-
-Mockups:  
-![image](https://user-images.githubusercontent.com/93667417/159972558-806513dc-a70f-486a-8c98-af1ff3a0c79c.png)
-
-The splash screen will be used when the PWA starts up, it will be the screen that loads up before the login page.
-When offline, a golden accent will appear underneath the header to indicate this.
-
-Example pages of mobile designs in collaboration with @COS-301/Designers
-
-![image](https://user-images.githubusercontent.com/93667417/159972747-c3901435-634b-4b58-bd0a-eb35f387532b.png)
-![image](https://user-images.githubusercontent.com/93667417/159972796-2e12c328-d2fa-4699-819b-2322f7052bbd.png)
+_Milanote_
+https://app.milanote.com/1NsnIt1MtLQ721/designer-board?p=e45FvES6CbR 
 
 _Meeting Minutes_
 For Javascript:  
@@ -217,7 +201,28 @@ https://github.com/orgs/COS-301/teams/testers/discussions/5
 _Test Plan:_  
 https://github.com/COS-301/graduates/wiki/Testing  
 
+***
+# PWA Mobile-friendliness
 
+### WireFrames:    
+UI Kit adaptations:  
+![image](https://user-images.githubusercontent.com/93667417/159972321-b0b62c81-56f3-45e5-9afe-12a77af27a8d.png)
+![image](https://user-images.githubusercontent.com/93667417/159972339-2b67f35c-c998-462a-ab23-195dc8f1aea3.png)
+![image](https://user-images.githubusercontent.com/93667417/159972377-e881fe66-0e87-4dfa-affd-d8ca14b1fc73.png)
+
+Wireframe templates we created for other designers to draw inspiration from:
+![image](https://user-images.githubusercontent.com/93667417/159972480-fc10b58e-b0e3-4182-8847-59d01518d43c.png)
+
+### Mockups:  
+![image](https://user-images.githubusercontent.com/93667417/159972558-806513dc-a70f-486a-8c98-af1ff3a0c79c.png)
+
+The splash screen will be used when the PWA starts up, it will be the screen that loads up before the login page.
+When offline, a golden accent will appear underneath the header to indicate this.
+
+Example pages of mobile designs in collaboration with @COS-301/Designers
+
+![image](https://user-images.githubusercontent.com/93667417/159972747-c3901435-634b-4b58-bd0a-eb35f387532b.png)
+![image](https://user-images.githubusercontent.com/93667417/159972796-2e12c328-d2fa-4699-819b-2322f7052bbd.png)
 
 ***
 
