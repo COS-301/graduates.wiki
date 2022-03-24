@@ -10,6 +10,12 @@ The login feature requires Email validation to ensure it is on the system for an
 ### Session Identification/Tokens/AuthGuards:
 Session identification can be put in place to ensure that users are not taken advantage of such as a hacker using their session ID to use the portal for malicious purposes. We could potentially implement refresh tokens to stop this as the hacker would only have a certain amount of time before the token expires and a new one needs to be issued.
 
+## Non-Functional Requirements
+NFR1 View password button
+
+NFR2 Login feedback
+
+
 ## Components/Services
 ### Reece Stephenson - u20431997 
 Project Manager, Designer
