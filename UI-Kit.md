@@ -84,8 +84,13 @@ The other feature teams can apply the components in the UI Kit as they see fit a
 ### Use case diagram
 ![Screenshot from 2022-03-24 15-45-28](https://user-images.githubusercontent.com/100767058/159931359-386e42da-b992-4ae8-a86a-24a8ec5f54db.png)
 
-###  Non-Functional Requirements
-
+#  Non-Functional Requirements
+### Quality requirements
+  * The UI kit will be lightweight, considering it will only contain a few general UI elements. The fact that the UI kit is lightweight 
+    makes it easier to manage, ensuring that it will perform fast and reliably.
+ * The UI kit will be easily integrable and accessible. The kit will be a single file of code that will be uploaded into the developer's 
+   branch once released. Once each team updates their branch after the release of the UI kit, they will have to access the library and be 
+   able to use it as needed. Access is achieved by simply including the file.
 
 
 
