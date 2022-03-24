@@ -41,7 +41,7 @@
 
 # **Components/Services**
 > ## 1. Mr Isheanesu Joseph Dzingirai [Project Manager] - u20536951: 
-> > * was responsible for the management of all the roles in the Ada team. Project board link: https://github.com/COS-301/graduates/projects/3
+> > * was responsible for the management of all the roles in the Ada team. [Project board](https://github.com/COS-301/graduates/projects/3)
 > > * Helped 
 
 > ## 2. Ms Rachel hamilton [Business Analyst] - u20453478:
