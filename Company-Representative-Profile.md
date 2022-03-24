@@ -21,14 +21,14 @@
 > ## Use Case Diagram:
 > > ![Use Case Diagram](https://user-images.githubusercontent.com/93042354/159913904-da4a37fa-a285-4c7f-b5fd-a1bc8ac11a29.PNG)
 
-# Non-Functional Requirements
+# **Non-Functional Requirements**
 > ## Quality Requirements:
 > > 1. The basic design of the representatives profile should have a look that aligns with the UI of the company's portal.
 > > 2. Data integrity - The company representative must have access to certain information on the graduates such as their academic record. This information cannot be leaked and should only be accessed by the company representative.
 > > 3. Security - Certain information on the company representatives profile that needs to remain private, for the company representative's eyes only, can not be accessed by anyone else unless they login to the company representatives profile.
 > > 4. Performance - All the features of the company representative profile must function as expected just as any profile on a web app should.
 
-# Constraints
+# **Constraints**
 > 1. The profile must be maintained and managed by the Ada team.
 > 2. All profile implementation and documentation must be done by the Ada team.
 > 3. The company representative profile design (wireframes and mocks) created by the team designer, must be the design the Ada team follows.
@@ -37,7 +37,7 @@
 > 6. The Data Engineer of Ada must use Prisma, NestJS and Postgre to complete this feature.
 > 7. Services Engineer of Ada must use NestJS and CQRS to complete this project.
 
-# Components/Services
+# **Components/Services**
 > ## 1. Mr Isheanesu Joseph Dzingirai [Project Manager] - u20536951: 
 > > * was responsible for the management of all the roles in the Ada team. Project board link: https://github.com/COS-301/graduates/projects/3
 > > * Helped 
@@ -56,7 +56,7 @@
 > > > * Helped the team determine functional and non-functional requirements for our feature.
 > > > * Created the database schema for our feature.
 > > > * Created a mock database which maps out all respective data and how it would be stored (locally, not on the main repo)
-> > > * Initial Schema:
+> > > * **Initial Schema:**
 > > > ![image](https://user-images.githubusercontent.com/93042354/159978083-2f39c83e-a656-4eb4-8fef-ddd0bea430c7.png)
 
 
@@ -64,7 +64,8 @@
 
 
 
-# Acceptance Criteria
+
+# **Acceptance Criteria**
 > Note: All acceptance criteria listed should be enforced at the end of the second sprint.
 > 1. All information that the company representative gives our feature must be in the database and displayed on the user interface without hiccups.
 > > * E.g. contact info, company name, and profile picture
