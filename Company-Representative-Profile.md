@@ -45,6 +45,8 @@
 > > * Helped 
 
 > ## 2. Ms Rachel Hamilton [Business Analyst] - u20453478:
+> > ### Task:
+> > > 
 > ## 3. Mr Sean Nkosi [Designer] - u19107383:
 > ## 4. Mr Ryan Broemer [User Interface Engineer] - u20519517:
 > > ### Tasks: As the UI Engineer of the company representative profile, I was tasked with creating a representative page filled with mock data.
