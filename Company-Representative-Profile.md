@@ -48,6 +48,14 @@
 > ## 3. Mr Sean Nkosi [Designer] - u19107383:
 > ## 4. Mr Ryan Broemer [User Interface Engineer] - u20519517:
 > ## 5. Miss Siphesihle Vezi [API Engineer] - u19078286:
+> > ### Tasks:
+
+> > ### Contributions:
+> > > Created the bases for our company representative profile API, specifically getting and and creating a profile then Mock the data. the following is an example of the a query to our API:
+> > > > ![demo](https://user-images.githubusercontent.com/93042354/159985539-233adf87-aee4-4901-af2f-670f50fdf29f.png)
+> > ### Meetings:
+> > > * 15 March 2022: Ice breaker and Choosing a team leader
+> > > * 21 March 2022: Discussed the structure of our libraries and how to create them.
 
 
 > ## 6. Mr Agape Mamphasa [Backend/Services Engineer] - u18105883:
@@ -56,7 +64,7 @@
 > > ### Contributions:
 > > > * So far, a comprehensive documentation of the functionality required has been created. A mock ”User.module.ts” was created (locally, not on the main repo). This Module simply sends a request to the database. It returns all entries within the database which demonstrates it’s primary functionality. It is prone to change. 
 > > ### Meeting date(s):
-> > > *  2022/03/19 -  Main discussion was how would the services part will be implemented and what tools and structures should we use and follow. @Kyle-Smith19091 introduced himself as the lead architect of the services.
+> > > *  19 March 2022 -  Main discussion was how would the services part will be implemented and what tools and structures should we use and follow. @Kyle-Smith19091 introduced himself as the lead architect of the services.
 
 > ## 7. Mr Sechaba Mache [Data Engineer] - u19367211: 
 > > ### Tasks:
