@@ -139,6 +139,7 @@ site should access these resources instantly. This is to say authorization shoul
 
 > **Problems**
 > > None as of yet, but the largest problem for this role will be if one of the team members break the the pipeline having to trace down and repair the mistake. 
+
 > **Working on Problem**
 > > The best cause of action for this will be to work closely with the developer who cause the problem as to see what might have occurred and then working with the CI/CD teams to make as little impact on the rest of the groups. 
 
