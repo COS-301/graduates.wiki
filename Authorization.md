@@ -76,8 +76,12 @@ authorized.
 > > **Outputs**: Pages or messages such as 403 error.  
 
 > ### Use case diagrams   
+![useCase drawio](https://user-images.githubusercontent.com/62636817/160014057-8ae7db86-1fec-416a-b264-d442113f32cb.png)
 
-## 3. Non-functional requirements
+
+## 3. Non-functional Requirements
+
+l requirements
 ### Quality requirements
 > **NFR1** - Speed : Users who want to access certain resources on the
 site should access these resources instantly. This is to say authorization should take place instantly, or at least the process should start instantly. This is to also say users can view/access any resources they are eligible for at any given day/time.   
