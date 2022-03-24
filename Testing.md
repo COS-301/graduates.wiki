@@ -34,7 +34,7 @@ Description:         Commit Title if passed and Error explanation if failed (sho
 
 ## 6. Procedures for tests:
 1. **Pass:**
-    - Log the test with the given format.
+    - Log the test with the given [format](https://github.com/COS-301/graduates/wiki/Testing#5-protocol-for-logging-tests).
     - Move the segment to the next phase if applicable.
 
 2. **Fail:**
