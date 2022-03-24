@@ -322,7 +322,7 @@ Charlotte van Zyl ([@arlo216](https://github.com/arlo216))
 
 ## 11. Students' blog
 
-### Overview:
+### Overview: Students/companies will be able to view the blog as well as comment on the blog posts they wish. The editor (user with special permissions) will be able to see an "editor" button near the nav bar, which upon clicking/tapping on they will be taken to the "student blog editor" page where they can post, edit posts, delete posts and delete comments. 
 ### Documentation:
     **Wireframes**
 
