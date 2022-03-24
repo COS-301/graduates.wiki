@@ -38,14 +38,24 @@ Description:         Commit Title if passed and Error explanation if failed (sho
     - Move the segment to the next phase if applicable.
 
 2. **Fail:**
-    - Log the test with the given format.
+    - Log the test with the given [format](https://github.com/COS-301/graduates/wiki/Testing#5-protocol-for-logging-tests).
     - Open a GitHub Issue with the same format and titled “Failed Test:<Pull Request Title>”.
     - Notify the involved developer(s).
     - Await valid and passed test results then close the GitHub Issue (only allowed by testers).
     - Follow “Pass” step
 
+## 7. Overview of testing:
+#### 1. **Unit Testing:**
+Testing is done without dependencies on individual modules within the team’s environment.
+![image](https://user-images.githubusercontent.com/93669589/159874055-02befe4b-14d5-4a6d-b64a-fdf917103567.png)
 
-![image](https://user-images.githubusercontent.com/58931477/159789318-b3bfef5a-d97f-4dc2-b2a8-58ab3ce65185.png)
+#### 2. **Integration Testing:**
+Test interactions and dependencies between modules and libraries, prioritize the parts only dependent within your own team’s feature, then move toward testing integration with modules/libraries outside of your features. Communicate with the other teams’ testers.
+![image](https://user-images.githubusercontent.com/93669589/159874491-a96f682b-eb11-41d2-a68e-317894350308.png)
+
+#### 3. **End-To-End Testing:**
+Tests are run from start to end to ensure the program behaves as expected. Thus this would be a “completed” part of the program that needs to have its functionality checked. The testers will need to coordinate with each other on this.
+![image](https://user-images.githubusercontent.com/93669589/159874616-61c3cc64-4876-4e87-b312-f4ff1c4a671d.png)
 
 ## 2. Jest setup and how to guide (u20586737 has a document ready, will add it later today)
 
