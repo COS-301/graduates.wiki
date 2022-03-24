@@ -266,12 +266,21 @@ Essentially the UI Kit will provide a set of files that contain critical UI comp
               * Clickable
               * Lead to different webpages once clicked
               * Display a descriptive name of a webpage it will lead to once clicked
+        * Notifications
+            * Functional requirement(s)
+              * Clickable
+              * Display a number symbolizing the number of unread notifications
+              * Once clicked must lead to a webpage where the unread notifications are situated. 
 
     * Non-functional requirements(these requirements apply to each UI element that will be created):
         * The UI elements must be designed using wireframes.
         * The UI elements must be created using Angular Material.
         * The UI elements must be accessible to all team’s UI engineers managing front-end development.
         * Specification of a set of design rules that will be maintained (palette, font...) that each UI element will follow.
+
+    * Use case diagram:
+        
+![Screenshot from 2022-03-24 15-45-28](https://user-images.githubusercontent.com/100767058/159931086-da9d0bd7-7cfb-46ce-8e9b-600cf3561a9d.png)
 
 * Students Explore :
     * Project Manager: Jonah Gasura
