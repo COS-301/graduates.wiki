@@ -57,7 +57,7 @@ Test interactions and dependencies between modules and libraries, prioritize the
 Tests are run from start to end to ensure the program behaves as expected. Thus this would be a “completed” part of the program that needs to have its functionality checked. The testers will need to coordinate with each other on this.
 ![image](https://user-images.githubusercontent.com/93669589/159874616-61c3cc64-4876-4e87-b312-f4ff1c4a671d.png)
 
-## 2. Jest setup and how to guide (u20586737 has a document ready, will add it later today)
+## 8. Jest setup and how to guide (u20586737 has a document ready, will add it later today)
 
 
 
