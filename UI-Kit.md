@@ -1,0 +1,84 @@
+# SQL Wiki Documentation
+
+## Introduction
+
+### Project outline
+For this year, the COS 301 department has decided to start a new method of mini project assessment by giving the students a great opportunity to create something they can themselves one day use. The Graduates Portal is a website that allows CS and IT graduates of the University of
+Pretoria to find, link with and communicate to prospective companies looking for qualified students and for the graduates themselves to find jobs. The project itself is a multiyear project and each final year group of subsequent students will build on that which was done by the previous year’s students. The project is made up of multiple teams each tackling a separate feature simultaneously and each
+team is made up of the same nine roles. These roles communicate across feature groups so that there is cohesion and minimal confusion to execute a smooth project.
+
+### Timeline
+The project itself is 8 weeks in duration split into two phases or “sprints/splints” to allow students
+the opportunity to change roles and have a different experience. By the end of the first 4 weeks, we
+will demo to the project owners what we have completed. 
+
+### Team Roles
+Phase/sprint 1:
+* Project Manager – Dhashin Reddy
+* Business Analyst – Maryam Mohamad Al Mahdi
+* Designer – Matthew Marsden
+* UI Engineer – Matthew Marsden
+* API Engineer – Unaizah Mahomed
+* Data Engineer – Markus van Tubbergh
+* Back-end/service Engineer – Emmanuel Khoza
+* Testing – Jade Peche
+* Dev Ops – Keelan Cross
+
+### Feature
+The feature that the SQL group is in charge of is the UI Kit for the new UP graduate’s portal. The creation of a UI kit means developing a library of general UI elements that the teams across the Graduate Portal project, that are managing any type of front-end development, can access to add onto their client-side web pages. The goal of this feature is to ensure that each team can free up their creativity to focus on their perspective unique features rather than general components, as well as to ensure a consistent design logout throughout the Graduate Portal.
+
+The other feature teams can apply the components in the UI Kit as they see fit and can even change what they deem necessary. Our goal for the project is to design, implement and manage the UI Kit for the portal and not every single UI component that every team comes up with.
+
+## Functional requirements
+Requirements:
+The UI kit will require/contain the following UI components:
+➔ Navigation bar
+ Functional requirement(s)
+• Display tabs to different webpages
+• Indicate a way to show that a mouse is currently hovering a tab
+➔ Header
+ Functional requirement(s)
+• Display introductory content (e.g. logo)
+• Display any navigational aids
+➔ Footer
+ Functional requirement(s)
+• Display links to webpages
+• Display any copyright data
+➔ Buttons
+ Functional requirement(s)
+• Display a possible action name
+• Clickable
+• Deliver an event once clicked on
+➔ Dropdown menu
+ Functional requirement(s)
+• Clickable
+• Display a list of options
+• The items on the list once clicked should lead to either new
+webpages or an event.
+➔ Theme (Template page)
+ Functional requirement(s)
+• Ensure consistency across every webpage on the Graduate
+Portal
+➔ Cards
+ Functional requirement(s)
+• Display a descriptive image related to its purpose
+• Provide any necessary text to further describe its purpose
+• Clickable
+• Indicate a way to show that a mouse is currently hovering over
+it
+• Once clicked an event/action should be delivered.
+➔ Tabs
+ Functional requirement(s)
+• Clickable
+• Lead to different webpages once clicked
+• Display a descriptive name of a webpage it will lead to once
+clicked
+•
+ Non-functional(s) / Quality
+These requirements apply to each UI element that will be created:
+• The UI elements must be designed using wireframes.
+• The UI elements must be created using Angular Material.
+• The UI elements must be accessible to all team’s UI engineers
+managing front-end development.
+• Specification of a set of design rules that will be maintained (palette,
+font...) that each UI element will follow.
