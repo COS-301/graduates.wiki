@@ -51,7 +51,8 @@
 > > ### Task:
 > > > responsible for the design (wireframes and mockups of the user interface) of the company representative profile for the UI Engineer to use as a guideline to build the UI.
 > > ### Contributions:
-Wireframes for the User Interface
+Wireframes for the User Interface.
+
 > > ### Meeting(s):
 > > > * 11 March 2022 (09:30 - 10:05)
 > > > * 14 March 2022 (13:30 - 14:02)
