@@ -109,6 +109,13 @@ site should access these resources instantly. This is to say authorization shoul
 ### Designer role completed by Mr H(Hamza) Allimia u18219919 
 
 ### UI Engineer role completed by Mr MG(Gift) Monwa u18196366
+*Collaborated with the Designer for the designs and had multiple discussions on how would implement our pop ups and error messages
+*Did some research and video tutorials on building apps with Angular and related tools.
+*Did some mock code that helps put how we are going to implement the authorization feature into perspective.
+*Used json-server to create a mock API that aided in the implementation of the mock code since i had to demonstrate how we will use HTTPClient to make calls to our API(in this case a mock API) and how we are going to use the response to check if a User has the necessary permissions to access a certain feature of our Graduates App. Below is A snippet of how most of our functions will be like when they check a user's permissions.
+![Pseudocode](https://user-images.githubusercontent.com/84226371/159979654-1dd491f2-9d6a-47c9-b166-245e3f5a2886.png)
+
+
 
 ### API Engineer role completed by Miss KC(Kudakwashe) Chivunga u19068752
 
