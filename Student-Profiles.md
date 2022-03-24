@@ -6,9 +6,9 @@ Profile Feature for the Graduate Portal done by Group Pascal.
 
 2. Roles - Sprint 1
 > Project Manager - Adir Miller
-> Business Analyst – Rourke Amiss
-> API Engineer – Xander Coetzer
-> Data Engineer – David Roodt
+Business Analyst – Rourke Amiss
+API Engineer – Xander Coetzer
+Data Engineer – David Roodt
 
 
 
