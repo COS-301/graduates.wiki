@@ -98,6 +98,23 @@ As the data engineer of the storage team I am responsible for accessing and mana
 - Experimented with a mock PostgreSQL database and a Firebase bucket in order to write template/example  functions on how to use the above mentioned connections thus maximizing productivity in the next sprint.
 - Developed a manner in which other features will interact with the temporary Firebase storage solution for various external storage purposes such as student story videos and database dumps.
 
+#### Tester - Simphiwe Ndlovu
+#### u19027372  
+As a Tester for the storage feature I am responsible for helping developers with their testing and ensure that everything is tested (correctly), comprehensively and is logged before any mergers to the upstream. Ensure that everything that gets incorporated upstream is tested and passed.
+During this first sprint managed to document   a testing plan and testing cases for the storage feature.
+For the second sprint I will be dealing with different types of testing which are Unit testing, Integration testing, End-to-end testing and Usability testing.
+
+
+#### Developer Operation - Lindinkosi Kunene
+#### u17102210
+My responsibilities as the person in charge of the developer operations for the first sprint was to oversee anything github related which included : 
+- Providing help with some aspects of github.
+- Enforcing on the team standards for how PRs and merges should function( originally there was some confusion amongst the dev ops about the standards that were later cleared by the CI/CD feature team after a meeting on the 23rd of March)
+- Reviewing all PRs done by my team and re-running the CI tests again to verify results (if and where needed).
+- Fixing any issues caused by a PR made by a team member and helping the other dev ops with pipeline breaks for their teams. We were also tasked with consulting the CI/CD team before making any reverts in the develop branch.
+- As a dev op most of our work (pertaining to maintaining the pipeline) started this week and will continue into the second sprint. And as such I will be continuing with this role into the second sprint to ensure smooth operations from our side.
+
+
 
 
 
