@@ -47,6 +47,13 @@
 > ## 2. Ms Rachel hamilton [Business Analyst] - u20453478:
 > ## 3. Mr Sean Nkosi [Designer] - u19107383:
 > ## 4. Mr Ryan Broemer [User Interface Engineer] - u20519517:
+> > ### Tasks: As the UI Engineer of the company representative profile, I was tasked with created a representative page filled with mock data.
+> > ### Contributions:
+
+> > ### Meetings:
+> > > Had a few meetings with my Project Manager. Short and concise, usually to fix a bug, workspace and edit the company representative page.
+> > > 21 March 2022: Meeting about NX Console, File Structure and Angular Storybook
+
 > ## 5. Miss Siphesihle Vezi [API Engineer] - u19078286:
 > > ### Tasks:
 > > > Responsible for building a Mock API that connects the user interface and database for the company representative. 
