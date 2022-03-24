@@ -86,9 +86,26 @@ The following Youtube video was used as reference, if you struggle refer to this
 While in VSCode, open a folder and a new terminal
 In the terminal, write: `npm init -y`
 This will create a `package.json` file and serve as the starting point.
+
 Next in the terminal, write: `npm i --save-dev jest`
 This will now download and install jest.
-After this has downloaded, go to the package.json file and change the “test” variable to “Jest” 
+
+After this has downloaded, go to the `package.json` file and change the “test” variable to “Jest” 
 The package.json file should look like this if all was done correctly.
+`{
+  "name": "jest",
+  "version": "1.0.0",
+  "description": "",
+  "main": "sum.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^27.5.1"
+  }
+}`
 
 
