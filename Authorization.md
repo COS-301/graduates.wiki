@@ -106,6 +106,11 @@ The creation of all the edge cases as to be able to fully test the implementatio
 ### Working on Problem
 As the implementation of the authorization feature continues most edge causes will be discovered with the communication between different groups i.e. the admin console group will need certain admin authorities and thus will need form new edge cases.
 
+#Developer-Operations:
+##Summary of what was done:
+Joined this aspect late due to a team member dropping the module, had to get caught up through the meeting ideas and seeing what the other developer operations decided to do.
+Implemented the structure of the authorization feature and pushed to github following the lint and gitmoji strategy that was decided on through the other developer operation engineers.
+Ran test to see if the mock data for the repository will function.
 
 
 ## Testing Plan
