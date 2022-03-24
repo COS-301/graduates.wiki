@@ -169,10 +169,21 @@ Adobe XD Preview Link: https://xd.adobe.com/view/516c5c76-f7be-49e0-979a-2f8dc08
 
 **Mockups**
 
-![RFA Mockup Final](https://user-images.githubusercontent.com/61905387/159131215-7dc9f648-036e-4aef-806c-0fc792b88695.PNG)
+Final Web-based Mock-up:
 
-Request for Access within the Student Profile page:
-![StudentProfile](https://user-images.githubusercontent.com/94626748/159219021-8af18562-38c1-4848-bfca-d90cb53acc5e.jpeg)
+![RFA Mockup Web v3](https://user-images.githubusercontent.com/61905387/159878939-ee4cd699-104e-4b16-9b85-e7e31f57f491.png)
+
+Request for access within the web-based Student profile page:
+
+![Student Profile + RFA Mockup Web v3](https://user-images.githubusercontent.com/61905387/159878981-4677c943-4174-4ea1-9c2c-92a178e85072.jpeg)
+
+Final Mobile-based Mock-up:
+
+![RFA Mockup Mobile v2](https://user-images.githubusercontent.com/61905387/159879198-49052288-0b0f-4257-a61b-4acf3ccfaed1.png)
+
+Request for access within the mobile Student profile page:
+
+![Mobile + RFA Mockup](https://user-images.githubusercontent.com/61905387/159879019-c569bf4a-59e6-4a54-801c-d78cce8bf7fd.PNG)
 
 **Contributor:**
 Dylan Pietersen ([@dylan2894](https://github.com/dylan2894))
