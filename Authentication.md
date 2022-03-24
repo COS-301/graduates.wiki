@@ -23,9 +23,9 @@ Business Analyst
 
 ### Rebecca Pillay - u17016534
 UI Engineer
-Created structural component hierarchy diagrams for each page  
-Created placeholder Angular Palette and Angular Material Theme. 
-Researched NGXS and implementation with authentication UI. 
+I created structural component hierarchy diagrams for each page of the login and registration system. This allows for easy translation of structure into code, once the UI Kit is established and Angular components are ready for integration. 
+Placeholder Angular Palette and Angular Material Theme was established. Before the discussion with the UI Engineers, themes and palettes were created to hone skills using the respective frameworks and work towards a clickable system at the soonest possible time.
+I researched NGXS and implementation with authentication UI, paying close attention to cookies and how they will be dealt with in the registration and login process. When a decision has been made on how to proceed (Angular Storybook compatibility etc.) and the UI Kit is defined, consolidation of the final UI for the authentication feature pages will take place and appropriate libraries will be created, to be ready for Sprint 2. 
 
 ### Mohammed Moola - u18197729
 API Engineer
