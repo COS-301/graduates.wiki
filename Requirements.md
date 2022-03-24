@@ -279,9 +279,9 @@ Essentially the UI Kit will provide a set of files that contain critical UI comp
         * Specification of a set of design rules that will be maintained (palette, font...) that each UI element will follow.
 
     * Use case diagram:
-        
-![Screenshot from 2022-03-24 15-45-28](https://user-images.githubusercontent.com/100767058/159931086-da9d0bd7-7cfb-46ce-8e9b-600cf3561a9d.png)
 
+![Screenshot from 2022-03-24 15-45-28](https://user-images.githubusercontent.com/100767058/159931359-386e42da-b992-4ae8-a86a-24a8ec5f54db.png)
+        
 * Students Explore :
     * Project Manager: Jonah Gasura
     * Featured Group: Java
