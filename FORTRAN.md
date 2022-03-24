@@ -40,3 +40,16 @@ Team Members & Roles (Sprint 1)
 - Testers - Simphiwe Ndlovu
 - Developer Operations - Lindinkosi Kunene
 
+## 5. Components/Services of our Feature
+### Progress/Responsibilities of Team Members
+#### Project Manager - Zoe May Liebenberg
+#### u20444738
+As a Project Manager, any type of organization responsibilities fell into my domain. I had to take control of planning and allocating jobs. In order to ensure that we completed in time and within scope, I had to:
+- Organize meetings within the FORTRAN group as well as any meetings with outside teams or individuals from outside teams. This guaranteed that we could integrate with other teams flawlessly and it also confirmed that FORTRAN was not doing jobs that other teams had already completed or were planning to complete.
+- Take minutes from each meeting so that we do not forget everything discussed. I followed up on all discussion points to ensure that they were carried out by the right people.
+- Monitor that team members go to meetings and follow up with the team about anything important that was discussed.
+- Keep the team’s playbook updated with anything happening so that everyone could stay informed. This also includes consistently updating the project board with jobs for each member and making sure that each member follows through.
+- Initiating and maintaining communication on GitHub and setting reminders for everyone to upload all their documentation to the discussion area.
+- Updated project board and set clear deadlines for tasks that needed completing.
+
+
