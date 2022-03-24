@@ -69,6 +69,12 @@
 > > > > > > * Company: name of the company the representative is associated with
 > > > > > > * Company_location:  were the company the representative works for is located
 
+> > > > 2. Rep_Media:
+> > > > > * This table is to store all the media the representative would make available for their profile.
+> > > > > > - Rep_id: Maps to the id of the representative in the Company_Reps table
+
+
+
 
 # **Acceptance Criteria**
 > Note: All acceptance criteria listed should be enforced at the end of the second sprint.
