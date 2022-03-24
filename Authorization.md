@@ -115,6 +115,8 @@ site should access these resources instantly. This is to say authorization shoul
 > > Mocked API 
 ![Screenshot from 2022-03-24 18-53-58](https://user-images.githubusercontent.com/62636817/159977653-6a4383f5-866e-4670-af0b-c895ec9f0dec.png)
 > > * Above is an attached screenshot on how the API can be called as well as what it would return in each scenario
+> > * Below is an attached document that explains the design of the API and how it will interact with the rest of the system.
+> > > *[C++ - Authorization API (1).pdf](https://github.com/COS-301/graduates/files/8344362/C%2B%2B.-.Authorization.API.1.pdf) 
 > > * Joined this aspect late due to a team member dropping the module last minute, Caught up through meetings and other API engineers 
 > > * Designed and created a mock API that would aid in connecting the back-end system with the user's interests.
 > > * Researched and used the technologies that were mentioned in the requirements tabs.
