@@ -38,16 +38,16 @@
 > 7. Services Engineer of Ada must use NestJS and CQRS to complete this project.
 
 # Components/Services
-> ## 1. Mr Isheanesu Joseph Dzingirai [Project Manager]: 
+> ## 1. Mr Isheanesu Joseph Dzingirai [Project Manager] - u20536951: 
 > > * was responsible for the management of all the roles in the Ada team. 
 > > * Helped 
 
-> ## 2. Ms Rachel hamilton [Business Analyst] - u20453478
-> ## 3. Mr Sean Nkosi [Designer] - u19107383
-> ## 4. Mr Ryan Broemer [User Interface Engineer] - u20519517
-> ## 5. Miss Siphesihle Vezi [API Engineer] - u19078286
-> ## 6. Mr Agape Mamphasa [Backend/Services Engineer] - u18105883
-> ## 7. Mr Sechaba Mache [Data Engineer] - u19367211 
+> ## 2. Ms Rachel hamilton [Business Analyst] - u20453478:
+> ## 3. Mr Sean Nkosi [Designer] - u19107383:
+> ## 4. Mr Ryan Broemer [User Interface Engineer] - u20519517:
+> ## 5. Miss Siphesihle Vezi [API Engineer] - u19078286:
+> ## 6. Mr Agape Mamphasa [Backend/Services Engineer] - u18105883:
+> ## 7. Mr Sechaba Mache [Data Engineer] - u19367211: 
 
 # Acceptance Criteria
 > Note: All acceptance criteria listed should be enforced at the end of the second sprint.
