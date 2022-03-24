@@ -4,22 +4,22 @@
 <img src="https://drive.google.com/uc?export=view&id=1kR4ckRmt-fH7pYU6wW2Lp7_VOZ_bkAkK">
 
 ### 1.1 User Validation
-<img src="https://drive.google.com/uc?export=view&id=1hpueiJedcjJmIz0sb4eOYRChE0Lz8L8q">
+<img src="https://drive.google.com/uc?export=view&id=14Iq2TR9W27o3-cwkTK-l1N1MnTOjYPW4">
 
 ### 1.2 User Scouting
-<img src="https://drive.google.com/uc?export=view&id=1WuZa-yx9dLhmPo_fZ8BmQaeRsXReVk4b">
+<img src="https://drive.google.com/uc?export=view&id=1NxgoT-CMOU-5aSg8_NZhJfCA_rDHc5wN">
 
 ### 1.3 User Roles and Permissions
-<img src="https://drive.google.com/uc?export=view&id=1n94NmRdBUfLrZyHhx16_JYPzdWjhDtTQ">
+<img src="https://drive.google.com/uc?export=view&id=1j1jesxXC-id-5aOzJsm8tXO0hZT7esAY">
 
 ### 1.4 User Profile
-<img src="https://drive.google.com/uc?export=view&id=1dFnGSYziFM6w8i0oitFrQmzEBbfNlaAB">
+<img src="https://drive.google.com/uc?export=view&id=1nmx89kYXH0SoOc1KmF-3LWXTTZ57eSF0">
 
 ## 2. Story
-<img src="https://drive.google.com/uc?export=view&id=1-4yWnUdzr4vi1Ah6-JScBmg-YEGGK_-i">
+<img src="https://drive.google.com/uc?export=view&id=17YqQDEApJkMabyeko0iOUtxGZHj3DFXR">
 
 ## 3. Notifications
-<img src="https://drive.google.com/uc?export=view&id=1zrid_ctlCa8vwUX0sud5m_EoiVl5TeWv">
+<img src="https://drive.google.com/uc?export=view&id=1ExyU_G7hvs_2j0qz7R9s3K-ODWvWRgcY">
 
 ### 3.1 notifications Table
 #### 3.1.1 Description
@@ -29,15 +29,15 @@ Stores the data of all user notification types.
 
 | Field Name  | Description | Datatype |
 | --- | --- | --- |
-| notification_id | Primary key, used to uniquely identify notification. | CUID |
-| user_id_to | Foreign key from user table, used to identify the source(actor) of the notification. (Can be nullable; if null, notification is from the system) | CUID |
-| user_id_from | Foreign Key from user table, used to identify the destination(notifier) of the notification.  | CUID |
+| id | Primary key, used to uniquely identify notification. | CUID |
+| user_id_to | Foreign key from the user table, used to identify the source(actor) of the notification. (Can be nullable; if null, notification is from the system) | CUID |
+| user_id_from | Foreign Key from the user table used to identify the destination(notifier) of the notification.  | CUID |
 | data | A JSON Object of varying formats with the relevant information: notification_type, etc. |JSON |
 | date | Stores the date and time of the notification creation. | DateTime |
 | seen | Indicates whether the notification has been marked as seen, only unseen notifications will be displayed in the notifications tab. | Boolean |
 
 ## 4. Blog
-<img src="https://drive.google.com/uc?export=view&id=1AYXsKVp4VrfzofNy1LEqC1pj5Zz0uwXC">
+<img src="https://drive.google.com/uc?export=view&id=1RMA_FDT9BIpPkoTHTHo2PDPR1eC4TFLX">
 
 ### 4.1 blog Table
 #### 4.1.1 Description
@@ -47,8 +47,8 @@ Stores the data of blog posts.
 
 | Field Name  | Description | Datatype |
 | --- | --- | --- |
-| blog_id | Primary key. Unique ID to identify the blog post | String (cuid) |
-| user_id | Foreign key from user table. Unique ID to identify the author of the post | String |
+| id | Primary key. Unique ID to identify the blog post | String (cuid) |
+| user_id | Foreign key from the user table. Unique ID to identify the author of the post | String |
 | title | The post title to be displayed when viewing | String |
 | content | The post data | String? |
 | date | Stores the date and time at which the blog post was created | DateTime |
@@ -64,7 +64,7 @@ Stores the data of comments made on blog posts.
 | --- | --- | --- |
 | comment_id | Primary Key. Unique ID to identify the comment | String (cuid) |
 | blog_id | Foreign key from blog table. Used to identify which blog the comment is posted on | String |
-| user_id | Foreign key from user table. Used to identify which user posted the comment | String |
+| user_id | Foreign key from the user table. Used to identify which user posted the comment | String |
 | content | The comment data | String |
 | date | Stores the date and time at which the comment was created | DateTime |
 
@@ -90,7 +90,7 @@ Last modified: 2022/03/12
 
 ### 1.1 Naming Convention
 
-**Snake case** (stylized as snake_case) refers to the style of writing in which each space is replaced by an underscore (_) character, and the first letter of each word written in lowercase.
+**Snake case** (stylized as snake_case) refers to the style of writing in which each space is replaced by an underscore (_) character and the first letter of each word written in lowercase.
 
 **snake_case** is used for all names unless specifically stated otherwise in this document for a given naming condition/style. 
 
@@ -144,8 +144,8 @@ Be consistent throughout a document. Do not mix British and US English within a 
 
 ### 1.3 Name Choices
 
-Names of variables, functions, types, files and directories must be meaningful and descriptive.  
-Abbreviations may be used if it is commonly recognised.
+Names of variables, functions, types, files, and directories must be meaningful and descriptive.  
+Abbreviations may be used if it is commonly recognized.
 Longer names are preferred above short unclear names.
 
 
@@ -192,16 +192,16 @@ user_profile_information
 
 ##### 1.5.1.1 Doxygen Block comments
 
-Doxygen comment blocks must start with /*! and end with */. Every line in between must start with a left aligned *. Doxygen commands and text must be indented with one tab space. Tab align the arguments that follow the Doxygen commands. You may also start a new paragraph (blank line) starting with * to add a detailed description, alternatively use the @details command. Also leave blank lines for paragraph breaks. The first line must be a brief description starting with @brief.
+Doxygen comment blocks must start with /*! and end with */. Every line in-between must start with a left-aligned *. Doxygen commands and text must be indented with one tab space. Tab aligns the arguments that follow the Doxygen commands. You may also start a new paragraph (blank line) starting with * to add a detailed description, alternatively use the @details command. Also, leave blank lines for paragraph breaks. The first line must be a brief description starting with @brief.
 
 ##### 1.5.1.2 Doxygen Single line comments
 
-Doxygen single line comments must start with a //! followed by a space.
+Doxygen single-line comments must start with a //! followed by a space.
 
 
 ##### 1.5.1.3 Doxygen inline comments
 
-Doxygen single line comments must start with a //! followed by a space.
+Doxygen single-line comments must start with a //! followed by a space.
 
 
 #### 1.5.2 File comments
@@ -227,14 +227,14 @@ Start each file with the path from the project's directory to the file using for
 
 ### 1.6 Structure
 
-Code or comments are not allowed to go off screen for a standard 1920x1080p monitor unless otherwise stated or it breaks convention.
+Code or comments are not allowed to go off-screen for a standard 1920x1080p monitor unless otherwise stated or it breaks convention.
 
 ## 2. Schema Standards:
 
 ### 2.1 Schema naming convention 
 Schema names follow the general naming convention and must be descriptive and meaningful.
 
-All schema’s should be contained in a single directory unless stated otherwise by another more recognised convention.
+All schemas should be contained in a single directory unless stated otherwise by another more recognized convention.
 
 ### 2.2 Record ID’s
 
