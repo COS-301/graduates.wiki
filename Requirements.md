@@ -391,7 +391,8 @@ Essentially the UI Kit will provide a set of files that contain critical UI comp
     * Project Manager: Rayden Burger
     * Featured Group: Ruby
     * Description:
-        * The main goal of this graduate system is to provide a decentralized place for students to post their Computer Science achievements, awards and projects. All of this being verified via the blockchain. To keep this site user friendly and modern a social element will be implemented into the site. Some examples will be blogs of student successes, Tips for new students and recommendations of the broad spectrum of Computer Science. Through a modern "Twitter like" approach, this feature shall be implemented into version 1.0 of the 2022 program.
+        * we will implement a feature that allows students to post videos or images to share with their fellow students. As the concept of “stories” is not an original one, successful existing implementations have been researched. YouTube Shorts, Instagram Stories and TikToks all function in the same way at their cores. Thus, the functionalities that make each of these platforms successful have been considered. There are multiple basic things that each of these platforms have in common. This includes an intuitive and simple interface, short attention-grabbing videos or images as well as navigation between content of different creators or different types of content. Thus, we will ensure that the above mentioned will apply to our implementation so that it is pleasant to use.
+
 
     * Functional requirements:
         * FR1: A story can be uploaded as a video or an image.
