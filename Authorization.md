@@ -78,7 +78,15 @@ authorized.
 > ### Use case diagrams   
 
 ## 3. Non-functional requirements
-## Designs
+## Designs  
+[Designs.pdf](https://github.com/COS-301/graduates/files/8342670/Designs.pdf)
+
+* Designs for 403 page.
+* Access Denied prompt and pop-up.
+
+**UI Designs**  
+https://xd.adobe.com/view/23ca7da0-ce94-404b-983d-2fd6c86487ff-7699/
+
 
 ## UI
    ### Mocks
