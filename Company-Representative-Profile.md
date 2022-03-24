@@ -1,4 +1,4 @@
-# **_This wiki document was compiled by Isheanesu Joseph Dzingirai and Rachel Hamilton using information from all other team members._**
+### **_This wiki document was compiled by Isheanesu Joseph Dzingirai and Rachel Hamilton using information from all other team members._**
 
 # **Introduction**
   The profile page for the representative of a company. Company Representatives will be able to sign up and sign into their account and have access to 
