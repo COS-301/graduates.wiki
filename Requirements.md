@@ -251,9 +251,6 @@ Essentially the UI Kit will provide a set of files that contain critical UI comp
               * Clickable
               * Display a list of options
               * The items on the list once clicked should lead to either new webpages or an event.
-        * Theme (Template page)
-            * Functional requirement(s)
-              * Ensure consistency across every webpage on the Graduate Portal
         * Cards
             * Functional requirement(s))
               * Display a descriptive image related to its purpose
