@@ -36,7 +36,7 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 ### Mr Kearon Foba u13312694 - Testing
 * Discussed the format and division of testing implementation for developers and testers (Meeting - 14/03/2022)
 * Deliberated with other testers and discussed the standard specification for testing and test result documentation (Meeting - 21/03/2022)
-* * Agreed upon standard presentation of documentation
+ * Agreed upon standard presentation of documentation
 Planned activities:
 Explain process of and direct developer in unit testing implementation
 Create test documentation
