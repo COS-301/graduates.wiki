@@ -34,15 +34,15 @@ Description:         Commit Title if passed and Error explanation if failed (sho
 
 ## 6. Procedures for tests:
 6.1. **Pass:**
-    - Log the test with the given [format](https://github.com/COS-301/graduates/wiki/Testing#5-protocol-for-logging-tests).
-    - Move the segment to the next phase if applicable.
+- Log the test with the given [format](https://github.com/COS-301/graduates/wiki/Testing#5-protocol-for-logging-tests).
+- Move the segment to the next phase if applicable.
 
 6.2. **Fail:**
-    - Log the test with the given [format](https://github.com/COS-301/graduates/wiki/Testing#5-protocol-for-logging-tests).
-    - Open a GitHub Issue with the same format and titled “Failed Test:<Pull Request Title>”.
-    - Notify the involved developer(s).
-    - Await valid and passed test results then close the GitHub Issue (only allowed by testers).
-    - Follow “Pass” step
+- Log the test with the given [format](https://github.com/COS-301/graduates/wiki/Testing#5-protocol-for-logging-tests).
+- Open a GitHub Issue with the same format and titled “Failed Test:<Pull Request Title>”.
+- Notify the involved developer(s).
+- Await valid and passed test results then close the GitHub Issue (only allowed by testers).
+- Follow “Pass” step
 
 ## 7. Overview of testing:
 #### 7.1. **Unit Testing:**
