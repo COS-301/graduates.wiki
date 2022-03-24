@@ -44,11 +44,35 @@
 > > * was responsible for the management of all the roles in the Ada team. [Project board](https://github.com/COS-301/graduates/projects/3)
 > > * Helped 
 
-> ## 2. Ms Rachel hamilton [Business Analyst] - u20453478:
+> ## 2. Ms Rachel Hamilton [Business Analyst] - u20453478:
 > ## 3. Mr Sean Nkosi [Designer] - u19107383:
 > ## 4. Mr Ryan Broemer [User Interface Engineer] - u20519517:
-> > ### Tasks: As the UI Engineer of the company representative profile, I was tasked with created a representative page filled with mock data.
+> > ### Tasks: As the UI Engineer of the company representative profile, I was tasked with creating a representative page filled with mock data.
 > > ### Contributions:
+> > > Created a simple clickable website to showcase to the project managers. This includes the layout and design of the website in a representable format.
+
+> > > > ### Navigation Bar
+> > > > Angular logo is used as a placeholder until official UP Graduates Logo is finalinised.
+ 
+> > > > ![image](https://user-images.githubusercontent.com/100704268/160005478-dcb5e5b0-6b53-41fe-9e0f-0b914db42d88.png)
+
+> > > > ### Navigation Bar Drop Down Menu
+> > > > Clickable drop down menu for more options
+
+> > > > ![image](https://user-images.githubusercontent.com/100704268/160006307-b1245c0c-6634-4cb0-bf89-861bd32fe877.png)
+
+> > > > ### User End Bar With Profile Picture
+> > > > User end bar with profile picture, logout button, and a drop-down menu for users to edit their profile or go to their company’s profile. 
+
+> > > > ![image](https://user-images.githubusercontent.com/100704268/160006976-3a1174e1-ab63-436c-b008-e7e7655d51ed.png) 
+
+> > > > ![image](https://user-images.githubusercontent.com/100704268/160007019-181ceb56-0d7c-427a-be18-da63919fde07.png)
+
+> > > > ### Welcome Poster
+> > > > A welcome poster with the representative’s picture. 
+
+> > > > <img src="https://user-images.githubusercontent.com/100704268/160008581-9cd0e4f3-8bcd-4f4a-9500-9d0b2651870f.png" height="400px" width="550px">
+
 
 > > ### Meetings:
 > > > Had a few meetings with my Project Manager. Short and concise, usually to fix a bug, workspace and edit the company representative page.
