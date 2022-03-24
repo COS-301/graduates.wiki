@@ -49,14 +49,13 @@
 > ## 4. Mr Ryan Broemer [User Interface Engineer] - u20519517:
 > ## 5. Miss Siphesihle Vezi [API Engineer] - u19078286:
 > > ### Tasks:
-
+> > > Responsible for building a Mock API that connects the user interface and database for the company representative. 
 > > ### Contributions:
 > > > Created the bases for our company representative profile API, specifically getting and and creating a profile then Mock the data. the following is an example of the a query to our API:
 > > > > ![demo](https://user-images.githubusercontent.com/93042354/159986970-c5a72291-502b-4c4b-b601-527409d24033.jpeg)
 > > ### Meetings:
 > > > * 15 March 2022: Ice breaker and Choosing a team leader
 > > > * 21 March 2022: Discussed the structure of our libraries and how to create them.
-
 
 > ## 6. Mr Agape Mamphasa [Backend/Services Engineer] - u18105883:
 > > ### Tasks:
