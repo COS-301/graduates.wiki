@@ -71,12 +71,12 @@ Install NodeJS on your device from https://nodejs.org/en/download/
 Install VSCode on your device from https://code.visualstudio.com/download
 
 (win10) Open CMD and running the following commands to make sure that everything is installed correctly, you should get a version number after you run the command:
-* node --version
-* npm --version
+* `node --version`
+* `npm --version`
 
 Open VSCode and Install the following extensions:
-* JavaScript (ES6) by charalampos karypidis
-* Code Runner by Jun Han
+* `JavaScript (ES6) by charalampos karypidis`
+* `Code Runner by Jun Han`
 
 Restart your computer and now you should be ready to run JavaScript programs.
 The following Youtube video was used as reference, if you struggle refer to this link : https://www.youtube.com/watch?v=x_2sYpk75Ic&t=350s
@@ -109,5 +109,25 @@ The package.json file should look like this if all was done correctly.
   }
 }
 ```
+
+### 8.1.3 The fun part, Testing!
+
+Create a file called `sum.js` and in it write the following code:
+```
+function sum(a, b) {
+  return a + b;
+}
+module.exports = sum;
+```
+
+next create a file called `sum.test.js` and in it write the following code:
+```
+const sum = require('./sum');
+
+test('adds 1 + 2 to equal 3', () => {
+  expect(sum(1, 2)).toBe(3);
+});
+```
+
 
 
