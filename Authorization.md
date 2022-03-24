@@ -104,36 +104,40 @@ site should access these resources instantly. This is to say authorization shoul
 > **Working on Problem**
 > > Having a set schedule, knowing that every Monday and Friday we should actually have a meeting
 
-## 5. Business Analyst role completed by Miss KC(Kudakwashe) Chivunga u19068752
-* Worked hand in hand with the project manager and team, to d
+### Business Analyst role completed by Miss KC(Kudakwashe) Chivunga u19068752
 
-## 6. Designer role completed by Mr H(Hamza) Allimia u18219919 
+### Designer role completed by Mr H(Hamza) Allimia u18219919 
 
-## 7. UI Engineer role completed by Mr MG(Gift) Monwa u18196366
+### UI Engineer role completed by Mr MG(Gift) Monwa u18196366
+* Collaborated with the Designer for the designs and had multiple discussions on how would implement our pop ups and error messages
+* Did some research and video tutorials on building apps with Angular, tailwindcss and all the other related frameworks.
+* Did some mock code that helps put how we are going to implement the authorization feature into perspective.
+![Student Profile](https://user-images.githubusercontent.com/84226371/159981389-4a0dfc2a-60a3-41f1-b9af-b6603cf2f5d6.png)
+![PopUp](https://user-images.githubusercontent.com/84226371/159981446-ad6ae929-57e0-4a70-9333-24f2e4318cc0.png)
 
-## 8. API Engineer role completed by Miss KC(Kudakwashe) Chivunga u19068752
-> > Mocked API 
-![Screenshot from 2022-03-24 18-53-58](https://user-images.githubusercontent.com/62636817/159977653-6a4383f5-866e-4670-af0b-c895ec9f0dec.png)
-> > * Above is an attached screenshot on how the API can be called as well as what it would return in each scenario
-> > * Below is an attached document that explains the design of the API and how it will interact with the rest of the system.
-> > > *[C++ - Authorization API (1).pdf](https://github.com/COS-301/graduates/files/8344362/C%2B%2B.-.Authorization.API.1.pdf) 
-> > * Joined this aspect late due to a team member dropping the module last minute, Caught up through meetings and other API engineers 
-> > * Designed and created a mock API that would aid in connecting the back-end system with the user's interests.
-> > * Researched and used the technologies that were mentioned in the requirements tabs.
-> > * Collected feedback on how best I could implement the API to cater for all.
+* Used json-server to create a mock API that aided in the implementation of the mock code since I had to demonstrate how we will use HTTPClient to make calls to our API(in this case a mock API) and how we are going to use the response to check if a User has the necessary permissions to access a certain feature of our Graduates App. Below is A snippet of how most of our functions will be like when they check a user's permissions.
+![CodeSnippet](https://user-images.githubusercontent.com/84226371/159982842-fbed7f43-2a21-4464-a2bd-d7859b7169b8.png)
+* The JSON-Server and the mock
+![JSON SERVER](https://user-images.githubusercontent.com/84226371/159983038-315c0a44-2d9a-4aed-ba7f-83bae4993951.png)
+![JSON](https://user-images.githubusercontent.com/84226371/159983053-f5a5368b-939a-4813-ac60-3a30989f8ccd.png)
 
-> **What has to be done for Sprint 2**
-> > * Adjust the API as a whole if need be
-> > * Make sure the API is connected with entire system and is functional
-> > * Make sure technologies used are what is required.
+## What has to be done for Splint 2
+* Making sure that all the popups are designed implemented and ready to be integrated into our Graduates portal.
+* Brushing Up the UI interface and updating the mock code to work with our real API instead of the Mock.
+* Ensuring that our feature integrates well into the Graduates system
 
-> **Problems**
-> > * Not knowing how exactly this API should look like
+## Problems
+* Learning Angular has been a long journey since It has been a while since I past COS216 so I had to brush up my traditional web development skills first (HTML,CSS AND JS) before I could dive into this new Framework.
+* Setting up a local json-server to provide us with mock JSON response.
+* Installing tailwind(Still a problem) and all other components such as Angular Material and Angular CLI.
 
-> **Working on Problem**
-> > * Continue communicating with team members as to how best the API can be adjusted to meet the clients expectations. 
+## Working on Problem
+* I have since mastered the basics of Angular and installed all the necessary components and managed to make the mockup app.
+* Succesfully set up the  local API(JSON-SERVER)
 
-## 9. Service Engineer role completed by Mr KM(Khotso) Bore u19180642
+### API Engineer role completed by Miss KC(Kudakwashe) Chivunga u19068752
+
+### Service Engineer role completed by Mr KM(Khotso) Bore u19180642
 * Communicated and collaborated with other Service Engineers to establish the groundwork for the service layer
 * Worked together with API engineer to map commands, queries and handlers to the API
 * Researched CQRS pattern and how to implement it to be better prepared for working on the service layer
