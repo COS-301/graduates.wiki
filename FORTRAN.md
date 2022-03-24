@@ -18,3 +18,25 @@ Additionally the storage feature will be integrated into numerous other features
     *  Feature must contain a user-friendly interface to allow company profiles to download files from the database.
     *  Feature must contain a user-friendly interface to allow administrator profiles to moderate the database. This includes letting the admin upload 
        and delete student’s files when necessary.
+
+## 3. Non-Functional Requirements
+### 3.1.1. Quality requirements
+- Security - The files uploaded must be stored securely in a database outside the reach of users who are not authorized to view such information.
+- Error Handling - Feature shall provide simple and understandable feedback when a user makes an error. Such as a pop-up message when the user tries to upload an invalid file type.
+- Usability - Feature must upload/download the required files within a reasonable time frame, assuming that the user has a decent internet speed.
+- Reliability:
+* Feature shall have near perfect reliability when performing tasks with the database, assuming the user has a stable internet connection.
+* The database must be operating and available +90% of the time, a dysfunctional database will not make the student portal very usable.
+Team Members & Roles (Sprint 1)
+
+## 4.Team Members & Roles (Sprint 1)
+- Project Manager - Zoe May Liebenberg
+- Business Analyst - Christian Kenan Devraj
+- Designer - GO Olumayowa Shoderu
+- UI Engineer - GO Olumayowa Shoderu
+- API Engineers - Muziwandile Ndlovu
+- Backend/Service Engineers - Omolemo Mashigo
+- Data Engineers - Larisa Botha
+- Testers - Simphiwe Ndlovu
+- Developer Operations - Lindinkosi Kunene
+
