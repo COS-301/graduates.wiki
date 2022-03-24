@@ -73,9 +73,11 @@ Install VSCode on your device from https://code.visualstudio.com/download
 (win10) Open CMD and running the following commands to make sure that everything is installed correctly, you should get a version number after you run the command:
 * node --version
 * npm --version
+
 Open VSCode and Install the following extensions:
 * JavaScript (ES6) by charalampos karypidis
 * Code Runner by Jun Han
+
 Restart your computer and now you should be ready to run JavaScript programs.
 The following Youtube video was used as reference, if you struggle refer to this link : https://www.youtube.com/watch?v=x_2sYpk75Ic&t=350s
 
