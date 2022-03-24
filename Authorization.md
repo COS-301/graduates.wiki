@@ -137,3 +137,5 @@ site should access these resources instantly. This is to say authorization shoul
 > > * Fixing the errors that the team may cause that will break the pipe line.
 
 ### Tester role completed by Miss PV(Phumudzo) Ndou - u19050993
+
+### Service Engineer completed by Mr KM(Khotso) Bore - u19180642
