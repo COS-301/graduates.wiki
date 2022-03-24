@@ -92,5 +92,82 @@ The other feature teams can apply the components in the UI Kit as they see fit a
    branch once released. Once each team updates their branch after the release of the UI kit, they will have to access the library and be 
    able to use it as needed. Access is achieved by simply including the file.
 
+# Components/services 
+### Component of the feature produced/done by:
+
+* Project manager: Mr Dhashin Reddy (u18169253)
+  * Tasks completed during sprint 1:
+    * Ensured that there was good communication between the group members.
+    * Put together a plan to proceed with our feature considering the project playbook and made sure it was followed.
+    * Planned and coordinated group meetings.
+    * Communicated and planned with other project managers and business analysts to put together our initial feature list.
+    * Ensured that each team member knew what they had to do by when.
+    * Managed the group and the group tasks.
+
+* Business Analyst: Ms Maryam Mohamad Al Mahdi (u19009977)
+   * Tasks completed during sprint 1:
+     * Produced a list of possible features during the beginning of the project and discussed it with my team.
+     * Did research and educated me and my team as to the purpose, requirements and constraints of our feature.
+     * Produced detailed documentation of the purpose, requirements and constraints of our feature (in the wiki under requirements).
+     * Stepped in once as PM during one of our group meetings on Blackboard Collaborate when our PM struggled to connect.
+     * Attended all team meetings on Blackboard Collaborate.
+     * Came up with a solution as to how the UI kit should be managed (requests to update or add features through Google forms). 
+
+* Design and UI: Mr Matthew Marsden (u18080368)
+  * Tasks completed during sprint 1:
+    * I have designed a first draft in Adobe XD.
+    * Created a finalized version of the first draft called final version 1.0
+    * Reviewed the first draft with the other designs
+    * Completed the base design called final version 2.0 from designer meeting feedback
+    * Revised the UI Kit and updated it to Version 3.0 from UI Kit requests.
+    * I have updated the wiki with each of this revisions and progress.
+    * Completed UI Kit version 4.0 with mobile components. 
+
+* API: Ms Unaizah Mahomed (u20426799)
+  * Tasks completed during sprint 1:
+    * Done research on Storybooks for Angular components.
+    * Contributed to compiling documentation on the Storybook.
+    * Attended SQL group meetings
+    * Researched how to use angular for UI components.
+    * Began creating the UI components with Angular.
+
+* Backend-Service: Mr Emmanuel Khoza (u17088799)
+  * Tasks completed during sprint 1:
+    * Did research on Storybook and Nx
+    * Compiling Storybook documentation
+    * Building UI components through storybook and angular
+    * Attended meetings and gave feedback where I could
+
+* Data: Mr Markus van Tubbergh (u20453222)
+  * Tasks completed during sprint 1:
+    * Attended all team meetings on Blackboard Collaborate
+    * Learnt Angular as well as the Material framework in order to contribute to the Storybook
+    * Pivoted from Data Engineer role to help with UI engineering
+    * Contributed to the Storybook document - the purpose and mission statement thereof
+    * Took minutes for the team meetings (as uploaded on Blackboard)
+    * Was present and contributed in team meetings for Data Engineers on Discord
+    * Presented an overview on GitHub of what the requirements for the UI Kit are and should be
+
+* Testing: Ms Jade Peche (u20438151)
+  * Tasks completed during sprint 1:
+    * Attended all SQL team meetings on collaborate
+    * Learnt about Jest for testing Angular Components and Git Actions
+    * Complied a test plan document for unit tests specific to the UI Kit Feature
+    * Compiled a test log document for tests specific to the UI Kit feature
+     * Collaborated with the other testers (on discord) from the other feature groups to formulate an overall testing plan for the project 
+       including unit tests, integration tests, end-to-end testing and usability testing
+
+* Dev-Ops: Mr Keelan Cross (u19151952)
+  * Tasks completed during sprint 1:
+    * Read Angular, Nx, Storybook, and other Documentation
+    * Attended group meetings, discussed my role with the team, as well as our feature and how we would approach it.
+    * Communicated with other Dev Ops in a meeting, meeting was recorded and minutes were taken.
+    * Actively partook in several GitHub discussions regarding UI Kit as a feature, the System Requirements specification, the differences 
+      between the responsibilities of the CI/CD team and Dev Ops in general, clarified the goals we Dev Ops were required to have met by the 
+      end of Sprint 1.
+    * Communicated with the team regarding shared responsibilities of maintaining and creating the UI kit across roles.
+    * Assisted other Dev Ops members when the pipeline broke on 2022/03/23 and learned how to use the GitHub Actions set up by the CI/CD 
+      team.
+
 
 
