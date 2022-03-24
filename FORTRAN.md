@@ -88,7 +88,7 @@ Items Completed:
 
 #### Backend/Service Engineer - Omolemo Mashigo
 ##### u19044233
-As the Backend/Service Engineer, my respo
+As the Backend/Service Engineer, my responsibilities in the first sprint were to create the service layer. I had to create command and query files using the NestJS framework. These commands will ensure that our feature will  enable users to add and delete specific files such as their academic records, CVs and other necessary files. Other commands will enable users to delete the files. The query commands I created are to actually get the user’s academic records and files and store them on the database, together with their credentials such as IDs, email addresses,  username and passwords.
 
 #### Data Engineer - Larisa Botha
 #### u20522623
@@ -114,7 +114,7 @@ My responsibilities as the person in charge of the developer operations for the 
 - Fixing any issues caused by a PR made by a team member and helping the other dev ops with pipeline breaks for their teams. We were also tasked with consulting the CI/CD team before making any reverts in the develop branch.
 - As a dev op most of our work (pertaining to maintaining the pipeline) started this week and will continue into the second sprint. And as such I will be continuing with this role into the second sprint to ensure smooth operations from our side.
 
-## 5. Meetings
+## 6. Meetings
 
 | Date | Meeting Duration | General Meeting Agenda |
 | --- | --- | --- |
@@ -129,8 +129,12 @@ My responsibilities as the person in charge of the developer operations for the 
 | 15/03/2022 | 40 minutes | Project boards |
 | 22/03/2022 | 27minutes | Preparation for end of Sprint 1 |
 
+## 7. Acceptance Criteria
 
-
+The storage feature provides a backbone for the entire Mini-Project as a core functional requirement is data upload/retrieval by the respective users. With this fact in mind, we have set significant acceptance criteria before the release of this feature:
+- Data upload/retrieval must have a near perfect success rate, when users use our feature there must be minimal errors when interacting with the database through the API. Any errors in the regard must be caught and the user must be notified of the issue immediately.
+- The database must be very secure, this feature will not be suitable for release if infiltrators can damage/steal valuable information that our users have stored.
+- The UI must be aesthetically pleasing and completely functional, a UI with even a few faults will make the user-experience inadequate. This in turn will damage our entire system's reputation among other repercussions.
 
 
 
