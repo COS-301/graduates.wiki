@@ -117,7 +117,6 @@ The Mobile/PWA Designer's responsibility is to ensure mobile-friendliness/respon
 
 
 ## 3. Login 
-The register page will allow users to register for access to the graduates portal.
 
 ### Overview:
 The login page allows users to log into their existing accounts (created when registering). Users login using their email and password.
@@ -126,9 +125,10 @@ The login page allows users to log into their existing accounts (created when re
 **Wireframes:**
 ![Login Page Wireframe](https://user-images.githubusercontent.com/49924445/158631990-8b4d8d2d-a4b8-40b0-abe1-dab45f97b96e.png)
 
+
 **Mockups:**
 ![Login Page](https://user-images.githubusercontent.com/49924445/159187851-46f1e73d-55b9-44c4-8163-54ec3d2fc748.png)
-
+![Mobile_Login](https://user-images.githubusercontent.com/49924445/159868664-19fd3ee8-6092-46b5-b383-a9ba88a918f6.png)
 
 **contributor:** 
 
@@ -142,9 +142,10 @@ The register page allows users to register for access to the graduates portal, t
 **Wireframes:**
 ![Register Page Wireframe](https://user-images.githubusercontent.com/49924445/158633078-3fdba883-ca11-41ca-8f5e-09e1fc8db9ab.png)
 
+
 **Mockups:**
 ![Register Page](https://user-images.githubusercontent.com/49924445/159187845-fa54aa25-b4eb-4c72-915e-bf3e55af8cb4.png)
-
+![Mobile_Register](https://user-images.githubusercontent.com/49924445/159868868-0b99c6f4-74cd-4792-8ab8-2bc7ed8cf966.png)
 
 **contributor:**
 
