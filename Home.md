@@ -19,6 +19,7 @@ Specifications:
 * [Architecture](https://github.com/COS-301/graduates/wiki/Architecture)
 * [Authentication](https://github.com/COS-301/graduates/wiki/Authentication)
 * [Company Representative Profile](https://github.com/COS-301/graduates/wiki/Company-Representative-Profile)
+* [Integration with the University](https://github.com/COS-301/graduates/wiki/Integration-with-the-University)
 
 
 Manuals:
