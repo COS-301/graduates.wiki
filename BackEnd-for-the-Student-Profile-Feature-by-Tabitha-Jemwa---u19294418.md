@@ -8,8 +8,8 @@ where all the relevant business logic will live.
 
 ##  The Service Layer 
 
-The service layer will follow the CQRS pattern. In the CQRS pattern the Com-
-mand Handlers and Event Handlers will need to access data from the database
+The service layer will follow the CQRS pattern. In the CQRS pattern the Command Handlers 
+and Event Handlers will need to access data from the database
 but cannot do so directly therefore the repository layer is the interface between
 services and the database. Only the repositories will communicate with the
 database and then pass that data in a standardised format to the service that
