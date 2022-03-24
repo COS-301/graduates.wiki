@@ -81,5 +81,14 @@ Open VSCode and Install the following extensions:
 Restart your computer and now you should be ready to run JavaScript programs.
 The following Youtube video was used as reference, if you struggle refer to this link : https://www.youtube.com/watch?v=x_2sYpk75Ic&t=350s
 
+### 8.1.2 Downloading and setting up Jest
+
+While in VSCode, open a folder and a new terminal
+In the terminal, write: `npm init -y`
+This will create a `package.json` file and serve as the starting point.
+Next in the terminal, write: `npm i --save-dev jest`
+This will now download and install jest.
+After this has downloaded, go to the package.json file and change the “test” variable to “Jest” 
+The package.json file should look like this if all was done correctly.
 
 
