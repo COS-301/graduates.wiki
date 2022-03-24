@@ -48,6 +48,15 @@
 > > ### Task:
 > > > 
 > ## 3. Mr Sean Nkosi [Designer] - u19107383:
+> > ### Task:
+> > > responsible for the design (wireframes and mockups of the user interface) of the company representative profile for the UI Engineer to use as a guideline to build the UI.
+> > ### Contributions:
+Wireframes for the User Interface
+> > ### Meeting(s):
+> > > * 11 March 2022 (09:30 - 10:05)
+> > > * 14 March 2022 (13:30 - 14:02)
+> > > * 16 March 2022 (11:30 - 12:32)
+
 > ## 4. Mr Ryan Broemer [User Interface Engineer] - u20519517:
 > > ### Tasks: As the UI Engineer of the company representative profile, I was tasked with creating a representative page filled with mock data.
 > > ### Contributions:
@@ -128,7 +137,6 @@
 > > > > > > * Contact: representative’s contact information (telephone number)
 > > > > > > * Company: name of the company the representative is associated with
 > > > > > > * Company_location:  were the company the representative works for is located
-
 > > > > 2. Rep_Media:
 > > > > > * This table is to store all the media the representative would make available for their profile.
 > > > > > > - Rep_id: Maps to the id of the representative in the Company_Reps table
@@ -142,17 +150,14 @@
 > > > > > > * Name: The name of the student that has been scouted
 > > > > > > * Contact: The students contact information
 > > > > > > * Institution: The institution that the student has completed his/her studies at
-
 > > > > 2. Rep_Accounts:
 > > > > > * This was added to show that every representative would have their own account information.
 > > > > > > * Rep_id: Maps to the specific representative in the Company_Reps table
 > > > > > > * Username: The representative’s username
 > > > > > > * Password: The representatives password
-
 > > > * **Revised Schema:**
 > > > > This is the revised schema created after meeting with the other data-engineers to decide on how the layout would be and if it suites our individual features. In this revised schema the company_reps table was merged with the users table as all the students and representatives can all just be considered users of the system. Rep_Media was replaced by tables user_profile, and user_social_media. User_scouted was left in as it is unique to our feature and the rep_accounts table was merged with user.
 > > > > ![image](https://user-images.githubusercontent.com/93042354/159981933-0cfb8065-afaa-4ac6-9f47-da2f4473c539.png)
-
 > > ### Meeting(s):
 > > > * 11 March 2022 (09:30 - 10:05)
 > > > * 14 March 2022 (13:30 - 14:02)
