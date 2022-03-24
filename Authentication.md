@@ -47,5 +47,8 @@ For sprint 2 I’ll be reviewing the tests being run and ensure that code is of 
 
 ### Tshegofatsho Motlatle - u17066736
 Developer Operations
-Research and planning for github actions scripts
+I had a meeting with the CI/CD team and did Research and planning for the github actions scripts that would be used to test all code before any pull request would be made to the repository.
+Managing and reviewing pull requests on github to ensure that the pipeline remains intact while continuing to push code the the repository.
+A meeting with other developer operations to establish operational protocol for pull requests and breakage of the pipeline.
+
 
