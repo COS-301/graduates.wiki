@@ -92,7 +92,8 @@ This will now download and install jest.
 
 After this has downloaded, go to the `package.json` file and change the “test” variable to “Jest” 
 The package.json file should look like this if all was done correctly.
-`{
+```
+{
   "name": "jest",
   "version": "1.0.0",
   "description": "",
@@ -106,6 +107,7 @@ The package.json file should look like this if all was done correctly.
   "devDependencies": {
     "jest": "^27.5.1"
   }
-}`
+}
+```
 
 
