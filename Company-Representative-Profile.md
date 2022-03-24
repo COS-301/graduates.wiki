@@ -119,7 +119,18 @@
 > > > > ![image](https://user-images.githubusercontent.com/93042354/159981933-0cfb8065-afaa-4ac6-9f47-da2f4473c539.png)
 
 > ## 8. Mr Lehlohonolo Sehako [Tester] - u20557622:
+> > ### Tasks:
+> > > As a tester for the company representative profile, the task was to develop tests (e.g. integration, unit, system) to ensure that no issues/ errors are present in our feature and to improve the overall quality of the representative page.
+> > ### Contributions:
+> > > *  Designed an initial testing plan for the company representative profile, which also served as a foundation for the standardized format for testers. This was done to help developers to write and run tests.
+> > > * Organized a meeting with testers for further clarification on the test documentation layout as well as workflow. 
+> > > * Proposed testing and feedback tools to the project owners for approval and relayed the proposed tools to other testers for further approval.
+> > > * More research was done than coding in the first sprint as this was required from the testers by the project owners.
+> ### Meeting(s):
+> > * 14 march 2022: Proposing standardization, documentation, and type of tests to be carried out as well as tools and texting extensions to be used by testers and developers.
+> > * 21 March 2022: Finalizing the type of tests, how to document the case in which a test pass/fails. What tools to use for writing and running tests, the workflow of testers and most importantly, who writes that test.
 
+ 
 # **Acceptance Criteria**
 > Note: All acceptance criteria listed should be enforced at the end of the second sprint.
 > 1. All information that the company representative gives our feature must be in the database and displayed on the user interface without hiccups.
