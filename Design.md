@@ -399,9 +399,10 @@ Tariq Carrim
 ### Documentation:
     **Wireframes**
 This is the page the user will see on the user's first attempt to upload a file, it shows the list of files that needs to be uploaded
-![image](https://user-images.githubusercontent.com/85843032/159142221-6bfef26b-6e9c-42ec-8bde-64add14c18eb.png)
+![image](https://user-images.githubusercontent.com/85843032/159894782-4018e6a4-0d2b-4d82-b243-4080282a56e2.png)
 
 Mobile view
+
 ![image](https://user-images.githubusercontent.com/85843032/159699579-afeda117-9831-41f7-918a-3bd2d0e93dbc.png)
 
 
@@ -409,6 +410,7 @@ Clicking on any of the list of options in the picture above will lead the user t
 ![image](https://user-images.githubusercontent.com/85843032/159142212-31d12468-dda3-49a9-8d8f-c3a054d551b1.png)
 
 Mobile view
+
 ![image](https://user-images.githubusercontent.com/85843032/159699663-d5b92071-104a-4417-a3eb-d6dda1a1fd79.png)
 
 
@@ -418,6 +420,7 @@ Clicking on the choose file button will allow the user to select the file, if th
 ![image](https://user-images.githubusercontent.com/85843032/159142207-21c044d9-b48f-40dc-aca7-9fb3bf3f1822.png)
 
 Mobile view
+
 ![image](https://user-images.githubusercontent.com/85843032/159699724-3dd68cad-52a3-4c6e-809d-adf1824c0fc7.png)
 
 
@@ -427,6 +430,7 @@ or
 ![image](https://user-images.githubusercontent.com/85843032/159142201-79a52ac3-62f7-4cdf-8cf7-17670126ec28.png)
 
 Mobile view
+
 ![image](https://user-images.githubusercontent.com/85843032/159699765-29300258-35fc-4360-8a85-026718d7156d.png)
 
 
@@ -434,6 +438,7 @@ Clicking on the upload button will show the file is being uploaded as shown belo
 ![image](https://user-images.githubusercontent.com/85843032/159142192-00b9dbeb-d654-4253-8a2c-d37c69e6f5b8.png)
 
 Mobile view
+
 ![image](https://user-images.githubusercontent.com/85843032/159699812-ad819fd9-14c5-4be1-8e76-deef48a048a5.png)
 
 
@@ -441,11 +446,12 @@ Once the file is done uploading, a status message will be given to show that the
 ![image](https://user-images.githubusercontent.com/85843032/159142186-d9f76811-e48b-43ed-86c1-c90bbe032667.png)
 
 Mobile view
+
 ![image](https://user-images.githubusercontent.com/85843032/159699859-22b99ded-ea72-477f-8755-4aa4e26f3090.png)
 
 
 The user will be redirected to this page upon completion of the whole process as shown below 
-![image](https://user-images.githubusercontent.com/85843032/159142177-9bc924f6-5bd1-4465-92c1-31b0376946f5.png)
+![image](https://user-images.githubusercontent.com/85843032/159894671-d9137c69-70eb-4484-aade-b2a2c1e24c3b.png)
 
 On the mobile version though, there won't be the delete button, upload button, download button and file extension, it will just contain a list of files
 
@@ -462,42 +468,49 @@ Here is the link to the [Wireframes](https://www.figma.com/file/zs2o9pIHvW0vjsaf
 
     **Mockups**
 Here are the Mockups
-![image](https://user-images.githubusercontent.com/85843032/159142419-f126a9e9-7237-444f-a6da-6153a9adaa40.png)
+![image](https://user-images.githubusercontent.com/85843032/159894369-5f0830f3-2390-4cc4-83e6-84b60f10bb0c.png)
 
 Mobile View
+
 ![image](https://user-images.githubusercontent.com/85843032/159700088-b271c4bc-d10f-480c-aa2a-582dddbb07a4.png)
 
 ![image](https://user-images.githubusercontent.com/85843032/159142274-75fe71e8-af42-4608-900c-f37e97187b28.png)
 
 Mobile view
+
 ![image](https://user-images.githubusercontent.com/85843032/159700144-2ebd60a1-46c8-44eb-b2a5-6a997659599f.png)
 
 ![image](https://user-images.githubusercontent.com/85843032/159142275-4e247dc0-6a90-43ea-aed4-3365acc0d3d6.png)
 
 Mobile view
+
 ![image](https://user-images.githubusercontent.com/85843032/159700275-db27aaf6-8355-4c39-bb52-97a6b1796e6c.png)
 
 ![image](https://user-images.githubusercontent.com/85843032/159142279-5439a5c5-d1d6-4219-ae57-ab30c6156611.png)
 
 Mobile view
+
 ![image](https://user-images.githubusercontent.com/85843032/159700361-660805e8-107f-48cf-b659-c0702ef9f9c6.png)
 
 ![image](https://user-images.githubusercontent.com/85843032/159142281-2111c2cb-9d37-442e-b771-60ff1986b7a6.png)
 
 Mobile view
+
 ![image](https://user-images.githubusercontent.com/85843032/159700400-9007e837-d58d-4974-a6e2-a775fa57cf7a.png)
 
 ![image](https://user-images.githubusercontent.com/85843032/159142284-0f3b8b91-b6a2-4e49-a9f3-ba21217270a0.png)
 
 Mobile view
+
 ![image](https://user-images.githubusercontent.com/85843032/159700430-fbc15d38-5b0f-4f7a-9c0a-57d673c7427c.png)
 
-![image](https://user-images.githubusercontent.com/85843032/159142288-d0f6ca01-6b66-4ce1-b908-e9dbb771a0df.png)
+![image](https://user-images.githubusercontent.com/85843032/159894201-025671e8-9956-41c9-8995-51441fd3a317.png)
 
 Mobile view
+
 ![image](https://user-images.githubusercontent.com/85843032/159700476-c222660d-3bbe-4218-be1d-1955e8834702.png)
 
-Mobile view of link from clicking on any of the options in the picture above
+Mobile view of link from clicking on any of the files in the picture above
 ![image](https://user-images.githubusercontent.com/85843032/159700560-3c03a8ad-b46d-484c-a36a-43d23e296704.png)
 
 
