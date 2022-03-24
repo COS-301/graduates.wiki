@@ -36,3 +36,11 @@
 > 5. The API must be built using GraphQl.
 > 6. The Data Engineer of Ada must use Prisma, NestJS and Postgre to complete this feature.
 > 7. Services Engineer of Ada must use NestJS and CQRS to complete this project.
+
+# Acceptance Criteria
+> Note: All acceptance criteria listed should be enforced at the end of the second sprint.
+> 1. All information that the company representative gives our feature must be in the database and displayed on the user interface without hiccups.
+> > * E.g. contact info, company name, and profile picture
+> 2. Company Representative must be able to edit information / profile picture (either have a picture / no picture)
+> > * delete his/her profile
+> > * update information such as contact details
