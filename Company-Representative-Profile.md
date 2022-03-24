@@ -16,4 +16,4 @@
 > > * general information on the company representative
 > 4. The profile must include a private interface that only the company representatives can see which stores their prospective graduates they have scouted.
 > 5. The company representative must have the ability to contact graduates they have scouted.
-> 6.The profile must be graduate oriented, thus showing information related to the student.
+> 6. The profile must be graduate oriented, thus showing information related to the student.
