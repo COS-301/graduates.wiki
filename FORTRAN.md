@@ -114,6 +114,46 @@ My responsibilities as the person in charge of the developer operations for the 
 - Fixing any issues caused by a PR made by a team member and helping the other dev ops with pipeline breaks for their teams. We were also tasked with consulting the CI/CD team before making any reverts in the develop branch.
 - As a dev op most of our work (pertaining to maintaining the pipeline) started this week and will continue into the second sprint. And as such I will be continuing with this role into the second sprint to ensure smooth operations from our side.
 
+## 5. Meetings
+
+| Date| Meeting Duration| General Meeting Agenda|
+| --- | --- |
+| 27/02/2022 | 20 minutes | Introductions and allocating project manager |
+| 28/02/2022 | 55 minutes | Assigning roles |
+
+Date
+Meeting Duration
+General Meeting Agenda
+27/02/2022
+20 minutes
+Introductions and allocating project manager
+28/02/2022
+55 minutes
+Assigning roles
+02/03/2022
+54 minutes
+Project manager update and discussion of possible features
+08/03/2022
+23 minutes
+Top 4 features
+09/03/2022
+29 minutes
+Allocated feature discussion
+11/03/2022
+10 minutes
+Designing of the feature
+12/03/2022
+25 minutes
+Business analyst update and database discussion
+15/03/2022
+20 minutes
+Meeting with team Ruby
+15/03/2022
+40 minutes
+Project boards
+22/03/2022
+27 minutes
+Preparation for end of Sprint 1
 
 
 
