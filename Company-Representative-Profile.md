@@ -114,11 +114,11 @@
 > > > > > > * Username: The representative’s username
 > > > > > > * Password: The representatives password
 
-> ## 8. Mr Lehlohonolo Sehako [Tester] - u20557622:
-
 > > > * **Revised Schema:**
 > > > > This is the revised schema created after meeting with the other data-engineers to decide on how the layout would be and if it suites our individual features. In this revised schema the company_reps table was merged with the users table as all the students and representatives can all just be considered users of the system. Rep_Media was replaced by tables user_profile, and user_social_media. User_scouted was left in as it is unique to our feature and the rep_accounts table was merged with user.
 > > > > ![image](https://user-images.githubusercontent.com/93042354/159981933-0cfb8065-afaa-4ac6-9f47-da2f4473c539.png)
+
+> ## 8. Mr Lehlohonolo Sehako [Tester] - u20557622:
 
 # **Acceptance Criteria**
 > Note: All acceptance criteria listed should be enforced at the end of the second sprint.
