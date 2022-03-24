@@ -1,4 +1,4 @@
-# **_This wiki document was compiled by Isheanesu Joseph Dzingirai using information from all other team members._**
+# **_This wiki document was compiled by Isheanesu Joseph Dzingirai and Rachel Hamilton using information from all other team members._**
 
 # **Introduction**
   The profile page for the representative of a company. Company Representatives will be able to sign up and sign into their account and have access to 
@@ -48,6 +48,8 @@
 > ## 3. Mr Sean Nkosi [Designer] - u19107383:
 > ## 4. Mr Ryan Broemer [User Interface Engineer] - u20519517:
 > ## 5. Miss Siphesihle Vezi [API Engineer] - u19078286:
+
+
 > ## 6. Mr Agape Mamphasa [Backend/Services Engineer] - u18105883:
 > > ### Tasks:
 > > > As a services engineer for the company representative profile, was tasked with implementing the backend logic/functions going to be used by the API engineer to supply data (company representative data) to the front end to be displayed on a page. The main goal was talking to the database and providing the necessary Commands and queries to talk to the database.
@@ -55,13 +57,6 @@
 > > > * So far, a comprehensive documentation of the functionality required has been created. A mock ”User.module.ts” was created (locally, not on the main repo). This Module simply sends a request to the database. It returns all entries within the database which demonstrates it’s primary functionality. It is prone to change. 
 > > ### Meeting date(s):
 > > > *  2022/03/19 -  Main discussion was how would the services part will be implemented and what tools and structures should we use and follow. @Kyle-Smith19091 introduced himself as the lead architect of the services.
-
-
-
-
-
-
-
 
 > ## 7. Mr Sechaba Mache [Data Engineer] - u19367211: 
 > > ### Tasks:
