@@ -1,7 +1,7 @@
 # FORTRAN Documentation
 
 ## 1. Introduction
-The web application will need storage both locally and externally. Locally that would be the session storage and the latter would be server storage which will consist of a variety of the user’s uploaded files. This includes the user’s Academic Transcripts , CVs and profile photos.
+The web application will need storage both locally and externally. Locally that would be the session storage and the latter would be server storage which will consist of a variety of the user’s uploaded files. This includes the user’s Academic Transcripts, CVs and profile photos.
 
 A reliable database system will have to be implemented to ensure consistent data capturing and file storage.FORTRAN decided that Firebase will be the best storage solution due to its security and convenience . GraphQL will be the API  used to upload the user’s files. 
 
