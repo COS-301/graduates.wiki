@@ -1,1 +1,51 @@
 # Authentication Wiki
+
+## Functional Requirements
+### Registration:
+This entails that the portal has an Email verification to make sure that the email is a student email when registering and not a random person trying to access the portal. The emails must also be checked to see if they are valid email addresses in use and not ‘dummy’ emails. The passwords of users need to meet a certain criteria for the users safety such as the passwords being a minimum 8 characters in length and containing at least 1 special character. The password also needs to be hashed and salted so the user's login details are encrypted and can not easily be stolen.
+
+### Login:
+The login feature requires Email validation to ensure it is on the system for an existing user and that the email address is correct for a user. Passwords must also be checked to be correct and correspond if the email address is valid. A forgotten password system could potentially be in place in the case that the user forgets their password allowing them to recover it to login.
+
+### Session Identification/Tokens/AuthGuards:
+Session identification can be put in place to ensure that users are not taken advantage of such as a hacker using their session ID to use the portal for malicious purposes. We could potentially implement refresh tokens to stop this as the hacker would only have a certain amount of time before the token expires and a new one needs to be issued.
+
+## Components/Services
+### Reece Stephenson - u20431997 
+Project Manager, Designer
+Did design of the login/registration pages
+
+### Damian Vermeulen - u20538945
+Business Analyst
+	Created the Software Requirements Specification as the main document to better illustrate what team Delphi features with a better understanding of our thought process on the features.
+	Setup the Functional Requirements for the team on what our defined features are with another document being the Feature Suggestions when all teams were still presenting features forward for consideration, with the Feature Story to decide how we should get around authentication as a feature. I have also assisted the project manager with other documents and tasks when needed. 
+	In Sprint 2 I will be completing the Software Requirements Specification with some edits and additional information to ensure it has all the information necessary to inform a reader on how we implemented the feature as well as thoughts about the development. I will also complete any other tasks or documents that we need during Sprint 2.
+
+### Rebecca Pillay - u17016534
+UI Engineer
+Created structural component hierarchy diagrams for each page  
+Created placeholder Angular Palette and Angular Material Theme. 
+Researched NGXS and implementation with authentication UI. 
+
+### Mohammed Moola - u18197729
+API Engineer
+
+
+### Mxolisi Mkanzi -
+ Backend/Service Engineer
+
+### Leonardo Wessels - u17229457
+Data Engineer
+Did Authentication Repository function contract documentation. Created skeletons for the proposed functions. Researched alternatives as back-ups to our proposed redis implementation 
+
+### Johan Smit - u20502126
+Tester
+Created a proposed testing plan document to serve as a basis for the discussion in the Testers’ meeting. It outlines the phases that tests would be performed on code segments and provided additional information on the various testing that needed to be done.
+After discussing Logging Protocols with other testers, I compiled the following document and also added it to the wiki Architecture section. This document expands and adjusts the proposed plan above, to become a formal procedure for testers to follow in assuring code works and is of good quality.
+I assisted with research into various authentication techniques, how it can be     performed and what can be used to accomplish our tasks. I compiled a document to assist our authentication team and to base further research and work off of.
+For sprint 2 I’ll be reviewing the tests being run and ensure that code is of high quality and problem-free, according to the laid out testing plan. I’ll log the tests accordingly and provide overall quality assurance for our feature as well as the integration with other teams and eventually end-to-end testing.
+
+### Tshegofatsho Motlatle - u17066736
+Developer Operations
+Research and planning for github actions scripts
+
