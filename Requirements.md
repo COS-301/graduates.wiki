@@ -100,17 +100,32 @@ Welcome to the Requirements Wiki!
         * FR3 : The system will permit authenticated Admins
             ! to change details no other user(student’s, graduates and company’s) can change or delete. Such as:
 
+        * FR4 : The system should be able to inform users that they are not authorized to access certain pages/resources when they are not  authorized.
+        * FR5 :  The system will give users-Suspended the permission to edit their profiles and delete their profiles
+
+
     * Non-functional requirements:
 
-        * NFR1
-        * NFR2
-        * NFR3
+        * NFR1 -  Speed : Users who want to access certain resources on the site should access these resources instantly. This is to say authorization should take place instantly, or atleast the process should start instantly. This is to also say users can view/access any resources they are eligible for at any given day/time.
+
+        * NFR2 - Capacity: The system should be able to cater/ authorize more or less students each year as the number of students registered in the system may increase/decrease each year.
+
+        * NFR3 - Scalability: The resources which can be requested for can grow as new information sources are made available on the system.
+
     * User Roles
-        * User
-        * Student
-        * COMPANY
-        * ADMIN
-        * SUSPENDED
+        * User- General users of the system. This role is the general user of the system and will have limited permissions with the system.
+        * Student - These are the roles reserved for University of Pretoria Computer Sciences graduates and will have more permissions to view other users and companies.
+        * COMPANY - These users are the general companies that will search for employees and the STUDENT role will be able to search for employment at the listed companies. These companies will have to be thoroughly investigated as to not make it possible for malicious users to acquire the users of the systems information. These users will only have a very limited set of permissions before and during the vetting process.
+        * Representative - These as the representatives of the different companies that will have high level authorities with only the companies account as well as the users accounts under the company.
+        * ADMIN - The Admins will perform the vetting of the company role as well as perform the general administrative role in the system. The Admin role will be able to perform any task that requires permission except for creating new admins. The admin creation role will only be perform by the super admin account of University of Pretoria.
+        * SUSPENDED - This is a role reserved for either companies who have not been vetted yet or suspicious accounts as to make sure that those users will not be able to access any information they shouldn't have.
+ 
+     * Acceptance Criteria
+        *   All users eligible to access any information/resources on the sites at any given time should be authorized to do so.
+        *   All the different kinds of users permission rights can not be changed or swapped out with a different kind of user. This is to say user permissions are to stay constant
+        *   Users will receive an error notification page with error ‘403-denied access’ if they try to access or edit information they are not allowed to.
+        *    Buttons to request for authorization are to be put on the user interface. As long as there is a need to authorize the user.
+
 
 * Student Profiles (Domain: Students):
     * Project Manager: Adir Miller
