@@ -18,3 +18,69 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 * NFR1: The videos should have a maximum resolution / file size so that all videos can be loaded quickly.
 * NFR2: Navigation between Shorts, student profiles and tags should be intuitive.
 
+## Components
+### Mr Rayden Burger u20424622 - PM
+* Effectively managed the coordination and planning throughout the entire project.
+* Managed the communication with all members in the team, mediated altercations and disagreements throughout teammates and found compromises.
+* Communicated with other groups that related to the team’s feature.
+* Built multiple organisational and productivity streams to manage efficiency of the team.
+* Supported teammates throughout the timeline of the project.
+
+### Ms Klara Meyer u20428082 - BA
+* Researched the functionalities of successful existing implementations of “stories”.
+* Formulated the functional requirement, non-functional requirements, as well as the acceptance criteria of our feature.
+* Made a detailed document explaining how our feature should respond in all use cases.
+* Created the use case diagrams of our feature.
+* Discussed how the Wiki requirements should be done with the other the BA’s. (03/14/2022)
+
+### Mr Kearon Foba u13312694 - Testing
+* Discussed the format and division of testing implementation for developers and testers (Meeting - 14/03/2022)
+* Deliberated with other testers and discussed the standard specification for testing and test result documentation (Meeting - 21/03/2022)
+* * Agreed upon standard presentation of documentation
+Planned activities:
+Explain process of and direct developer in unit testing implementation
+Create test documentation
+Design RTM (Requirements Traceability Matrix) for feature
+Test Cases
+Test Execution Reports
+Ensure the feature testing protocols are aligned with project
+Ensure feature testing complies with project testing to streamline testing with CI/CD once CI/CD is implemented
+Ensure tests cover edge cases
+Perform e2e (end-to-end) tests once all sub-features are implemented
+Perform integration tests once related features are implemented
+Ensure feature complies with all tests and can function within the environment of the project.
+
+Mr Benjamin Osmers u16068344 API - Engineer
+•	Created shared library for API.
+o	Created the api/shared/services/prisma/data-access library in which a Prisma Service was implemented. This connects a Prisma Client to the database and can now be used by all teams.
+•	Created the library for our feature.
+o	Created an api/shorts/api/feature library in which the module and resolver for our feature was implemented. The resolver successfully injects a service which calls a mock api to fetch all user shorts in the database.
+o	Created an api/shorts/api/shared library in which an entity was created to represent a short.
+o	Created an api/shorts/service/feature library which contains a query, query handler, and shorts service. This injects the repository and queries the database to fetch all user shorts.
+o	Created an api/shorts/repository/data-access library which contains a repository which is used to communicate with the database.
+•	Committed all changes, made pull requests, which were successfully merged.
+
+Mr Alex Küsel u19236183 - Data Engineer
+•	Agreed with the standards for the database as discussed in the meeting with all the data engineers on 8 March
+•	Designed the relation for our feature to be included in the database schema.
+•	Planned activities:
+o	Adding a description to our relation in the database wiki
+o	Creating the SQL files for creation and manipulation of our tables within the database
+o	Assisting in API and backend development where possible, especially where the database manipulation comes into play
+
+Mr Matthew Gotte u20734621 - Services Engineer
+•	Watched resources on NestJS and learnt the CQRS pattern
+•	Familiarized myself with the structure/template laid out by the Architecture team
+•	Helped Dylan complete parts of the final mock design
+•	Documented what services will need to be provided moving forward for our group
+
+Mr Dylan Whiteford u19214597 - Designer, DevOp
+
+•	Kept Up to date with information going through the DevOps discussion board
+•	Assisted With First Few Pull Requests (may have broken the pipeline)
+•	Made Designs based off BA’s project spec, using the UI agreed upon by the designers (collaboration with Matthew Gotte)
+•	Extra:
+o	Setup GitHub project board, updated team sheet on the wiki
+o	Future plans: code the angular UI/Front-End based off the final designs (designs need approval)
+
+
