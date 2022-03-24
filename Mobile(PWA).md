@@ -156,7 +156,7 @@ I collaborated with API, Data, Service Engineers for the offline functionality o
 I modeled the Activity diagram of the functionality. 
 
 _Meeting Minutes:_  
-https://github.com/orgs/COS-301/teams/developer-operations/discussions/4
+https://github.com/orgs/COS-301/teams/developer-operations/discussions/4  
 https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/13
 
 
