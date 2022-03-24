@@ -120,7 +120,7 @@ site should access these resources instantly. This is to say authorization shoul
 > > * Researched and used the technologies that were mentioned in the requirements tabs.
 > > * Collected feedback on how best I could implement the API to cater for all.
 
-> **What has to be done for Splint 2**
+> **What has to be done for Sprint 2**
 > > * Adjust the API as a whole if need be
 > > * Make sure the API is connected with entire system and is functional
 > > * Make sure technologies used are what is required.
