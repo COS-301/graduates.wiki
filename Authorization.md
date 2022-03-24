@@ -87,11 +87,17 @@ site should access these resources instantly. This is to say authorization shoul
 > **NFR3** - Scalability: The resources which can be requested for can grow as new information sources are made available on the system.   
 
 ## 4. Components/services
+### Project Manager role completed by Miss PV(Phumudzo) Ndou u19050993
+* As a Project manager, I maintained communication between the PO's and my team, as well as between other teams and my own team. Where ever there was a need for collaboration contact would be made with the PM of the feature team we need to collaborate with.
+* 
 ### Business Analyst role completed by Miss KC(Kudakwashe) Chivunga u19068752
 
 ### Designer role completed by Mr H(Hamza) Allimia u18219919 
+
 ### UI Engineer role completed by Mr MG(Gift) Monwa u18196366
+
 ### API Engineer role completed by Miss KC(Kudakwashe) Chivunga u19068752
+
 ### Service Engineer role completed by Mr KM(Khotso) Bore u19180642
 
 ### Data Engineer role completed by Mr R(Raymond) Boonzaier u19014725
