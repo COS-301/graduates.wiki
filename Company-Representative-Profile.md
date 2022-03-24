@@ -72,9 +72,26 @@
 > > > > 2. Rep_Media:
 > > > > > * This table is to store all the media the representative would make available for their profile.
 > > > > > > - Rep_id: Maps to the id of the representative in the Company_Reps table
+> > > > > > * Profile_picture: Used to store the representatives profile picture
+> > > > > > * Company_desc: The description of the company that the company works for
+> > > > > > * Company_logo: Used to store the logo of the company that the representative is associated with
+> > > > > > * Company_page_link: A link to the company’s website for more in depth information about them
+> > > > 3. Rep_scouted
+> > > > > * At the time of the creation of this schema intention was to store all students that have been scouted by the representatives.
+> > > > > > * Student_id: Maps to the student that the representative has scouted
+> > > > > > * Name: The name of the student that has been scouted
+> > > > > > * Contact: The students contact information
+> > > > > > * Institution: The institution that the student has completed his/her studies at
 
+> > > > 2. Rep_Accounts:
+> > > > > * This was added to show that every representative would have their own account information.
+> > > > > > * Rep_id: Maps to the specific representative in the Company_Reps table
+> > > > > > * Username: The representative’s username
+> > > > > > * Password: The representatives password
 
-
+> > > * **Revised Schema:**
+> > > > This is the revised schema created after meeting with the other data-engineers to decide on how the layout would be and if it suites our individual features. In this revised schema the company_reps table was merged with the users table as all the students and representatives can all just be considered users of the system. Rep_Media was replaced by tables user_profile, and user_social_media. User_scouted was left in as it is unique to our feature and the rep_accounts table was merged with user.
+> > > > ![image](https://user-images.githubusercontent.com/93042354/159981933-0cfb8065-afaa-4ac6-9f47-da2f4473c539.png)
 
 # **Acceptance Criteria**
 > Note: All acceptance criteria listed should be enforced at the end of the second sprint.
