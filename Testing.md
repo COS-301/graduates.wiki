@@ -146,8 +146,12 @@ Time:        0.568 s
 Ran all test suites.
 ```
 
-The following Youtube video was used as reference, great to follow and shows a lot more about jest:
+The following YouTube video was used as reference, great to follow and shows a lot more about jest:
 https://www.youtube.com/watch?v=FgnxcUQ5vho&t=99s
 
+### Documentation
+This is however a very brief summary and there is a lot more to testing! Go to the documentation of Jest here: https://jestjs.io/docs/getting-started
 
+### Footer
+(if there is any errors in the Jest Summary or things you would like to add, feel free to do so) - Created by Cornel Coetzee, u20586737
 
