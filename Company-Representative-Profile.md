@@ -48,6 +48,10 @@
 > ## 5. Miss Siphesihle Vezi [API Engineer] - u19078286:
 > ## 6. Mr Agape Mamphasa [Backend/Services Engineer] - u18105883:
 > ## 7. Mr Sechaba Mache [Data Engineer] - u19367211: 
+> > ### Tasks:
+> > > As a data engineer of the company representative profile, I was in charge of creating the database that would store all their information that they gave to us. The development tools that were used for this database were PostgreSQL, to store all the user information, and Prisma for the data introspection with Typescript for endpoint CRUD operations (Creation, Reading, Updating and Deletion) for the database.
+
+
 
 # Acceptance Criteria
 > Note: All acceptance criteria listed should be enforced at the end of the second sprint.
