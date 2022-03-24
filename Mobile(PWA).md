@@ -111,7 +111,8 @@ Another method to make content available offline is by caching the API requests 
 
 
 This method can be used alongside the service worker. In the ngsw-conf.json, the pages to be viewed offline can be added under the dataGroup array. In these pages to be viewed offline, if an API must be queried, the Stale While Revalidate cache method will be used. The cache will be fetched first before network is consulted. This will ensure that even offline, previously viewed dynamic resources will be visible.
- 
+
+## Activity Diagram
 ![image](https://user-images.githubusercontent.com/93667417/159956009-dcce8454-1794-4c8d-b0ec-fe94fce606ed.png)
 
 
