@@ -1,5 +1,4 @@
 # Documentation
-
 ## 1. Introduction
 Authorization is officially giving permissions and privileges to a user in the system to access resources related to the system, e.g. a company having access to view a graduates profile.  
 Within authorization, there are access levels, which brings in the concept of roles in a system, where one user may have more privileges than another user.
@@ -126,9 +125,13 @@ site should access these resources instantly. This is to say authorization shoul
 **Design requirements completed for splint 1**
 * User flow diagrams
 * Design wireframes and mockups for:
+> * [Designs.pdf](https://github.com/COS-301/graduates/files/8342670/Designs.pdf)
 > * Access Denied pop-ups and prompts.
 > * Forbidden Error - 403 page.
 * Adapting designs for mobile.  
+
+* UI Designs  
+> https://xd.adobe.com/view/23ca7da0-ce94-404b-983d-2fd6c86487ff-7699/
 
 **Goals for splint 2**  
 TBD
