@@ -153,6 +153,11 @@
 > > > > This is the revised schema created after meeting with the other data-engineers to decide on how the layout would be and if it suites our individual features. In this revised schema the company_reps table was merged with the users table as all the students and representatives can all just be considered users of the system. Rep_Media was replaced by tables user_profile, and user_social_media. User_scouted was left in as it is unique to our feature and the rep_accounts table was merged with user.
 > > > > ![image](https://user-images.githubusercontent.com/93042354/159981933-0cfb8065-afaa-4ac6-9f47-da2f4473c539.png)
 
+> > ### Contributions:
+> > > * 11 March 2022 (09:30 - 10:05)
+> > > * 14 March 2022 (13:30 - 14:02)
+> > > * 16 March 2022 (11:30 - 12:32)
+
 > ## 8. Mr Lehlohonolo Sehako [Tester] - u20557622:
 > > ### Tasks:
 > > > As a tester for the company representative profile, the task was to develop tests (e.g. integration, unit, system) to ensure that no issues/ errors are present in our feature and to improve the overall quality of the representative page.
