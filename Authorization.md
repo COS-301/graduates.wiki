@@ -93,7 +93,7 @@ site should access these resources instantly. This is to say authorization shoul
 * I created and maintain the authorization project, to keep track who is doing what and when.
 * Reviewing of Pull Requests
 
-> **What has to be done for Splint 2**
+> **What has to be done for Sprint 2**
 > > * Implementation has to start in the second sprint
 > > * Delegating the designer to help where needed with other roles within the team
 
@@ -121,7 +121,7 @@ site should access these resources instantly. This is to say authorization shoul
 ![JSON SERVER](https://user-images.githubusercontent.com/84226371/159983038-315c0a44-2d9a-4aed-ba7f-83bae4993951.png)
 ![JSON](https://user-images.githubusercontent.com/84226371/159983053-f5a5368b-939a-4813-ac60-3a30989f8ccd.png)
 
-## What has to be done for Splint 2
+## What has to be done for Sprint 2
 * Making sure that all the popups are designed implemented and ready to be integrated into our Graduates portal.
 * Brushing Up the UI interface and updating the mock code to work with our real API instead of the Mock.
 * Ensuring that our feature integrates well into the Graduates system
@@ -142,7 +142,7 @@ site should access these resources instantly. This is to say authorization shoul
 * Worked together with API engineer to map commands, queries and handlers to the API
 * Researched CQRS pattern and how to implement it to be better prepared for working on the service layer
 
-> **What has to be done for Splint 2**
+> **What has to be done for Sprint 2**
 > > * Applying functionality to handlers and integrating them with the repository .
 > > * Working with API Engineer to apply error handling, validation and providing responses.
 
@@ -161,7 +161,7 @@ site should access these resources instantly. This is to say authorization shoul
 * Created mock tests to simulate the calling of the repository functions and making sure that a desired response is received.
 * Started creating mock data for the database edge cases.  
 
-> **What has to be done for Splint 2**
+> **What has to be done for Sprint 2**
 > > * Creating a fully functional repository with all necessary CRUD operations.
 > > * Creating tests for the repository to fully test most if not all edge cases.
 > > * Creating and inserting all mock test data for testing purposes.
@@ -182,7 +182,7 @@ site should access these resources instantly. This is to say authorization shoul
 > > > If it is in the repository the CI/CD Developer Operator will communicate with the rest of their team to be able to fix the error or find the cause of the error.
 > > > > If the error is on the side of the Authorization team then then the Developer-Operator (Raymond Boonzaier) and the team member whose files broke the pipeline's responsibility so fix their errors.   
 
-> **What will be done for Splint 2**
+> **What will be done for Sprint 2**
 > > * Continuous integration with the working aspects of the working requirements into the main developer branch.
 > > * Creation of new file layouts if some file structure changes or new file structures are added.
 > > * Testing the pull request code to uphold all testing requirements.
@@ -200,7 +200,7 @@ site should access these resources instantly. This is to say authorization shoul
 * We came up with a testing protocol which shows how to log the tests that will be done 
 * I added a test plan specific to my team to make it easier for the engineers in this team to come up with feature specific test
 
-> **What will be done for Splint 2**
+> **What will be done for Sprint 2**
 > > Making sure that the actual code implementations are tested and result in a pass, before being committed to the repo
 > > If a test does fail, helping to solve the issue
 
