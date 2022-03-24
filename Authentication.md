@@ -45,7 +45,7 @@ After discussing Logging Protocols with other testers, I compiled the following 
 I assisted with research into various authentication techniques, how it can be     performed and what can be used to accomplish our tasks. I compiled a document to assist our authentication team and to base further research and work off of.
 For sprint 2 I’ll be reviewing the tests being run and ensure that code is of high quality and problem-free, according to the laid out testing plan. I’ll log the tests accordingly and provide overall quality assurance for our feature as well as the integration with other teams and eventually end-to-end testing.
 
-# ## ### ## # ## ### Tshegofatsho Motlatle - u17066736
+ ### Tshegofatsho Motlatle - u17066736
 Developer Operations:
 I had a meeting with the CI/CD team and did Research and planning for the github actions scripts that would be used to test all code before any pull request would be made to the repository.
 Managing and reviewing pull requests on github to ensure that the pipeline remains intact while continuing to push code the the repository.
