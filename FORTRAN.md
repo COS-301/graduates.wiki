@@ -116,44 +116,21 @@ My responsibilities as the person in charge of the developer operations for the 
 
 ## 5. Meetings
 
-| Date| Meeting Duration| General Meeting Agenda|
-| --- | --- |
+| Date | Meeting Duration | General Meeting Agenda |
+| --- | --- | --- |
 | 27/02/2022 | 20 minutes | Introductions and allocating project manager |
 | 28/02/2022 | 55 minutes | Assigning roles |
+| 02/03/2022 | 54 minutes | Project manager update and discussion of possible features |
+| 08/03/2022 | 23 minutes | Choosing Top 4 features |
+| 09/03/2022 | 29 minutes | Allocated feature discussion |
+| 11/03/2022 | 10 minutes | Designing of the feature |
+| 12/03/2022 | 25 minutes | Business analyst update and database discussion|
+| 15/03/2022 | 20 minutes | Meeting with team Ruby |
+| 15/03/2022 | 40 minutes | Project boards |
+| 22/03/2022 | 27minutes | Preparation for end of Sprint 1 |
 
-Date
-Meeting Duration
-General Meeting Agenda
-27/02/2022
-20 minutes
-Introductions and allocating project manager
-28/02/2022
-55 minutes
-Assigning roles
-02/03/2022
-54 minutes
-Project manager update and discussion of possible features
-08/03/2022
-23 minutes
-Top 4 features
-09/03/2022
-29 minutes
-Allocated feature discussion
-11/03/2022
-10 minutes
-Designing of the feature
-12/03/2022
-25 minutes
-Business analyst update and database discussion
-15/03/2022
-20 minutes
-Meeting with team Ruby
-15/03/2022
-40 minutes
-Project boards
-22/03/2022
-27 minutes
-Preparation for end of Sprint 1
+
+
 
 
 
