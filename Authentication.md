@@ -36,8 +36,8 @@ API Engineer
 
 ### Leonardo Wessels - u17229457
 Data Engineer
-Did Authentication Repository function contract documentation. Created skeletons for the proposed functions. Researched alternatives as back-ups to our proposed redis implementation 
-
+Did Authentication Repository function contract documentation, this documentation defined the functionality that the database repository would provide while also giving information about attributes and issues with solutions or workarounds that are found. Created skeletons for the proposed functions in the authentication repository which will serve as a temporary guideline to help with the development of other features. Researched alternatives as back-ups to our proposed redis implementation. 
+For sprint 2 I will be looking at fleshing out the skeletons and providing their functionality. This means creating guidelines for using redis, defining the format of the JWT tokens and implement the actual user authentication functionality. 
 ### Johan Smit - u20502126
 Tester
 Created a proposed testing plan document to serve as a basis for the discussion in the Testers’ meeting. It outlines the phases that tests would be performed on code segments and provided additional information on the various testing that needed to be done.
