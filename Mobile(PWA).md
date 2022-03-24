@@ -136,16 +136,19 @@ https://github.com/COS-301/graduates/discussions/6#discussioncomment-2407083
 
 **4.4 T (Tlholo) Koma - u20575085 (API Engineer)**
 
-No API has to be constructed for the feature because there has been no communication between two different computers or computer programs. The APIs that seem necessary for this feature (i.e. making resources fetched by requesting from APIs to display offline) are not to be constructed by the JavaScript team. This enables collaboration with the API Engineers from other teams. I have, however, kept up to date with the other API Engineers from other teams by attending the meetings.
+My job as an API Engineer was to find a use of an API for our feature. Through research, I have found that no API has to be constructed for the feature because there has been no communication between two different computers or computer programs. The APIs that seem necessary for this feature (i.e. making resources fetched by requesting from APIs to display offline) are not to be constructed by the JavaScript team. This enables collaboration with the API Engineers from other teams. I have, however, kept up to date with the other API Engineers from other teams by attending the meetings.
+
 I have worked together and am still working with my team members, K Haarhoff, K Bhoola and NL Ntuli, by participating in doing research about the offline requirement specified in the functional requirements. The part of the research was how to achieve such a requirement for the Graduates Portal. Our findings are expected to be implemented during the second sprint. Documentation of the different methods were compiled for future teams that wish to work on the Mobile (PWA) feature to review and, if necessary, change the method that my team has chosen and implemented. The documentation also includes the strategies to be used to accomplish the offline requirement.
-I’ve assisted the Designer, TS Manthata, with the wireframe designs of how the website should look on a mobile device.
+
+https://github.com/COS-301/graduates/wiki/Mobile(PWA)#pwa-service-workers-and-offline-requirement
+
+I’ve assisted the Designer, TS Manthata, with the wireframe designs of how the website should look on a mobile device. I was responsible for creating the wireframe for the login page.
 
 _Meeting Minutes:_
 
 https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/6
 
 https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/14
-
 
 **4.5 K (Kyle) Haarhoff - u19033347 (Service Engineer)**
 
