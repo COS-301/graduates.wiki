@@ -325,16 +325,29 @@ Charlotte van Zyl ([@arlo216](https://github.com/arlo216))
 ### Overview:
 ### Documentation:
     **Wireframes**
-![Blog](https://user-images.githubusercontent.com/93917949/158788293-c8c3a150-8077-49cb-a63e-28cc78452aa5.png)
+
+![Studentblog_Web_Wireframe](https://user-images.githubusercontent.com/93917949/159993819-f80d785f-b52a-44bf-9fda-c13c14761805.png)
+
+![Studentblog_Mobile_Wireframe](https://user-images.githubusercontent.com/93917949/159993898-deb4465f-aee2-432d-a1b1-de49f7e56660.png)
 
     **Mockups**
-![Web 1920 – 1](https://user-images.githubusercontent.com/93917949/159257007-1d707ce8-49b3-431b-ae69-2748edbf099a.png)
-![Web 1920 – 2](https://user-images.githubusercontent.com/93917949/159121715-eb2c53d2-2d56-4780-b83f-6a96a3c226c1.png)
-![Web 1920 – 4](https://user-images.githubusercontent.com/93917949/159121716-7555dcb4-9367-4cfb-8de8-d2081e0d3eea.png)
-![Web 1920 – 5](https://user-images.githubusercontent.com/93917949/159121717-eacc8a60-3954-404d-98b5-3a9d4ab938a4.png)
-![Web 1920 – 6](https://user-images.githubusercontent.com/93917949/159121718-846ed5d6-9fc7-4d07-8c65-e533c9f5cce5.png)
-![Web 1920 – 7](https://user-images.githubusercontent.com/93917949/159121724-b032ccd7-2d79-4e3d-af14-56ba44569f39.png)
-
+Web: 
+![1_Web](https://user-images.githubusercontent.com/93917949/159994074-4d9a845a-3ae8-4db3-a9ac-d0f3852d2156.png)
+![2_web](https://user-images.githubusercontent.com/93917949/159994090-632e8c9f-1831-464e-a86b-663fa080c0e0.png)
+![3_web](https://user-images.githubusercontent.com/93917949/159994098-78231ae1-645b-42bd-8f74-4edf8d2e9e7e.png)
+![4_web](https://user-images.githubusercontent.com/93917949/159994107-5b67019d-7766-4b16-8747-4e6824d7b4ce.png)
+![5_web](https://user-images.githubusercontent.com/93917949/159994113-e78f0a7e-ed1a-4754-b7ef-e2947bda64c2.png)
+![6_web](https://user-images.githubusercontent.com/93917949/159994118-660c89fb-fdad-4422-9cd0-0dd2747c7c57.png)
+![7_web](https://user-images.githubusercontent.com/93917949/159994126-2b13ec8e-11aa-4893-b87f-89aa0722bc8a.png)
+Mobile: 
+![1_Mobile](https://user-images.githubusercontent.com/93917949/159994193-d4e5719f-1656-43e8-9dfe-57ae85de3e0f.png)
+![2_Mobile](https://user-images.githubusercontent.com/93917949/159994205-47b2fedd-1c4c-4959-a312-c3171fd0a172.png)
+![3_Mobile](https://user-images.githubusercontent.com/93917949/159994215-a08c07ee-167f-4de3-a0fc-c922acf620b1.png)
+![4_Mobile](https://user-images.githubusercontent.com/93917949/159994218-5ba83be8-e6f2-4dbf-ae98-7395aa1e4165.png)
+![5_Mobile](https://user-images.githubusercontent.com/93917949/159994223-6a6f6fc6-4c61-47ff-89df-cf952ab89dcf.png)
+![6_Mobile](https://user-images.githubusercontent.com/93917949/159994236-61125dc6-256d-43f4-b498-9f812fb06ce1.png)
+![7_Mobile](https://user-images.githubusercontent.com/93917949/159994240-a03e8ef3-a8d0-4d65-b0c0-36f83663fa3c.png)
+![8_Mobile](https://user-images.githubusercontent.com/93917949/159994243-1684947e-36f2-4df2-b7ef-52bfc73b053c.png)
 
 
 **contributor** 
