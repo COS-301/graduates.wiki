@@ -1,4 +1,217 @@
-# Documentation: PWA service workers and offline requirement
+# Documentation
+
+## 1. Introduction
+The purpose of the Mobile Feature is to ensure that the UP Computer Science Graduates portal fulfills the main requirements of a PWA (Progressive Web App), namely installability, offline functionality and mobile friendliness in terms of UI/UX. This is being done by the JavaScript Team who will be responsible for overseeing that all other features of the Graduates portal adhere to the PWA requirements, as well as assisting the various feature teams in implementing their features accordingly using the knowledge gained throughout our research into the matter.
+
+## 2. Functional Requirements
+* Once the user opens the graduates portal, they should be able to install the web app and thereafter access it on their device.
+  - the web app should have a web manifest with the correct fields  
+  - the web app should have a secure HTTPS domain  
+  - the web app should have an icon to represent it on the users device  
+  - the web app should have a registered service worker    
+ 
+* When the web app is opened the user should have an experience on par with a mobile app.   
+  - the web app should have a simple installation process 
+
+* The web app should be responsive to any screen size, meaning that the UI (User Interface) should fit on any device, thus the user should have the ability of opening the web app on any of their devices. (With regard to the first version of the web app, the web app should be responsive to a generic device (ie. smartphones)).  
+  - icons and images: the web app should ensure that icons and images of the generic device of the appropriate size are retrieved.
+  
+* The web app should work independent of internet connection (ie. work offline or at low network quality). The user should be able to revisit or browse sites they have once visited, even when internet connection is critical.   
+  - the web app should have a cached shell to load when offline.
+* All of the features of the web app should function as expected on a mobile app. 
+
+* The web app should be mobile responsive.
+
+### 2.1.1 Use Case Diagrams
+
+![image](https://user-images.githubusercontent.com/93667417/159969011-3db72a92-393d-4616-bcf6-48dd648c8aed.png)
+
+## 3. Non-functional Requirements
+* The web app should be linkable, the user should have the ability to link to the web app using a specific URL without the need for an app store or a complicated installation procedure.  
+* The web app should have a look that aligns with the User Interface of the graduates portal.
+* Performance:  The performance of the web app should be similar to that of a mobile app, hence the user experience should be similar. The following metrics can be considered to ensure the web app performs optimally:   
+    - Time to interactive: The time it takes from when the application loads to the user being able to interact with it should be under 3.8 seconds
+    - First contentful paint: The time at which the first text or image is painted should be under 1.8 seconds
+    - Speed Index: How quickly content is visually displayed during page load should be under 3.4 seconds.
+    - The largest contentful paint: The render time of the largest image or text block visible within the view-port, relative to when the page first started loading should be under 2.5 seconds.
+    - Total blocking time: The total amount of time that the application’s pages are blocked from responding to user input should be under 0.2 seconds.
+    - Cumulative layout shift: The largest burst of layout shift of layout shift scores for every unexpected layout shift that occurs during the entire lifespan of a page should have a score of 0.1 or less.
+
+## 4. Components/Services
+Team roles have been specified for each member, however members may have contributed beyond the scope of their roles due to the nature of the feature.
+
+**4.1 AI (Andrey) Omeltchenko - u04534205 (Project Manager)**
+  
+_Communication and Coordination:_  
+Multiple means of communication were established for various purposes for the duration of the first sprint, namely a WhatsApp group (for meeting plans and brief discussions) and a Discord server (to facilitate meetings and share preliminary resources and ideas).
+ 
+Communication between PM and team members happened on a near daily basis in order to make sure there was an understanding of what is expected of the team as well as each team member.
+ 
+Team members were tasked with participating in weekly meetings on Mondays and Fridays in order to make sure that everyone on the team was aware of the tasks that needed to be completed, as well as to discuss the progress made throughout the week. End of week meetings were meant as a weekly review session where each member presented their progress in terms of their role and responsibilities. This was done to ensure accountability and create a motivated environment so that team members felt that the team was slowly moving towards the end goal. 
+
+Minutes for each meeting were taken and can be found on GitHub, while initial minutes were posted on the BlackBoard Discussion Board.
+
+_Management:_  
+In order for team members to collaborate, a Milanote board was set up, which provided a space to keep track of tasks and who would be responsible for those tasks. The board was also used to brainstorm ideas within the team. The GitHub Project boards were also used, although to a lesser extent as certain functionalities of Milanote were not replicable.
+
+_Milanote Board:_    
+https://app.milanote.com/1NpFRF1D2ZkRbO?p=cSWgAYb060P
+
+**4.2 NA (Nasiphi) Mjobo - u18074074 (Business Analyst)**  
+
+My role as the Business Analyst is to evaluate the client’s needs for the system and thereafter provide the first step to the solution. The first step in implementing the solution would be the identification of  the respective requirements, these are namely: the functional requirements and nonfunctional requirements, as well as the acceptance criteria. Below are the contributions I’ve made with regard to my role.
+
+_Research:_   
+I did research on what exactly PWAs are, they’re structure, how they work and how to implement the feature accordingly. (Please see references section)
+
+_Planning:_  
+Prior to the use of gitHub project boards, our PM (Andrey Omeltchenko) created a Milanote board where we can start our planning, the below link conveys the planning I did. 
+https://app.milanote.com/1Ntocm1Mu6Zr4l/business-analyst-board?p=e45FvES6CbR 
+
+_Documentation:_   
+After extensive research on what PWAs are and trying to understand how they work, I began to compile the requirements. Through the help of my teammates as well as research I was able to identify the functional requirements, non functional requirements and acceptance criteria of the mobile feature based on what the client wants. Thereafter I added this information on the Requirements wiki. See below:  
+https://github.com/COS-301/graduates/wiki/Requirements  
+After clarification and consent from Arne (Project Owner), I changed the format of the documentation into the SRS formatting standard.  
+
+_Overleaf Software Requirement Specification documentation:_   
+https://www.overleaf.com/read/mhxryzcsvxkx
+
+I implemented the use case diagram depicted above.
+
+_Meeting Minutes:_   
+I have also recorded minutes in the respective meetings:   
+The BA meeting:   
+https://github.com/orgs/COS-301/teams/business-analysts/discussions/9  
+
+JavaScript meeting(s):   
+https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/6
+https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/15
+
+**4.3 TS (Tshego) Manthata - u17110310 (Designer)**
+
+_PWA Designer responsibilities_  
+My responsibility as the PWA Designer is to ensure mobile-friendliness/ responsiveness of the components designed throughout the whole application. As part of the designers' documentation, I have to ensure that every webpage has a corresponding mobile design adaptation. To guarantee that the components used throughout are mobile-friendly, I have collaborated extensively with the UI Kit Designer amongst other groups.  
+
+_@COS-301/Designers Collaboration_  
+During the course of the first splint I have collaborated with the @COS-301/Designers to create a colour palette that will match the theme of the University of Pretoria affiliated websites namely blue, white, red and gold.
+The colour scheme the @COS-301/Designers chose from were from the colour options I created. These colours were largely Inspired by the cs website as well as the up portal.
+![image](https://user-images.githubusercontent.com/93667417/159971868-62608075-12f1-4867-be2c-016038533edc.png) 
+
+* I outlined the skeleton in the wiki for the @COS-301/Designers. This includes   grouping and ordering the wiki by features.
+* I collaborated with the UI Kit Designer and adapted essential components to an Android Large device.
+* I created mobile wireframe and mockups templates for the @COS-301/Designers to use in their mobile design mockups.
+
+https://www.figma.com/file/Cf4kPiiGSrvITHUzbtzydC/Untitled?node-id=0%3A1 
+
+_@COS-301/Designers Documentation_  
+WireFrames:    
+UI Kit adaptations:  
+![image](https://user-images.githubusercontent.com/93667417/159972321-b0b62c81-56f3-45e5-9afe-12a77af27a8d.png)
+![image](https://user-images.githubusercontent.com/93667417/159972339-2b67f35c-c998-462a-ab23-195dc8f1aea3.png)
+![image](https://user-images.githubusercontent.com/93667417/159972377-e881fe66-0e87-4dfa-affd-d8ca14b1fc73.png)
+
+Wireframe templates I created for other designers to draw inspiration from:
+![image](https://user-images.githubusercontent.com/93667417/159972480-fc10b58e-b0e3-4182-8847-59d01518d43c.png)
+
+Mockups:  
+![image](https://user-images.githubusercontent.com/93667417/159972558-806513dc-a70f-486a-8c98-af1ff3a0c79c.png)
+
+The splash screen will be used when the PWA starts up, it will be the screen that loads up before the login page.
+When offline, a golden accent will appear underneath the header to indicate this.
+
+Example pages of mobile designs in collaboration with @COS-301/Designers
+
+![image](https://user-images.githubusercontent.com/93667417/159972747-c3901435-634b-4b58-bd0a-eb35f387532b.png)
+![image](https://user-images.githubusercontent.com/93667417/159972796-2e12c328-d2fa-4699-819b-2322f7052bbd.png)
+
+_Meeting Minutes_
+For Javascript:  
+https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/2  
+https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/3   
+https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/5   
+https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/11   
+
+For @COS-301/Designers:    
+https://github.com/COS-301/graduates/discussions/6#discussioncomment-2407083   
+
+**4.4 T (Tlholo) Koma - u20575085 (API Engineer)**
+
+No API has to be constructed for the feature because there has been no communication between two different computers or computer programs. The APIs that seem necessary for this feature (i.e. making resources fetched by requesting from APIs to display offline) are not to be constructed by the JavaScript team. This enables collaboration with the API Engineers from other teams. I have, however, kept up to date with the other API Engineers from other teams by attending the meetings.
+
+I have worked together with my team members, K Haarhoff, K Bhoola and NL Ntuli, by participating in doing research about the offline requirement specified in the functional requirements. The part of the research was how to achieve such a requirement for the Graduates Portal. Documentation of the different methods were compiled for future teams that wish to work on the Mobile (PWA) feature to review and, if necessary, change the method that my team has chosen and implemented. The documentation also includes the strategies to be used to accomplish the offline requirement.
+
+**4.5 K (Kyle) Haarhoff - u19033347 (Service Engineer)**
+
+As a service engineer my role was largely unnecessary in the context of a PWA, and as such part of my job was to attend the service engineer meetings to update my team on important discussions if they occurred. 
+I conducted research about the functions and needs of a service worker and discussed concerns with the project owners in order to help elicit the requirements of the feature originating from the service worker. I further helped determine how we would use the service worker to fulfill the offline requirements of a pwa and what strategies would be employed to implement this.
+ 
+_Meeting Minutes:_  
+https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/10 
+
+**4.6 NL (Njabulo) Ntuli - u19062665 (DevOps)**
+
+As a DevOp, my role is to monitor PRs of the team. Fixing the pipeline, whenever there is a break.
+I did research on some of the DevOP tools. Which was suggested in the DevOps meeting that was held on the 12th of March 2022. Git-Lint is one of the tools I researched on.  Which is a tool that analyzes Git commits.  And ensure a clean history of commits.
+I collaborated with API, Data, Service Engineers for the offline functionality of the feature. Where caching method and strategy was decided.
+I modeled the Activity diagram of the functionality. 
+
+_Meeting Minutes:_  
+https://github.com/orgs/COS-301/teams/developer-operations/discussions/4
+https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/13
+
+
+**4.7 K (Kajal) Bhoola - u20554240 (Data Engineer)**
+
+_Collaborated with other data engineers:_  
+I attended meetings with other data engineers which gave me a clear overview of the schema, general standards, and common conventions that all data engineers should adhere to when creating a database. After doing some research and receiving advice from other data engineers, I concluded that a database would not be needed for our feature.
+
+_Collaborated with other group members:_  
+* I am currently working on the offline functionality of the PWA, along with three other group members(Tlholo, Kyle and Njabulo). I have researched and created documentation and now have a clearer idea of how we plan on making the PWA installable and work offline.
+* I assisted the designer(Tshego) by creating wireframes for the student profile page.
+* I added my research to the Milanote board and made a few contributions to the project board on Github.
+
+_Resources:_  
+Angular.io. 2022. Angular. [online] Available at: https://angular.io/guide/service-worker-config [Accessed 24 March 2022]. 
+Developer.mozilla.org. 2022. Cache-Control - HTTP | MDN. [online] Available at: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Cache-Control [Accessed 24 March 2022].  
+
+_Meeting minutes:_    
+https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/7  
+https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/8  
+https://github.com/orgs/COS-301/teams/javascript/discussions/1/comments/12  
+
+**4.8 MJ (Matome) Makgopa - u18166793 (Tester**)  
+
+_Collaboration with Business Analyst:_  
+I did research on the non-functional requirements of the system and helped the Business Analyst to identify the non-functional requirements of the progressive web app feature of the Graduates Portal.
+
+_References:_  
+Below are the references to the documentation that I looked at to help me to better understand the non functional requirements of the system.  
+
+web.dev. 2022. Lighthouse performance scoring. [online]   
+Available at: https://web.dev/performance-scoring/  [Accessed 23 March 2022]. 
+ 
+web.dev. 2022. What makes a good Progressive Web App?. [online]  
+Available at: https://web.dev/pwa-checklist/ [Accessed 23 March 2022].  
+
+_Requirements Specification:_  
+Below is the link to the requirements specification.  
+https://github.com/COS-301/graduates/wiki/Requirements
+  		
+_Formulating test plan:_
+I worked with the team of testers to draw up a test plan that is going to be followed throughout the development process. Among the things that were discussed during our meetings were the protocols to be followed when logging tests for both automated and manual testing.We also discussed how we are going to go through the different phases of testing i.e. unit testing, integration testing, end to end testing and usability testing.
+
+_Meeting Minutes:_  
+https://github.com/orgs/COS-301/teams/testers/discussions/3  
+https://github.com/orgs/COS-301/teams/testers/discussions/5  
+
+_Test Plan:_  
+https://github.com/COS-301/graduates/wiki/Testing  
+
+
+
+***
+
+# PWA service workers and offline requirement
 
 To convert a website into a PWA, 4 requirements are needed:
 * A service worker
