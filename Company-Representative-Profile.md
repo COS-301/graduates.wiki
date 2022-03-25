@@ -48,6 +48,8 @@
 > ## 2. Ms Rachel Hamilton [Business Analyst] - u20453478:
 > > ### Task:
 > > > 
+> > ### Contributions:
+> > > * 
 
 > ## 3. Mr Sean Nkosi [Designer] - u19107383:
 > > ### Task:
