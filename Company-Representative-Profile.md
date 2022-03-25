@@ -61,7 +61,7 @@
 > > > > * Made sure everyone in the team was assigned a role and added to the COS-301/graduates repo and their respective teams on  the repo.
 > > > > * Organized and managed group meetings. [Project board](https://github.com/COS-301/graduates/projects/3)
 > > > > * Assigned/delegated tasks to each member which corresponded to the role they had chosen.
-> > > > * Used GitHub Discussions, Discord, and WhatsApp to communicate with my team(reminders of meetings, assignment of tasks) and other Project Managers. 
+> > > > * Used GitHub Discussions, Discord, and WhatsApp to communicate with my team(reminders of meetings, assignment of tasks) and other Project Managers. [Ada Discussion Board](https://github.com/orgs/COS-301/teams/ada)
 
 > ## 2. Ms Rachel Hamilton [Business Analyst] - u20453478:
 > > ### Tasks:
