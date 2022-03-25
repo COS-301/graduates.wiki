@@ -1,5 +1,5 @@
-<h3 align="center"> **Ada - Company Representative Profile** </h3>
-<p align="center">**_This wiki document was compiled by Isheanesu Joseph Dzingirai using information from all other team members._**</p>
+<h3 align="center"> Ada - Company Representative Profile </h3>
+<p align="center"><em>This wiki document was compiled by Isheanesu Joseph Dzingirai using information from all other team members.</em></p>
 
 # **Introduction**
   The profile page for the representative of a company. Company Representatives will be able to sign up and sign into their account and have access to 
