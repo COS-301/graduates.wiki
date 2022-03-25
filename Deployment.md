@@ -24,3 +24,108 @@ The current decision is to use AWS _ECS_ (Elastic Container Service) paired with
   * Testing environment is accessible and useable by all teams for development
  ## 3. Components/services
 
+
+## Components/Services
+
+### Sboniso Masilela (Project Manager)- u10416260
+
+
+•	As a project manager I’ve made sure that my team delivers their tasks
+•	Provide the support they need to complete their tasks, this includes planning, organizing and directing specific projects components.
+•	Responsible for scheduling all meetings to track progress of the team, discuss challenges and congratulate and encourage them.
+•	Responsible as well to arrange meetings with other teams to answer and give direction on a specific issue related to that team’s feature based on 
+        questions my team had, but first I will find out myself and if the answer needs more elaboration, then I organize the meeting to address it.
+•	Assisted team members that were struggling with a certain work by providing direction where I can or team them up with a team member that 
+        understand it better to help.
+•	Created our Project board and the tickets that goes with it and assign them to members accordingly.
+•	Anything that is needed from my team by other teams I am the first point of contact and make sure that I provide them with the right resource to 
+        attend to the query.
+•	Protected my team from distractions
+•	Determining what is within our scope.
+
+
+### Henri Van der Grijp (Business Analyst)  - u19126353
+
+•	Defined functional and non-functional requirements
+•	Defined acceptance criteria
+•	Be in constant communication with UP integration team to ensure that their requirements will work with the hosting platform we will use.
+•	Sorting out the wiki layout.
+•	Sorting and compiling the SRS as a lead BA
+•	Doing in-depth research into various hosting platforms and their capabilities in order to choose the appropriate one for the project.
+•	From the whole research, come up with the decision to choose AWS based on its features and services.
+•	Setting up the AWS hosting platform and test it.
+•	Communicating with Architecture team to understand the docker containers they are building.
+•	Currently in communication with the Architecture team to provide the containers to host and see if it works out well.
+
+
+### Takudzwanashe Muguti (API Engineer) - u20479884
+
+•	Conducted extensive research on how the API for status page should work including looking at graphQL documentation and other resource to 
+        understand what resources the API needs in order to serve information about the services that are available.
+•	Being involve on several one on one meetings with the designer of the status page to understand what information they need from my API.
+•	From the results of the extensive research , then created a mock API for the status page.
+•	Ensured that the mock API is pushed to GitHub for availability.
+
+
+### Luca Loubser (Data Engineer)  - u20439963
+
+•	Did extensive research about PostgreSQL ,Prisma, docker and NestJS.
+•	Researched and investigated tools that can be used to create backups of a PostgreSQL database and found the utility pg_dump.
+•	Conducted research on how to write shell scripts to create Database dumps but found the getvim/execute node package that can be used to execute 
+        command line programs using node.
+•	At the moment the biggest task is trying to find a way to implement the script to create dumps of the PostgreSQL database and  also be looking 
+        into rollbacks
+
+
+
+### Musa Mabasa (Designer) - u18265163
+
+•	Conducted multiple meetings with designers to figure out and decide on what type of designs we are going to use.
+•	Voted on different UI kits that will be used and decide on colour palettes, fonts and different components for the design of the whole portal.
+•	Designing of the status page used by the 'Delivery' team and a mobile view for the same page(https://xd.adobe.com/view/6bfcae62-e7c0-47df-97ee- 
+        db319931d0c7-3eaf/)
+•	Now busy creating a story book for the design and UI
+
+![Status page](https://user-images.githubusercontent.com/11089799/160075941-814b8d90-348c-4ef7-ab75-69c2f7a643db.png)
+
+
+
+
+### Brandon Kruger (DevOps) -  u18019499
+
+•	Monitor Pull requests.
+•	Fix pipeline issues.
+•	Currently doing research as well on how to do automated deployments for AWS.
+•	Help members with the local setup.
+
+
+### Jonathan Enslin (Tester) - u19103345
+
+•	Held multiple meetings and collaborations with the rest of the testers to discuss and formulate the testing plan, as well as the testing 
+        protocols to be followed.
+•	Held meeting to discuss the initial testing plan, as well as what else would be standardised among the testers.
+•	Held meetings to finalize the protocols for testing, discussing the testing workflow, and finalising the protocols used for testing and logging. 
+        The test plan and protocols that were discussed are as seen on the wiki now under Testing.
+•	Did research on how to do testing using Jest and Cypress.
+•	Did research on how to use Git actions to automate testing.
+•	Now busy creating a document that detail testing for the delivery team
+•	Busy creating test examples as well. 
+
+![Testing overview](https://user-images.githubusercontent.com/11089799/160076490-fee33b48-2efb-438d-9a88-611d9271cbc9.png)
+
+
+
+ ### Sinothando Mabhena (UI Engineer)  - u18007547
+
+•	Conducted research on how to do the UI using angular.
+•	Conducted research and learned tailwind to use on the project.
+•	Conducted and tried NGRX.
+•	Designed the status page components and define how they will work.
+•	Conducting research on hosting platforms to host the frond-end, at the moment Heroku and DigitalOcean seems to be good options.
+
+![Status page](https://user-images.githubusercontent.com/11089799/160076726-33e41fc2-ad93-4ba0-a0d6-890b4b0288a5.png)
+
+
+
+
+
