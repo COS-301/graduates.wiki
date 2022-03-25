@@ -8,8 +8,8 @@
   login. Company representatives will also be able to access graduate profiles when in need to view a graduates information and/or contact them.
 
 # **Functional Requirements and Use Case Diagram**
-> _Note:_ Most of the functional requirements will be satisfied in the second sprint due to the need to collaborate with other feature teams.
 > ## Functional Requirements:
+> _Note:_ Most of the functional requirements will be satisfied in the second sprint due to the need to collaborate with other feature teams.
 > > 1. The company representative must have the ability to create a profile.
 > > 2. The company representative must have the ability to delete a profile.
 > > 3. The company representative must have the ability to edit the profile.
