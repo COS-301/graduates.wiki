@@ -27,7 +27,7 @@ The current decision is to use AWS _ECS_ (Elastic Container Service) paired with
  *R4: Automated deployments.
 
 
- ##3.The  non-functional requirements:
+## 3.The  non-functional requirements:
  ### 3.1.1.	Quality requirements
 
   *	Ensure enough storage space to accommodate for media and userbase
