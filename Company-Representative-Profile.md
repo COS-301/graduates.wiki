@@ -1,4 +1,4 @@
-### **Ada - Company Representative Profile**
+<h3 align="center"> **Ada - Company Representative Profile** </h3>
 <p align="center">**_This wiki document was compiled by Isheanesu Joseph Dzingirai using information from all other team members._**</p>
 
 # **Introduction**
