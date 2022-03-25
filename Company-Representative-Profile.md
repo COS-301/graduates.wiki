@@ -43,11 +43,15 @@
 
 # **Components/Services**
 > ## 1. Mr Isheanesu Joseph Dzingirai [Project Manager] - u20536951: 
-> > * was responsible for the management of all the roles in the Ada team. [Project board](https://github.com/COS-301/graduates/projects/3)
-> > * Helped 
+> > ### Tasks:
+> > ### Contributions:
+> > > * Was responsible for the management of all the roles in the Ada team. [Project board](https://github.com/COS-301/graduates/projects/3)
+> > > * Organized and managed group meetings. [Project board](https://github.com/COS-301/graduates/projects/3)
+> > > * Assigned roles to team members and delegated tasks according to roles.
+> > > * 
 
 > ## 2. Ms Rachel Hamilton [Business Analyst] - u20453478:
-> > ### Task:
+> > ### Tasks:
 > > > * Formulate features from the given requirements.
 > > > * Formulating all the technical requirements for the company representative profile.
 > > > > 1. Functional Requirements
