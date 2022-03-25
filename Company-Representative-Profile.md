@@ -81,6 +81,8 @@
 > > > > _Representative Information:_ Boxes that contain information about the company representative.
 > > > > ![image](https://user-images.githubusercontent.com/100704268/160011944-d11f673b-55bf-48b3-9661-776224508395.png)
 
+> > > > [Link to document with more information]:
+
 > > ### Meetings:
 > > > Had a few meetings with my Project Manager. Short and concise, usually to fix a bug, workspace and edit the company representative page.
 > > > 21 March 2022: Meeting about NX Console, File Structure and Angular Storybook
