@@ -63,8 +63,11 @@
 > > > > * Organized and managed group meetings to update my team on new information that I got from Project Manager's meetings and to check their progress with their tasks. [Project board](https://github.com/COS-301/graduates/projects/3)
 > > > > * Assigned/delegated tasks to each member which corresponded to the role they had chosen.
 > > > > * Used GitHub Discussions, Discord, and WhatsApp to communicate with my team(reminders of meetings, assignment of tasks) and other Project Managers. [Ada Discussion Board](https://github.com/orgs/COS-301/teams/ada)
+> > > _1. Developer Operations:_
+> > > > * Only 2 meetings were ever held and for 3 weeks there were no pull requests so I had nothing to do then expect for researching GitHub Actions and Workflow tests.
+> > > > * In the meeting held on the 23rd of March 2022, I alerted other Developer Operations that the API for the shorts had some errors which were then resolved. We also determined protocols for when the main repository isn't working [Protocols Document](https://user-images.githubusercontent.com/58931477/159882722-5a4f4409-b7ea-4655-88d6-cafcb70e3a57.png).
 
-> ## 2. Ms Rachel Hamilton [Business Analyst] - u20453478:
+> ## 2. Miss Rachel Hamilton [Business Analyst] - u20453478:
 > > ### Tasks:
 > > > * Formulate features from the given requirements.
 > > > * Formulating all the technical requirements for the company representative profile.
