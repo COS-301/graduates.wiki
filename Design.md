@@ -195,10 +195,12 @@ Dylan Pietersen ([@dylan2894](https://github.com/dylan2894))
 ### Overview:
 ### Documentation: 
     **Wireframes**
-![Student Profiles (Absolute final)](https://user-images.githubusercontent.com/94626748/159218171-0bf768e6-a1de-452e-bd2e-6004787839df.png)
+![Student Profiles](https://user-images.githubusercontent.com/94626748/160151421-174a3630-79b1-45b8-affe-c3e714e1b75d.png)
 
     **Mockups**
-![StudentProfile](https://user-images.githubusercontent.com/94626748/159219021-8af18562-38c1-4848-bfca-d90cb53acc5e.jpeg)
+![StdentProfile](https://user-images.githubusercontent.com/94626748/160151828-0ca1e365-c079-4844-aeee-13e4886685df.jpeg)
+
+
 
 **contributor** 
 Mohamed Nizhar Aboobaker ([@NYZCoder](https://github.com/NYZCoder))
