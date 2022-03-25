@@ -18,13 +18,13 @@ The current decision is to use AWS _ECS_ (Elastic Container Service) paired with
 
  ### Functional requirements:
 
- *R1:	Be able to host all technologies and systems required to deliver
+ * R1:	Be able to host all technologies and systems required to deliver
 
- *R2:	Set up the different environments for testing as well as final delivery
+ * R2:	Set up the different environments for testing as well as final delivery
 
- *R3:	Make sure UP integrations work on the hosting platform
+ * R3:	Make sure UP integrations work on the hosting platform
 
- *R4: Automated deployments.
+ * R4: Automated deployments.
 
 
 ## 3.The  non-functional requirements:
