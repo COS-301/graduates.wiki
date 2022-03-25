@@ -63,7 +63,21 @@
 > > ### Tasks: As the UI Engineer of the company representative profile, I was tasked with creating a representative page filled with mock data.
 > > ### Contributions:
 > > > Created a simple, placeholder, clickable website to showcase to the project manager. This includes the layout and design of the website in a representable format. It will change as more resources become available. Such as the final agreed upon theme of the website, API and UI Kit.
-> > > > _Navigation Bar_
+> > > > _Navigation Bar:_ Angular logo is used as a placeholder until official UP Graduates Logo is finalized.
+> > > > ![image](https://user-images.githubusercontent.com/100704268/160005478-dcb5e5b0-6b53-41fe-9e0f-0b914db42d88.png)
+> > > > _Navigation Bar Drop Down Menu_
+> > > > _Clickable drop down menu for more options_
+> > > > ![image](https://user-images.githubusercontent.com/100704268/160006307-b1245c0c-6634-4cb0-bf89-861bd32fe877.png)
+> > > > _User End Bar With Profile Picture_
+> > > > User end bar with profile picture, logout button, and a drop-down menu for users to edit their profile or go to their company’s profile. 
+> > > > ![image](https://user-images.githubusercontent.com/100704268/160006976-3a1174e1-ab63-436c-b008-e7e7655d51ed.png) 
+> > > > ![image](https://user-images.githubusercontent.com/100704268/160007019-181ceb56-0d7c-427a-be18-da63919fde07.png)
+> > > > _Welcome Poste_r
+> > > > A welcome poster with the representative’s picture. 
+> > > > <img src="https://user-images.githubusercontent.com/100704268/160008581-9cd0e4f3-8bcd-4f4a-9500-9d0b2651870f.png" height="400px" width="550px">
+> > > > _Representative Information _
+> > > > Boxes that contain information about the company representative.
+> > > > ![image](https://user-images.githubusercontent.com/100704268/160011944-d11f673b-55bf-48b3-9661-776224508395.png)
 > > ### Meetings:
 > > > Had a few meetings with my Project Manager. Short and concise, usually to fix a bug, workspace and edit the company representative page.
 > > > 21 March 2022: Meeting about NX Console, File Structure and Angular Storybook
