@@ -152,6 +152,3 @@ https://www.youtube.com/watch?v=FgnxcUQ5vho&t=99s
 ### Documentation
 This is however a very brief summary and there is a lot more to testing! Go to the documentation of Jest here: https://jestjs.io/docs/getting-started
 
-### Footer
-(if there is any errors in the Jest Summary or things you would like to add, feel free to do so) - Created by Cornel Coetzee, u20586737
-
