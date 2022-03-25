@@ -205,7 +205,8 @@ Company representatives will also be able to access graduate profiles when in ne
     * Project Manager: Thabo Chesane
     * Featured Group: R
     * Description:
-        * Notifications will be used in different aspects. A notifications tab where students can view posts by other student profiles.(in-app) A cv request notification for when a company requests to view the profile of the student. An upload notification to confirm the success of an upload by a user for example a document, photo or post.
+        * Notifications are used to give users feedback and visibility of the system status. Notifications will be used in different aspects. A notifications tab where students can view  requests by company and company representative profiles. (in-app) A request notification for when a company requests to view the profile of the student.
+
 
     * Functional requirements:
         * FR1: Students should be able to view all incoming notifications and their
