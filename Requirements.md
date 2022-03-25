@@ -70,6 +70,8 @@ Welcome to the Requirements Wiki!
     * Non-functional requirements:
         * NFR1 View password button
         * NFR2 Login feedback
+    * Acceptance Criteria
+        * AC All users should be able to login and register if they are a graduate or company wishing to scout graduates
 
 
 * Authorization (Domain: Identity, Role-Bases, Policy Driven):
