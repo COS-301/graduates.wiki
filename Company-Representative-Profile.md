@@ -72,12 +72,12 @@
 
 > > > > _User End Bar With Profile Picture:_ User end bar with profile picture, logout button, and a drop-down menu for users to edit their profile or go to their company’s profile. 
 > > > > ![image](https://user-images.githubusercontent.com/100704268/160006976-3a1174e1-ab63-436c-b008-e7e7655d51ed.png) 
+
 > > > > ![image](https://user-images.githubusercontent.com/100704268/160007019-181ceb56-0d7c-427a-be18-da63919fde07.png)
-> > > > _Welcome Poste_r
-> > > > A welcome poster with the representative’s picture. 
+
+> > > > _Welcome Poster:_ A welcome poster with the representative’s picture. 
 > > > > <img src="https://user-images.githubusercontent.com/100704268/160008581-9cd0e4f3-8bcd-4f4a-9500-9d0b2651870f.png" height="400px" width="550px">
-> > > > _Representative Information _
-> > > > Boxes that contain information about the company representative.
+> > > > _Representative Information:_ Boxes that contain information about the company representative.
 > > > > ![image](https://user-images.githubusercontent.com/100704268/160011944-d11f673b-55bf-48b3-9661-776224508395.png)
 
 > > ### Meetings:
