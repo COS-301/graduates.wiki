@@ -59,7 +59,7 @@
 > > > _1. Project Manager:_
 > > > > * Assisted Rachel Hamilton to create the SRS, Agape Mamphasa with the installation of the packages needed by the workspace, Ryan Broemer with guidance on the packages need for the workspace, how angular works since he had no experience with it, Lehlohonolo Sehako with Github issues such as Windows Subsystem for Linux SSH keys.
 > > > > * Made sure everyone in the team was assigned a role and added to the COS-301/graduates repo and their respective teams on  the repo.
-> > > > * Organized and managed group meetings. [Project board](https://github.com/COS-301/graduates/projects/3)
+> > > > * Organized and managed group meetings to update my team on new information that I got from Project Manager's meetings and to check their progress with their tasks. [Project board](https://github.com/COS-301/graduates/projects/3)
 > > > > * Assigned/delegated tasks to each member which corresponded to the role they had chosen.
 > > > > * Used GitHub Discussions, Discord, and WhatsApp to communicate with my team(reminders of meetings, assignment of tasks) and other Project Managers. [Ada Discussion Board](https://github.com/orgs/COS-301/teams/ada)
 
