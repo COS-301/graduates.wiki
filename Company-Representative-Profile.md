@@ -47,9 +47,11 @@
 
 > ## 2. Ms Rachel Hamilton [Business Analyst] - u20453478:
 > > ### Task:
-> > > 
+> > > * Formulating all the technical requirements for the company representative profile. 
+
 > > ### Contributions:
-> > > * 
+> > > * [SRS Document for Ada](https://github.com/COS-301/graduates/files/8346502/Ada.-SRS.pdf)
+> > > * [Ada Meetings and Other Documentation.pdf](https://github.com/COS-301/graduates/files/8346513/Ada.Meetings.and.Other.Documentation.pdf)
 
 > ## 3. Mr Sean Nkosi [Designer] - u19107383:
 > > ### Task:
