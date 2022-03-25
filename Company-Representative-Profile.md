@@ -50,6 +50,7 @@
 > > > > * Set deadlines for tasks to be completed and monitor the progress of team members to ensure deadlines are met.
 > > > > * Solve issues that team members are experiencing.
 > > > > * Wiki Document and Presentation.
+
 > > > _2. Developer Operations:_
 > > > > * Learn about Mono-repo CI GitHub Actions
 > > > > * Keep on an eye for my team's pull requests that can break the CI pipeline and fix the issues so that they can make into develop.
