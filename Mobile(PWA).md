@@ -76,6 +76,9 @@ After clarification and consent from Arne (Project Owner), I changed the format 
 _Overleaf Software Requirement Specification documentation:_   
 https://www.overleaf.com/read/mhxryzcsvxkx
 
+_Google Docs : Software Requirement Specification documentation:_
+https://docs.google.com/document/d/121c7XtMvi7nSINLU-k-p6JLkunscnRgn_9_Nge9l0kc/edit?usp=sharing 
+
 I implemented the use case diagram depicted above.
 
 _Meeting Minutes:_   
