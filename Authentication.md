@@ -1,63 +1,151 @@
 # Authentication Wiki
 
+## Introduction
+The feature that team Delphi is implementing is authentication. Using extensive research and by coordinating meetings and discussions, our team has been better able to understand and implement our feature. Authentication is a critical portion of the graduate portal as it is one of the first pages that is interacted with by a user. Authentication is also used extensively with other features. Team Delphi handles session identification, login, and registration which are vital and must be used to access the portal.
+
+Authentication consists of:
+
+Something you know (name, email, etc)
+
+Something you have (token)
+
+Something you are (biometrics)
+
+The aspects of “Something you know” and “Something you have” will be within the scope of our implementation of our feature.
+
+There are a plethora of approaches to session identification. After thorough research (noted in the research section below) we were led to token based authentication. We have decided on using a JSON Web Token (JWT) approach for our feature. JWT allows us to securely transmit information between parties as a JSON object. In order to store this object, we have decided to use Redis as an in-memory data structure store.
+
+An in-depth analysis of these options was conducted by Johan (See “Planning and different approaches to authentication” in Research, below)  to allow the team to make a decision. The final verdict was JWT, a token based authentication. 
+
+As documented in the following research section, the team has undergone meticulous, methodical and elaborate research, to inform every decision. This was done to find the best possible way to implement all functionality of the authentication feature. Our research will ensure a well-defined path of execution, resulting in an effective end-product. 
+
+
+## Research links:
+[Functional Requirements](https://docs.google.com/document/d/1-4C4H8Re0d8HAH5rneQdQQQU-NwKLXuiiPRyR35Em4A/edit?usp=sharing): This document displays our functional requirements.
+
+[Planning and different approaches to authentication](https://github.com/orgs/COS-301/teams/delphi/discussions/7): This document shows the different planning and thought process we used for deciding how to approach Authentication.
+
+[Working Mockup/UI design](https://www.figma.com/file/FvScm0UPKSRxdZ3zfNSwO8/Login%2FRegister?node-id=0%3A1): This UI design allows for a better understanding and more practical view on the design.
+
+[Github upstream and forking tutorial](https://youtu.be/deEYHVpE1c8): This youtube video allowed for the team to get a better understanding of how to use github and its many features.
+
+[OpenID Connect with NestJS](https://sdoxsee.github.io/blog/2020/02/05/cats-nest-nestjs-mongo-oidc.html): This webpage helped the team get a clearer view on OpenId and the commands to utilise it.
+
+[NestJS Documentation](https://docs.nestjs.com/security/authentication): This webpage assisted with using NestJS as well as its understanding of what the team could take advantage of.
+
+[GIT Commands](https://github.com/orgs/COS-301/teams/delphi/discussions/11): These Git commands were set up by Reece to help the team set up our repositories and speed the process up.
+
+[Formal Testing Plan](https://github.com/orgs/COS-301/teams/delphi/discussions/13): The final of the testing plan created by Johan for the team to see how he would be running his testing.
+
+[Proposed Testing plan (replaced by formal above)](https://github.com/orgs/COS-301/teams/delphi/discussions/9): The rough draft of the testing plan created by Johan.
+
+[Software Requirements Specification](https://docs.google.com/document/d/1inate2vT3PC9jR04g1TgZCwIIE5_DSLEsuDbFX5PsHk/view): The documentation is the rough draft of the software Requirements specification created by Damian.
+
+[Repository Data-access](https://docs.google.com/document/d/1dve-zOGic_iEy3HsTD4i4-LUm56pf1FGmGKJCTIx_qY/edit?usp=sharing): This document is the contract created by Leonardo about the functions created in the authentication features repository.
+
 ## Functional Requirements
-### Registration:
+### FR1: Registration
 This entails that the portal has an Email verification to make sure that the email is a student email when registering and not a random person trying to access the portal. The emails must also be checked to see if they are valid email addresses in use and not ‘dummy’ emails. The passwords of users need to meet a certain criteria for the users safety such as the passwords being a minimum 8 characters in length and containing at least 1 special character. The password also needs to be hashed and salted so the user's login details are encrypted and can not easily be stolen.
 
-### Login:
+Input: Enter Email, Name, Surname, and create a password.
+
+Process: Check the Email to be a student/company email and password follows standard.
+
+Output: The user will be logged in.
+
+### FR2: Login
 The login feature requires Email validation to ensure it is on the system for an existing user and that the email address is correct for a user. Passwords must also be checked to be correct and correspond if the email address is valid. A forgotten password system could potentially be in place in the case that the user forgets their password allowing them to recover it to login.
 
-### Session Identification/Tokens/AuthGuards:
-Session identification can be put in place to ensure that users are not taken advantage of such as a hacker using their session ID to use the portal for malicious purposes. We could potentially implement refresh tokens to stop this as the hacker would only have a certain amount of time before the token expires and a new one needs to be issued.
+Input: Enter Email and Password
+
+Process: Checks Email to ensure the user is registered and checks password to determine if it is correct to determine if it is the user.
+
+Output: The user will be logged in to the portal.
+
+### FR3: Session Identification/Tokens/AuthGuards
+Session identification can be put in place to ensure that users are not taken advantage of such as a hacker using their session ID to use the portal for malicious purposes. We could potentially implement refresh tokens to stop this as the hacker would only have a certain amount of time before the token expires and a new one needs to be issued. Provide an API to identify the session, that will allow for admins to check the session.
+
+Input: (There is no input the user would log in)
+
+Process: The user receives a session token
+
+Output: There is no output unless the session times out which will state the user has timed out.
+
+## Use case diagrams
+
+### Registration
+![Registration](https://user-images.githubusercontent.com/93526910/160109172-85a22523-4a77-4e83-94f6-36ece0e13d28.jpg)
+
+
+### Login
+![Login](https://user-images.githubusercontent.com/93526910/160109194-11a56077-0514-480d-bcb4-aa81a3aa9687.jpg)
+
+
+### Authentication
+![Authentication system](https://user-images.githubusercontent.com/93526910/160109206-3d9d7b59-8365-43d0-bc93-5aa281a10bb6.jpg)
+
 
 ## Non-Functional Requirements
-NFR1 View password button
 
-NFR2 Login feedback
+NFR1: View password button
+
+NFR2: Login feedback
+
+## Quality Requirements
+The Authentication features should reach a certain standard of reliability and availability when it comes to use. The features should be accessible at all times or at least while the graduate portal is active and the features should not fail in almost no circumstances. The registration, login and Session Identification should be secure and ensure that it will function as intended with no issues as this is the forefront of the portal which demands no errors to guarantee a good user experience. There should be as many guards as necessary to prevent human error as well as malicious tampering of these features.
+
+
+
 
 
 ## Components/Services
-### Reece Stephenson - u20431997 
+
+### Mr Reece Stephenson - u20431997 
 Project Manager, Designer
-Did design of the login/registration pages
+Managed team Delphi by planning and scheduling meetings. I managed my team on Github, added them all to the organisation and kept track of what each of my members were doing by using the Github boards that we created. I made sure they kept up a good working pace. Whenever a team member had problems I helped them get the right resources and information to be able to solve the problem. I communicated with my team on a regular basis in order to keep them up to date with changes to the repository. I spent time compiling documentation, and worked on my own tasks in a time-effective and efficient manner.
+I designed the login and registration pages by making the Initial wireframes of both of the pages, and turning these into mockups by using Figma. I added design documentation to the wiki and collaborated with all of the other designers to come up with the general design language of the website.
 
-### Damian Vermeulen - u20538945
+### Mr Damian Vermeulen - u20538945
 Business Analyst
-	Created the Software Requirements Specification as the main document to better illustrate what team Delphi features with a better understanding of our thought process on the features.
-	Setup the Functional Requirements for the team on what our defined features are with another document being the Feature Suggestions when all teams were still presenting features forward for consideration, with the Feature Story to decide how we should get around authentication as a feature. I have also assisted the project manager with other documents and tasks when needed. 
-	In Sprint 2 I will be completing the Software Requirements Specification with some edits and additional information to ensure it has all the information necessary to inform a reader on how we implemented the feature as well as thoughts about the development. I will also complete any other tasks or documents that we need during Sprint 2.
+Created the Software Requirements Specification as the main document to better illustrate what team Delphi features with a better understanding of our thought process on the features. I have had one meeting with the other Business analysts that lasted 25 minutes and multiple meetings with the project manager 1 on 1 about current work for about 2 hours in total meeting time.
+Setup the Functional Requirements for the team on what our defined features are with another document being the Feature Suggestions when all teams were still presenting features forward for consideration, with the Feature Story to decide how we should get around authentication as a feature. I have also assisted the project manager with other documents and tasks when needed. 
 
-### Rebecca Pillay - u17016534
-UI Engineer
-I created structural component hierarchy diagrams for each page of the login and registration system. This allows for easy translation of structure into code, once the UI Kit is established and Angular components are ready for integration. 
+
+### Miss Rebecca Pillay - u17016534
+UI Engineer 
+I created Structural Component Hierarchy Diagrams for each page of the login and registration system. This allows for easy translation of structure into code, once the UI Kit is established and Angular components are ready for integration. 
 Placeholder Angular Palette and Angular Material Theme was established. Before the discussion with the UI Engineers, themes and palettes were created to hone skills using the respective frameworks and work towards a clickable system at the soonest possible time.
-I researched NGXS and implementation with authentication UI, paying close attention to cookies and how they will be dealt with in the registration and login process. When a decision has been made on how to proceed (Angular Storybook compatibility etc.) and the UI Kit is defined, consolidation of the final UI for the authentication feature pages will take place and appropriate libraries will be created, to be ready for Sprint 2. 
+I researched NGXS and implementation with authentication UI, paying close attention to cookies and how they will be dealt with in the registration and login process. 
 
-### Mohammed Moola - u18197729
+### Mr Mohammed Moola - u18197729
 API Engineer
+Created the authentication feature library with NX Implemented the initial resolver and configured it to work with the GraphQL schema. Typescript decorators are also implemented to generate SDL from the class definition,following the code first approach.  
+Configured entities using the ObjectType decorator to define properties that will be present in  the database and graphQL schema. Hard coded data was used to display the properties of the API.
 
-
-### Mxolisi Mkanzi -
- Backend/Service Engineer- Created the structure for the Backend.
+### Mr Mxolisi Mkanzi - u18059326
+Backend/Service Engineer
+Created the structure for the Backend.
 Implemented the entities, commands and queries that will be required for user registration and authentication. I also researched how tokens can be created for authentication using Passport from NestJS.
 
+For sprint 2 I will be focusing on the implementation of user registration functionality and authentication that will create a token that will also be used by the authorization team for authorization. I am also planning to have a meeting with the authorization team to discuss what they would want from the token so I will implement the token generation in a way that will make the token to be used efficiently by the authorization team. We are also planning to talk to UP for authentication using Oauth.
 
-### Leonardo Wessels - u17229457
+### Mr Leonardo Wessels - u17229457
 Data Engineer
-Did Authentication Repository function contract documentation, this documentation defined the functionality that the database repository would provide while also giving information about attributes and issues with solutions or workarounds that are found. Created skeletons for the proposed functions in the authentication repository which will serve as a temporary guideline to help with the development of other features. Researched alternatives as back-ups to our proposed redis implementation. 
-For sprint 2 I will be looking at fleshing out the skeletons and providing their functionality. This means creating guidelines for using redis, defining the format of the JWT tokens and implement the actual user authentication functionality. 
-### Johan Smit - u20502126
-Tester
-Created a proposed testing plan document to serve as a basis for the discussion in the Testers’ meeting. It outlines the phases that tests would be performed on code segments and provided additional information on the various testing that needed to be done.
-After discussing Logging Protocols with other testers, I compiled the following document and also added it to the wiki Architecture section. This document expands and adjusts the proposed plan above, to become a formal procedure for testers to follow in assuring code works and is of good quality.
-I assisted with research into various authentication techniques, how it can be     performed and what can be used to accomplish our tasks. I compiled a document to assist our authentication team and to base further research and work off of.
-For sprint 2 I’ll be reviewing the tests being run and ensure that code is of high quality and problem-free, according to the laid out testing plan. I’ll log the tests accordingly and provide overall quality assurance for our feature as well as the integration with other teams and eventually end-to-end testing.
+Did Authentication Repository function contract documentation, this documentation defined the functionality that the database repository would provide while also giving information about attributes and issues with solutions or workarounds that are found. 
+Created skeletons for the proposed functions in the authentication repository which will serve as a temporary guideline to help with the development of other features. Researched alternatives as back-ups to our proposed Redis implementation. 
 
- ### Tshegofatsho Motlatle - u17066736
-Developer Operations:
+### Mr Johan Smit - u20502126
+Tester
+Created a proposed testing plan document to serve as a basis for the discussion in the Testers’ meeting. It outlines the phases that tests would be performed on code segments and provides additional information on the various testing that needed to be done.
+After discussing Logging Protocols with other testers, I compiled the following document and also added it to the wiki Architecture section. This document expands and adjusts the proposed plan above, to become a formal procedure for testers to follow in assuring code works and is of good quality.
+I assisted with research into various authentication techniques, how it can be performed and what can be used to accomplish our tasks. I compiled a document to assist our authentication team and to base further research and work off of.
+
+### Mr Tshegofatsho Motlatle - u17066736
+Developer Operations
 I had a meeting with the CI/CD team and did Research and planning for the github actions scripts that would be used to test all code before any pull request would be made to the repository.
-Managing and reviewing pull requests on github to ensure that the pipeline remains intact while continuing to push code the the repository.
+Managing and reviewing pull requests on github to ensure that the pipeline remains intact while continuing to push code to the repository.
 A meeting with other developer operations to establish operational protocol for pull requests and breakage of the pipeline.
+
 
 ## UI Engineer
 ### Component Structure Diagrams 
