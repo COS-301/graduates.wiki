@@ -68,6 +68,7 @@
 > > > > _Navigation Bar Drop Down Menu_
 > > > > _Clickable drop down menu for more options_
 > > > > ![image](https://user-images.githubusercontent.com/100704268/160006307-b1245c0c-6634-4cb0-bf89-861bd32fe877.png)
+
 > > > > _User End Bar With Profile Picture:_ User end bar with profile picture, logout button, and a drop-down menu for users to edit their profile or go to their company’s profile. 
 > > > > ![image](https://user-images.githubusercontent.com/100704268/160006976-3a1174e1-ab63-436c-b008-e7e7655d51ed.png) 
 > > > > ![image](https://user-images.githubusercontent.com/100704268/160007019-181ceb56-0d7c-427a-be18-da63919fde07.png)
