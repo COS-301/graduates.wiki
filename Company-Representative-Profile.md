@@ -81,7 +81,8 @@
 > > > > _Representative Information:_ Boxes that contain information about the company representative.
 > > > > ![image](https://user-images.githubusercontent.com/100704268/160011944-d11f673b-55bf-48b3-9661-776224508395.png)
 
-> > > > [Link to document with more information]:
+> > > > [Link to document with more information](https://github.com/COS-301/graduates/files/8346456/u20519517.-.UI.Engineering.Documentation.pdf)
+
 
 > > ### Meetings:
 > > > Had a few meetings with my Project Manager. Short and concise, usually to fix a bug, workspace and edit the company representative page.
