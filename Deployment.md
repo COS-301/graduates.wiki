@@ -30,18 +30,18 @@ The current decision is to use AWS _ECS_ (Elastic Container Service) paired with
 ### Sboniso Masilela (Project Manager)- u10416260
 
 
-•	As a project manager I’ve made sure that my team delivers their tasks
-•	Provide the support they need to complete their tasks, this includes planning, organizing and directing specific projects components.
-•	Responsible for scheduling all meetings to track progress of the team, discuss challenges and congratulate and encourage them.
-•	Responsible as well to arrange meetings with other teams to answer and give direction on a specific issue related to that team’s feature based on 
+*	As a project manager I’ve made sure that my team delivers their tasks
+*	Provide the support they need to complete their tasks, this includes planning, organizing and directing specific projects components.
+*	Responsible for scheduling all meetings to track progress of the team, discuss challenges and congratulate and encourage them.
+*	Responsible as well to arrange meetings with other teams to answer and give direction on a specific issue related to that team’s feature based on 
         questions my team had, but first I will find out myself and if the answer needs more elaboration, then I organize the meeting to address it.
-•	Assisted team members that were struggling with a certain work by providing direction where I can or team them up with a team member that 
+*	Assisted team members that were struggling with a certain work by providing direction where I can or team them up with a team member that 
         understand it better to help.
-•	Created our Project board and the tickets that goes with it and assign them to members accordingly.
-•	Anything that is needed from my team by other teams I am the first point of contact and make sure that I provide them with the right resource to 
+*	Created our Project board and the tickets that goes with it and assign them to members accordingly.
+*	Anything that is needed from my team by other teams I am the first point of contact and make sure that I provide them with the right resource to 
         attend to the query.
-•	Protected my team from distractions
-•	Determining what is within our scope.
+*	Protected my team from distractions
+*	Determining what is within our scope.
 
 
 ### Henri Van der Grijp (Business Analyst)  - u19126353
