@@ -1,2 +1,18 @@
 
+![Mini Project Assignment 1_page-0001](https://user-images.githubusercontent.com/92906455/160045283-d09bf9df-608c-4194-a48d-b5828d9d7084.jpg)
+![Mini Project Assignment 1_page-0002](https://user-images.githubusercontent.com/92906455/160045298-e5b7f51c-3c21-4cd9-89a9-e101f562c361.jpg)
+![Mini Project Assignment 1_page-0003](https://user-images.githubusercontent.com/92906455/160045301-270d1a05-378c-4a5b-9292-496d54151ea2.jpg)
+![Mini Project Assignment 1_page-0004](https://user-images.githubusercontent.com/92906455/160045304-3227a846-d6d3-4430-8ef7-0b1a0ce15435.jpg)
+![Mini Project Assignment 1_page-0005](https://user-images.githubusercontent.com/92906455/160045313-fb002cd3-b6ce-41f1-8787-59e619c216b4.jpg)
+![Mini Project Assignment 1_page-0006](https://user-images.githubusercontent.com/92906455/160045318-cd17ff40-7c17-4c4a-8263-e5287c518c31.jpg)
+![Mini Project Assignment 1_page-0007](https://user-images.githubusercontent.com/92906455/160045323-b78d6e48-c949-48d7-bb55-7f0ee3db3ccf.jpg)
+![Mini Project Assignment 1_page-0008](https://user-images.githubusercontent.com/92906455/160045329-76238c20-ee83-4d8a-9faf-4cbc306e9586.jpg)
+![Mini Project Assignment 1_page-0009](https://user-images.githubusercontent.com/92906455/160045332-0cb4da6f-5ad3-4281-93d9-2224785a5aea.jpg)
+![Mini Project Assignment 1_page-0010](https://user-images.githubusercontent.com/92906455/160045334-95cd0734-f9ba-43e5-a7ac-f68eea0df50b.jpg)
+![Mini Project Assignment 1_page-0011](https://user-images.githubusercontent.com/92906455/160045338-0380cde0-48f2-4f63-92ae-848233d378fd.jpg)
+![Mini Project Assignment 1_page-0012](https://user-images.githubusercontent.com/92906455/160045341-84483723-8cf5-40e8-be5e-e9f4de801dcb.jpg)
+![Mini Project Assignment 1_page-0013](https://user-images.githubusercontent.com/92906455/160045346-f96249eb-4689-4e57-a7dd-72a02f0986fb.jpg)
+![Mini Project Assignment 1_page-0014](https://user-images.githubusercontent.com/92906455/160045351-59cbdd8a-b399-4b28-8b08-87360709e5fa.jpg)
+![Mini Project Assignment 1_page-0015](https://user-images.githubusercontent.com/92906455/160045352-5bc9a6ac-7829-4ac1-a70d-782df14c884c.jpg)
+![Mini Project Assignment 1_page-0016](https://user-images.githubusercontent.com/92906455/160045353-32cff568-88c2-4de3-8be1-02634bbeae7c.jpg)
 
