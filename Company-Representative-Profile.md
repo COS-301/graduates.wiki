@@ -42,13 +42,22 @@
 > 7. Services Engineer of Ada must use NestJS and CQRS to complete this project.
 
 # **Components/Services**
-> ## 1. Mr Isheanesu Joseph Dzingirai [Project Manager] - u20536951: 
+> ## 1. Mr Isheanesu Joseph Dzingirai [Project Manager and Developer Operations] - u20536951: 
 > > ### Tasks:
+> > > 1. Project Manager:
+> > > > * Assign each individual member in my team as role (E.g. API Engineer).
+> > > > * Planning on what needs to be done for the company representative profile in the first sprint (with Business Analyst).
+> > > > * Set deadlines for tasks to be completed and monitor the progress of team members to ensure deadlines are met.
+> > > > * Solve issues that team members are experiencing.
+> > > > * Wiki Document and Presentation
+> > > 2. Developer Operations:
 > > ### Contributions:
+> > > _1. Project Manager:_
+
 > > > * Was responsible for the management of all the roles in the Ada team. [Project board](https://github.com/COS-301/graduates/projects/3)
 > > > * Organized and managed group meetings. [Project board](https://github.com/COS-301/graduates/projects/3)
 > > > * Assigned roles to team members and delegated tasks according to roles.
-> > > * 
+> > > * Used GitHub Discussions, Discord, and WhatsApp to communicate with my team(reminders of meetings, assignment of tasks) and other Project Managers. 
 
 > ## 2. Ms Rachel Hamilton [Business Analyst] - u20453478:
 > > ### Tasks:
