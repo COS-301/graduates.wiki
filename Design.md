@@ -357,15 +357,26 @@ Mumtaz Malik (@MumtazMalik01)
 
 ## 12. Stories (reels page)
 ### Overview: 
-This Feature will allow the user to upload a short video clip or image. Their upload will be presented on a an reels explore page. A user will have the option to remove their own posts and report any innapropriate content of other users. 
+This feature will allow the user to upload a short video clip or image and add tags. Their upload will be presented on the reels explore page. A user will have the option to remove their own posts and report any inappropriate content of other users. 
 ### Documentation:
-    **Wireframes**
     **Mockups**
+#### Desktop:
+
+![Stroies Explore](https://user-images.githubusercontent.com/93826822/161035611-1aa755ea-9aae-4acb-ac6a-263a48295239.png)
+
+![Story Selected](https://user-images.githubusercontent.com/93826822/161034903-d66d6103-fa83-4e9c-89a2-5e2a867ac451.png)
+![Pop Ups](https://user-images.githubusercontent.com/93826822/161037659-3c050727-679b-4391-a680-bc1ac07cd2fa.png)
+
+#### Mobile:
+
+![Mobile View](https://user-images.githubusercontent.com/93826822/161039132-0e8fcb47-dc05-4625-9a23-d19bbfa55362.png)
 
 
-**contributor** 
+**contributors** 
 D. Whiteford M.Gotte
+
 ## 13. Notifications
+
 
 ### Overview: 
 Notifications will be used in different aspects such as sign up and email validation through the use of emails. A notifications tab where students can view posts by other student profiles.(in-app) A CV request notification for when a company requests to view the profile of the student. An upload notification to confirm the success of an upload by a user for example a document, photo or post.
