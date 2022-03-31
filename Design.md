@@ -356,13 +356,15 @@ Mobile:
 Mumtaz Malik (@MumtazMalik01)
 
 ## 12. Stories (reels page)
-
-### Overview:
+### Overview: 
+This Feature will allow the user to upload a short video clip or image. Their upload will be presented on a an reels explore page. A user will have the option to remove their own posts and report any innapropriate content of other users. 
 ### Documentation:
     **Wireframes**
     **Mockups**
-**contributor** 
 
+
+**contributor** 
+D. Whiteford M.Gotte
 ## 13. Notifications
 
 ### Overview: 
