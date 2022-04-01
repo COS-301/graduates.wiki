@@ -13,4 +13,5 @@ This is the documentation following the SRS format
 
 [SRS Document for Feature Group Ada.pdf](https://github.com/COS-301/graduates/files/8346084/SRS.Document.for.Feature.Group.Ada.pdf)
 
+[Student Profiles SRS Documentation.pdf](https://github.com/COS-301/graduates/files/8400554/Student.Profiles.SRS.Documentation.pdf)
 
