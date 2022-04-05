@@ -91,7 +91,7 @@
 > > ### Contributions:
 > > > Wireframes for the User Interface.
 > > > ![Company_Representative Profile](https://user-images.githubusercontent.com/93042354/160027921-8475cff3-88b1-4d21-9bf1-a1493854df39.JPG)
-> > > ![Company_Representative Profile - Mobile](https://github.com/COS-301/graduates/wiki/Company-Representative-Profile)
+> > > ![image](https://user-images.githubusercontent.com/73448777/161800435-3f217169-7d80-4746-8b56-fc6efc9ba36c.png))
 > > ### Meeting(s):
 > > > * 11 March 2022 (09:30 - 10:05)
 > > > * 14 March 2022 (13:30 - 14:02)
