@@ -5,10 +5,10 @@ The purpose of the Mobile Feature is to ensure that the UP Computer Science Grad
 
 ## 2. Functional Requirements
 * Once the user opens the graduates portal, they must be able to install the web app and thereafter access it on their device.
-  - the web app should have a web manifest with the correct fields  
-  - the web app should have a secure HTTPS domain  
-  - the web app should have an icon to represent it on the users device  
-  - the web app should have a registered service worker    
+  - the web app must have a web manifest with the correct fields  
+  - the web app must have a secure HTTPS domain  
+  - the web app must have an icon to represent it on the users device  
+  - the web app must have a registered service worker    
  
 * When the web app is opened the user must have an experience on par with a mobile app.   
   - the web app should have a simple installation process 
