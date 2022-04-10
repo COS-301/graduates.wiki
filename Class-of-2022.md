@@ -150,7 +150,7 @@ Welcome to the Class of 2022 Wiki!
 
     * Tester – 
 
-    * UI Engineer – 
+    * UI Engineer – Ruben Brits
 
 * Pascal
 
