@@ -18,6 +18,6 @@
 ***
 ## Verifying the Student Email
 ## Getting the Student Details
-## Verifying if Student is CS
+## Verifying if Student is an IT Student
 ## Getting Academic Record
 ## Getting Degree
