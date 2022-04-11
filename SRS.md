@@ -15,3 +15,5 @@ This is the documentation following the SRS format
 
 [Student Profiles SRS Documentation.pdf](https://github.com/COS-301/graduates/files/8400554/Student.Profiles.SRS.Documentation.pdf)
 
+[SRS Document for Company Explore - Cobol.pdf](https://github.com/COS-301/graduates/files/8464226/SRS.Document.for.Company.Explore.-.Cobol.pdf)
+
