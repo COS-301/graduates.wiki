@@ -95,7 +95,7 @@ Welcome to the Class of 2022 Wiki!
 
     * UI Engineer - Wesley Pachai
 
-    * DevOps - Brett du Plessis
+    * Developer Operations - Brett du Plessis
 
     * Tester - Awelani Murovhi
 
