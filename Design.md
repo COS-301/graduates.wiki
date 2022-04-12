@@ -389,6 +389,9 @@ Notifications will be used in different aspects such as sign up and email valida
 **Using UI Kit 2.0 and Mobile version respectively**
 ![image](https://user-images.githubusercontent.com/100368346/159452986-d8deef8c-2a34-4064-bef1-f1d7e4cc0aa3.png)
 ![image](https://user-images.githubusercontent.com/100368346/159456070-dcb82084-bfcb-491e-8341-25be40d10cde.png)
+**Mockups for Student Requests/Student Responses.**
+![image](https://user-images.githubusercontent.com/100368346/162901950-943f4d37-9766-4a2c-ab86-49829fb5e01e.png)
+![image](https://user-images.githubusercontent.com/100368346/162901962-9dd9c047-23fe-4132-81f1-9aaccf5ef427.png)
 
 **Contributor:** 
 Aryan Ramnand (@Aramnand)
