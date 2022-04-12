@@ -15,7 +15,9 @@ The aspects of “Something you know” and “Something you have” will be wit
 
 There are a plethora of approaches to session identification. After thorough research (noted in the research section below) we were led to token based authentication. We have decided on using a JSON Web Token (JWT) approach for our feature. JWT allows us to securely transmit information between parties as a JSON object. In order to store this object, we have decided to use Redis as an in-memory data structure store.
 
-An in-depth analysis of these options was conducted by Johan (See “Planning and different approaches to authentication” in Research, below)  to allow the team to make a decision. The final verdict was JWT, a token based authentication. 
+For Session identification we had decided to go with OAuth when it came to authenticating student accounts. OAuth allowed the team to check email address if they were genuine Gmail University of Pretoria student accounts. This makes for an easier time authenticating students as Google will authenticate the Gmail accounts and provide us with information on whether they are student accounts from the University of Pretoria or not.
+
+An in-depth analysis of these options was conducted by Johan (See “Planning and different approaches to authentication” in Research, below)  to allow the team to make a decision. The team then, after some consultation with the Project Owners we came to understand that using OAuth for authenticating students would be the ideal solution.
 
 As documented in the following research section, the team has undergone meticulous, methodical and elaborate research, to inform every decision. This was done to find the best possible way to implement all functionality of the authentication feature. Our research will ensure a well-defined path of execution, resulting in an effective end-product. 
 
@@ -63,7 +65,7 @@ Process: Checks Email to ensure the user is registered and checks password to de
 Output: The user will be logged in to the portal.
 
 ### FR3: Session Identification/Tokens/AuthGuards
-Session identification can be put in place to ensure that users are not taken advantage of such as a hacker using their session ID to use the portal for malicious purposes. We could potentially implement refresh tokens to stop this as the hacker would only have a certain amount of time before the token expires and a new one needs to be issued. Provide an API to identify the session, that will allow for admins to check the session.
+Session identification can be put in place to ensure that users are not taken advantage of such as a hacker using their session ID to use the portal for malicious purposes. We could potentially implement refresh tokens to stop this as the hacker would only have a certain amount of time before the token expires and a new one needs to be issued. Provide an API to identify the session, that will allow for admins to check the session. When Creating an account the email will be checked with OAuth to determine if the Gmail account is a University of Pretoria student account or if its another email that should not be allowed to create an account.
 
 Input: (There is no input the user would log in)
 
