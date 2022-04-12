@@ -22,8 +22,12 @@ The following document describes the process which you need to go through in ord
 2. More details on steps to follow in next Sprints.
 
 ## 5. Protocol for logging tests:
+**Naming**  
+The log files should be named as follows: *PR* followed by the PR number, e.g., for PR#91, the log name would be *PR91*.
+
 **Format:**
 ```
+PR Number:           91
 Commit Hash:         42eeff
 Status: 	     Passed/Failed
 Date:		     yyyy/mm/dd
