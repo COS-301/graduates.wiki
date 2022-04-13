@@ -10,6 +10,7 @@
 1. This feature shall maintain student privacy when retrieving data from UP.
 2. This feature shall ask for a student's consent before retrieving data.
 ## Diagrams
+![Graduate's Personal Details drawio](https://user-images.githubusercontent.com/94800625/163277149-f86d7f31-0d4d-4c51-8af2-63d74b6d7d10.png)
 
 ## Function and API Documentation
 ## Database Structure
