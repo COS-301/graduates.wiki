@@ -12,7 +12,11 @@
 ## Diagrams
 ![Graduate's Personal Details drawio](https://user-images.githubusercontent.com/94800625/163277149-f86d7f31-0d4d-4c51-8af2-63d74b6d7d10.png)
 
-https://github.com/COS-301/graduates/issues/547#issuecomment-1098530855
+![Academic Details drawio](https://user-images.githubusercontent.com/94800625/163278285-9e90b277-3a76-4558-bc1d-eff8469b6943.png)
+
+![Qualification drawio](https://user-images.githubusercontent.com/94800625/163278316-2bf16931-537a-4ab1-97ff-f282fbb1c4e5.png)
+
+![UP Integration drawio](https://user-images.githubusercontent.com/94800625/163278350-21e85bfc-f5cc-457e-bba9-e4c4a1082de2.png)
 ## Function and API Documentation
 ## Database Structure
 ## Testing
