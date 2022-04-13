@@ -2,12 +2,15 @@
 # Welcome to the Architecture Wiki!
 
 ## Table Of Contents
-1. [Project Layout](#Test-Heading)
-    - 1.1 [High Level Overview](#high-level-overview)
-    - 1.2 [Apps](#apps)
-    - 1.3 [Libs](#libs)
-    - 1.4 [Prisma](#prisma)
-    - 1.5 [Tools](#tools)
+1. [Project Overview](#project-overview)
+    - 1.1 [Project Architecture](#project-architecture)
+      - 1.1.1 [Architecture Overview](#architecture-overview)
+    - 1.2 [Project Layout](#project-layout)
+      - 1.2.1 [High Level Overview](#high-level-overview)
+      - 1.2.2 [Apps](#apps)
+      - 1.2.3 [Libs](#libs)
+      - 1.2.4 [Prisma](#prisma)
+      - 1.2.5 [Tools](#tools)
 2. [Design Architecture](#design-architecture)
 3. [UI Architecture](#ui-architecture)
     - 3.1 [Shared Styling](#styling)
@@ -45,6 +48,14 @@
      - 7.1 [Git-Actions](#git-actions)
      - 7.2 [Subsystems](#subsystems)
 8. [Testing Architecture](#testing-architecture)
+
+# Project Overview
+## Project Architecture
+### Architecture Overview
+
+![N-Tier Architecture](https://user-images.githubusercontent.com/29174023/163147103-d4e610bc-56bf-4c5f-9ff2-daefd10b4eab.png)
+
+The project will follow a N-tier architecture pattern, it consists of Presentation Layer, API Layer, Service Layer and Data Layer. The client interacts with the service layer which will then generate requests which will then be pushed through the various layers which will then process the request and then respond back to the presentation layer which will then be viewed by the client.
 
 ## Project Layout
 ### High Level Overview
@@ -276,6 +287,14 @@ Other important features of Selects to keep in mind are Lazy selectors, joining 
 
 ## Service Architecture
 The service layer for this project is where all the relevant business logic will live and will also be responsible for bridging the gap between the controllers(API) level and the database repositories. This layer will follow the **CQRS** pattern, also known as the Command and Query Responsibility Segregation pattern. The main goal of this pattern is to separate read and update operations on some data store, in the context of our application this will be our database. The read operations on the data store will be represented by queries and the update operations will be represented as commands. Queries are responsible for generating so called DTO entities, also known as Data Transfer Objects. To make these queries and commands more reactive these will then be used in the context of events.
+
+An example of the CQRS pattern in a layered architecture is given by:
+
+![Service Architecture - Non Reactive](https://user-images.githubusercontent.com/29174023/163143043-75ee957d-e4b2-4be2-9bea-9d51aad3ec63.png)
+
+But as mentioned before this is not a very reactive architecture, so we introduce the notion of events to allow the system the ability to respond and create "events".
+
+
 
 ### NestJS CQRS
 The NestJS framework provides a module to aid in the implementation of this pattern. This is module allows us to create commands and queries which can then be dispatched from the services layer or directly from the controllers if needed. 
