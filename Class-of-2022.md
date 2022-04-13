@@ -223,21 +223,21 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Estian Nel
 
-    * Business Analyst – 
+    * Business Analyst – Juwairiah Carrim
 
-    * API Engineer – 
+    * API Engineer – Moloko Magwai
 
-    * Data Engineer – 
+    * Data Engineer – Yaasir Barmania
 
-    * Designer – 
+    * Designer – Mumtaz Malik
 
-    * Developer Operations – 
+    * Developer Operations – Regan Shen
 
-    * Service Engineer – 
+    * Service Engineer – Ryan Healy
 
-    * Tester – 
+    * Tester – Regan Shen
 
-    * UI Engineer – 
+    * UI Engineer – Dylan Spies
 
 * Ruby
 
