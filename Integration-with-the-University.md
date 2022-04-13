@@ -12,6 +12,7 @@
 ## Diagrams
 ![Graduate's Personal Details drawio](https://user-images.githubusercontent.com/94800625/163277149-f86d7f31-0d4d-4c51-8af2-63d74b6d7d10.png)
 
+https://github.com/COS-301/graduates/issues/547#issuecomment-1098530855
 ## Function and API Documentation
 ## Database Structure
 ## Testing
