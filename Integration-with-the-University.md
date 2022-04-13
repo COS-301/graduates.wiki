@@ -10,6 +10,7 @@
 1. This feature shall maintain student privacy when retrieving data from UP.
 2. This feature shall ask for a student's consent before retrieving data.
 ## Diagrams
+
 ## Function and API Documentation
 ## Database Structure
 ## Testing
