@@ -19,6 +19,12 @@ Additionally the storage feature will be integrated into numerous other features
     *  Feature must contain a user-friendly interface to allow administrator profiles to moderate the database. This includes letting the admin upload 
        and delete student’s files when necessary.
 
+
+<img width="465" alt="Use Case" src="https://user-images.githubusercontent.com/87081316/163459917-5ea0d9c3-ca84-4d47-895a-d4a5b1fdf378.PNG">
+
+
+
+
 ## 3. Non-Functional Requirements
 ### 3.1.1. Quality requirements
 - Security - The files uploaded must be stored securely in a database outside the reach of users who are not authorized to view such information.
@@ -29,14 +35,10 @@ Additionally the storage feature will be integrated into numerous other features
 * The database must be operating and available +90% of the time, a dysfunctional database will not make the student portal very usable.
 Team Members & Roles (Sprint 1)
 
+## 4.Contracts
 
 
-
-
-
-
-
-## 4.Team Members & Roles (Sprint 1)
+## 5.Team Members & Roles (Sprint 1)
 - Project Manager - Zoe May Liebenberg
 - Business Analyst - Christian Kenan Devraj
 - Designer - GO Olumayowa Shoderu
@@ -47,7 +49,7 @@ Team Members & Roles (Sprint 1)
 - Testers - Simphiwe Ndlovu
 - Developer Operations - Lindinkosi Kunene
 
-## 5. Components/Services of our Feature
+## 6. Components/Services of our Feature
 ### Progress/Responsibilities of Team Members
 #### Project Manager - Zoe May Liebenberg
 #### u20444738
@@ -121,7 +123,7 @@ My responsibilities as the person in charge of the developer operations for the 
 - Fixing any issues caused by a PR made by a team member and helping the other dev ops with pipeline breaks for their teams. We were also tasked with consulting the CI/CD team before making any reverts in the develop branch.
 - As a dev op most of our work (pertaining to maintaining the pipeline) started this week and will continue into the second sprint. And as such I will be continuing with this role into the second sprint to ensure smooth operations from our side.
 
-## 6. Meetings
+## 7. Meetings
 
 | Date | Meeting Duration | General Meeting Agenda |
 | --- | --- | --- |
@@ -136,7 +138,7 @@ My responsibilities as the person in charge of the developer operations for the 
 | 15/03/2022 | 40 minutes | Project boards |
 | 22/03/2022 | 27minutes | Preparation for end of Sprint 1 |
 
-## 7. Acceptance Criteria
+## 8. Acceptance Criteria
 
 The storage feature provides a backbone for the entire Mini-Project as a core functional requirement is data upload/retrieval by the respective users. With this fact in mind, we have set significant acceptance criteria before the release of this feature:
 - Data upload/retrieval must have a near perfect success rate, when users use our feature there must be minimal errors when interacting with the database through the API. Any errors in the regard must be caught and the user must be notified of the issue immediately.
