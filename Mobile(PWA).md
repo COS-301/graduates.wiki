@@ -11,12 +11,12 @@ The purpose of the Mobile Feature is to ensure that the UP Computer Science Grad
   - the web app must have a registered service worker    
  
 * When the web app is opened the user must have an experience on par with a mobile app.   
-  - the web app should have a simple installation process 
+  - the web app must have a simple installation process 
 
 * The web app should be responsive to any screen size, meaning that the UI (User Interface) should fit on any device, thus the user should have the ability of opening the web app on any of their devices. (With regard to the first version of the web app, the web app must be responsive to a generic device (ie. smartphones)).  
-  - icons and images: the web app should ensure that icons and images of the generic device of the appropriate size are retrieved.
+  - icons and images: the web app must ensure that icons and images of the generic device of the appropriate size are retrieved.
   
-* The web app must work independent of internet connection (ie. work offline or at low network quality). The user should be able to revisit or browse sites they have once visited, even when internet connection is critical.   
+* The web app must work independent of internet connection (ie. work offline or at low network quality). The user must be able to revisit or browse sites they have once visited, even when internet connection is critical.   
   - the web app must have a cached shell to load when offline.
 * All of the features of the web app must function as expected on a mobile app. 
 
@@ -27,7 +27,7 @@ The purpose of the Mobile Feature is to ensure that the UP Computer Science Grad
 ![image](https://user-images.githubusercontent.com/93667417/159969011-3db72a92-393d-4616-bcf6-48dd648c8aed.png)
 
 ## 3. Non-functional Requirements
-* The web app must be linkable, the user should have the ability to link to the web app using a specific URL without the need for an app store or a complicated installation procedure.  
+* The web app must be linkable, the user must have the ability to link to the web app using a specific URL without the need for an app store or a complicated installation procedure.  
 * The web app must have a look that aligns with the User Interface of the graduates portal.
 * Performance:  The performance of the web app must be similar to that of a mobile app, hence the user experience should be similar. The following metrics can be considered to ensure the web app performs optimally:   
     - Time to interactive: The time it takes from when the application loads to the user being able to interact with it should be under 3.8 seconds
