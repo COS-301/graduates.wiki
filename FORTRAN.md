@@ -29,6 +29,13 @@ Additionally the storage feature will be integrated into numerous other features
 * The database must be operating and available +90% of the time, a dysfunctional database will not make the student portal very usable.
 Team Members & Roles (Sprint 1)
 
+<img width="347" alt="301 Use Case" src="https://user-images.githubusercontent.com/87081316/163357622-9d04055c-c923-4226-83b4-f2cc2f0e9763.PNG">
+
+
+
+
+
+
 ## 4.Team Members & Roles (Sprint 1)
 - Project Manager - Zoe May Liebenberg
 - Business Analyst - Christian Kenan Devraj
