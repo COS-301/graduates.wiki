@@ -86,6 +86,7 @@
 > > > > 2.  [Ada Meetings and Other Documentation.pdf](https://github.com/COS-301/graduates/files/8346513/Ada.Meetings.and.Other.Documentation.pdf)
 > > > * Assisted Project manager in gathering information for the wiki.
 > > > * Assisted Project manager in making changes and editing the wiki.
+> > > * Assisted Project manager in compiling the wiki.
 
 > ## 3. Mr Sean Nkosi [Designer] - u19107383:
 > > ### Task:
