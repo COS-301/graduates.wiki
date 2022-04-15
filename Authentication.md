@@ -65,7 +65,7 @@ Process: Checks Email to ensure the user is registered and checks password to de
 Output: The user will be logged in to the portal.
 
 ### FR3: Session Identification/Tokens/AuthGuards
-Session identification can be put in place to ensure that users are not taken advantage of such as a hacker using their session ID to use the portal for malicious purposes. We could potentially implement refresh tokens to stop this as the hacker would only have a certain amount of time before the token expires and a new one needs to be issued. Provide an API to identify the session, that will allow for admins to check the session. When Creating an account the email will be checked with OAuth to determine if the Gmail account is a University of Pretoria student account or if its another email that should not be allowed to create an account.
+Session identification can be put in place to ensure that users are not taken advantage of such as a hacker using their session ID to use the portal for malicious purposes. We could potentially implement refresh tokens to stop this as the hacker would only have a certain amount of time before the token expires and a new one needs to be issued. Provide an API to identify the session, that will allow for admins to check the session. When Creating an account the email will be checked with OAuth to determine if the Gmail account is a University of Pretoria student account or if its another email that should not be allowed to create an account. When a user is logging in they will receive a JWT (JSON Web token) to authenticate them during their user session.
 
 Input: (There is no input the user would log in)
 
