@@ -76,15 +76,16 @@ Output: There is no output unless the session times out which will state the use
 ## Use case diagrams
 
 ### Registration
-![Registration](https://user-images.githubusercontent.com/93526910/160109172-85a22523-4a77-4e83-94f6-36ece0e13d28.jpg)
+![Registration](https://user-images.githubusercontent.com/93526910/163652407-0d3ffbde-325e-435e-b925-27021ab81e03.jpg)
 
 
 ### Login
-![Login](https://user-images.githubusercontent.com/93526910/160109194-11a56077-0514-480d-bcb4-aa81a3aa9687.jpg)
+![Login](https://user-images.githubusercontent.com/93526910/163652416-8f0ff154-3b4d-4122-8aaf-1ddc4e5ec8e7.jpg)
 
 
 ### Authentication
-![Authentication system](https://user-images.githubusercontent.com/93526910/160109206-3d9d7b59-8365-43d0-bc93-5aa281a10bb6.jpg)
+![Authentication system](https://user-images.githubusercontent.com/93526910/163652425-76efa7fc-4e8b-4b33-af3b-b5deca0a9991.jpg)
+
 
 
 ## Non-Functional Requirements
