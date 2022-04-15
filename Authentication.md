@@ -148,6 +148,11 @@ I had a meeting with the CI/CD team and did Research and planning for the github
 Managing and reviewing pull requests on github to ensure that the pipeline remains intact while continuing to push code to the repository.
 A meeting with other developer operations to establish operational protocol for pull requests and breakage of the pipeline.
 
+## Acceptance Criteria
+Authentication as a feature holds much importance in the scope of this project. This feature sets up users for the Graduate portal in which they will register, login and be assigned a session token. Authentication needs to hold a certain standard for it to be a functional feature that can be used well in the system that has been created.
+* Registration must check to see if users are students of the University of Pretoria for the sake on integrity.
+* Login must accurately assign the correct token to the user who has logged in.
+* Users data must be secure during the registration to ensure it is not used maliciously.
 
 ## UI Engineer
 ### Component Structure Diagrams 
