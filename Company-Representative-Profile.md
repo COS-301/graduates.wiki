@@ -9,21 +9,25 @@
 
 # **Functional Requirements and Use Case Diagram**
 > ## Functional Requirements:
-> _Note:_ Most of the functional requirements will be satisfied in the second sprint due to the need to collaborate with other feature teams.
-> > 1. The company representative must have the ability to create a profile.
-> > 2. The company representative must have the ability to delete a profile.
-> > 3. The company representative must have the ability to edit the profile.
-> > > * add/remove media (profile picture, company logo, company feature videos) 
+> > 1. The system must allow the the company representative to have the ability to delete a profile.
+> > 2. The system must allow the the company representative to have the ability to edit the profile.
 > > > * add/remove basic profile information
-> > > * add/remove links 
-> > > * add/remove company contact details (email, phone number, branch locations) 
-> > > * add a short Company description 
 > > > * general information on the company representative
-> > 4. The profile must include a private interface that only the company representatives can see which stores their prospective graduates they have scouted.
-> > 5. The company representative must have the ability to contact graduates they have scouted.
-> > 6. The profile must be graduate oriented, thus showing information related to the student.
+> > 3. The system must allow the company representative to add a prospective student to the userScouted table
+> > 4. The system must allow the the profile to be graduate oriented, thus showing information related to the representative.
 > ## Use Case Diagram:
 > > ![Use Case Diagram](https://user-images.githubusercontent.com/93042354/159913904-da4a37fa-a285-4c7f-b5fd-a1bc8ac11a29.PNG)
+
+# **Optional Requirements**
+> ## Quality Requirements:
+> > 1. The system must allow the company representative to have the ability to create a profile.
+> > 2. The system must allow the the company representative to have the ability to edit the profile.
+> > > * add/remove media (profile picture, company logo, company feature videos) 
+> > > * add/remove company contact details (email, phone number, branch locations) 
+> > > * add a short Company description 
+> > 3. The system must allow  the representative to explore students.
+
+
 
 # **Non-Functional Requirements**
 > ## Quality Requirements:
@@ -84,6 +88,7 @@
 > > > > 1.  [SRS Document for Ada](https://github.com/COS-301/graduates/files/8346502/Ada.-SRS.pdf)
 > > > > 2.  [Ada Meetings and Other Documentation.pdf](https://github.com/COS-301/graduates/files/8346513/Ada.Meetings.and.Other.Documentation.pdf)
 > > > * Assisted Project manager in gathering information for the wiki.
+> > > * Assisted Project manager in making changes and editing the wiki.
 
 > ## 3. Mr Sean Nkosi [Designer] - u19107383:
 > > ### Task:
@@ -212,10 +217,8 @@
 # **Acceptance Criteria**
 > Note: All acceptance criteria listed should be enforced at the end of the second sprint.
 > 1. All information that the company representative gives our feature must be in the database and displayed on the user interface without hiccups.
-> > * E.g. contact info, company name, and profile picture
-> 2. Company Representative must be able to edit information / profile picture (either have a picture / no picture)
+> > * E.g. contact info
+> 2. The system must allow the Company Representative to be able to edit information
 > > * delete his/her profile
-> > * update information such as contact details
-> 3. The company representative can search for students based on a certain criteria
-> > * Degree
-> > * Specialization
+> > * update information
+> 3. The system must allow a user to be scouted.
