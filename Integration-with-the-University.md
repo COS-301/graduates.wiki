@@ -30,8 +30,11 @@ My role for this sprint is organizing my team such that our mock feature is comp
 
 # Plans for future implementation
 ***
-## Verifying the Student Email
 ## Getting the Student Details
+If a UP API becomes available in the future, then it may be possible to get this data from there. This data is sensitive so it may be a challenge to get permission to use the API. Some data can also be collected by parsing through their academic record, however, this would require a pdf with rich text and not an image.
 ## Verifying if Student is an IT Student
+This can be done via parsing the student's academic record. This component may fall under the responsibility of the Authentication team though.
 ## Getting Academic Record
+To get the academic record automatically, a UP API would need to be queried. This again may be challenging due to the sensitive nature of the data, and may require the course managers to negotiate with the UP tech team.
 ## Getting Degree
+This is a similar process to getting the UP academic record, and will face similar challenges, however, it is a more critical document to the functioning of the system.
