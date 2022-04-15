@@ -20,6 +20,7 @@
 ![UP Integration drawio](https://user-images.githubusercontent.com/94800625/163278350-21e85bfc-f5cc-457e-bba9-e4c4a1082de2.png)
 ## Function and API Documentation
 ## Database Structure
+This feature does automatically what other features allow the user to do manually, and so it is important that the data is stored in the same place. This means that this feature will use the storage and student details features' databases. This is to allow for the data retrieved automatically to still accessible to their features.
 ## Testing
 
 # Roles for Sprint 2
