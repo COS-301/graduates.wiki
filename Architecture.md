@@ -913,6 +913,21 @@ Image taken from CI/CD team documentation
 
 
 ## Testing Architecture
+### Overview
+![WhatsApp Image 2022-04-15 at 3 12 29 PM (1)](https://user-images.githubusercontent.com/86893272/163578801-54e1f5f3-f88b-47c4-9857-c3a4e1dd5050.jpeg)
+
+### Unit Testing
+![image](https://user-images.githubusercontent.com/86893272/163580834-17a0e464-de9e-4552-a6fa-e158799a01fc.png)
+
+### Integration Testing
+![image](https://user-images.githubusercontent.com/86893272/163580923-41188de2-ca86-4127-84c0-befab22453d4.png)
+
+### e2e Testing 
+![image](https://user-images.githubusercontent.com/86893272/163580975-20356966-4927-4816-8d8b-fbf5761d21ea.png)
+
+### Usability Testing
+![image](https://user-images.githubusercontent.com/86893272/163581029-fc45c5f9-3264-49ac-8f0c-0ed112c5e39e.png)
+
 ### Phases:
 1.	Unit Testing Phase
 2.	Integration Testing Phase
@@ -933,7 +948,7 @@ Image taken from CI/CD team documentation
 #### Steps to be performed at Phase 4:
 1.	Testers will coordinate to test the UI and feel of the system, ensuring it delivers aesthetical as well as functional quality and testing the 
         system’s usability.
-2.	More details on steps to follow in next Sprints.
+2. 	More details on steps to follow in next Sprints.
 
 
 ### Protocol for logging tests:
