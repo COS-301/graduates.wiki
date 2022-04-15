@@ -5,6 +5,7 @@
 1. [Project Overview](#project-overview)
     - 1.1 [Project Architecture](#project-architecture)
       - 1.1.1 [Architecture Overview](#architecture-overview)
+      - 1.1.2 [Architecture Motivation](#architecture-motivation)
     - 1.2 [Project Layout](#project-layout)
       - 1.2.1 [High Level Overview](#high-level-overview)
       - 1.2.2 [Apps](#apps)
@@ -56,6 +57,11 @@
 ![N-Tier Architecture](https://user-images.githubusercontent.com/29174023/163147103-d4e610bc-56bf-4c5f-9ff2-daefd10b4eab.png)
 
 The project will follow a N-tier architecture pattern, it consists of Presentation Layer, API Layer, Service Layer and Data Layer. The client interacts with the service layer which will then generate requests which will then be pushed through the various layers which will then process the request and then respond back to the presentation layer which will then be viewed by the client.
+
+### Architecture Motivation
+The N-Tier architecture was chosen due to its simplistic concepts and segregation of functions. Furthermore due to the feature driven methodology each of the roles in the team could be allocated to a specific layer in the architecture pattern. For example service engineers could focus on service engineer, UI and design engineers could focus on the presentation layer and data engineers could focus on the data layer. Each role then defines an interface that is used by the layer below it, hiding unnecessary implementation details from the other layers. This allows for better cohesion of application functionality, and decouples unrelated functionality, by grouping functionality on a layer-by-layer basis.
+
+![Package Diagram](https://user-images.githubusercontent.com/29174023/163559265-e86cc9fd-9cac-411b-84c8-a2cba598f25f.png)
 
 ## Project Layout
 ### High Level Overview
