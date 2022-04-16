@@ -394,6 +394,10 @@ Notifications will be used in different aspects such as sign up and email valida
 ![image](https://user-images.githubusercontent.com/100368346/162901950-943f4d37-9766-4a2c-ab86-49829fb5e01e.png)
 ![image](https://user-images.githubusercontent.com/100368346/162901962-9dd9c047-23fe-4132-81f1-9aaccf5ef427.png)
 
+Angular Prototypes for Student Requests/Student Responses.
+https://drive.google.com/file/d/1KtrI5ftT-KaKfreZopozrsAnbGZpXcWO/view?usp=sharing
+https://drive.google.com/file/d/1z4M1cHqhnQD3rlfvF1jZx4-Rta1q4uBG/view?usp=sharing
+
 **Contributor:** 
 Aryan Ramnand (@Aramnand)
 
