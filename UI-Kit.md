@@ -53,7 +53,7 @@ The other feature teams can apply the components in the UI Kit as they see fit a
       * Functional requirement(s)
         * Clickable
         * Display a possible action name
-        * Deliver an event once clicked on
+        * Enable users to add the following functionality - deliver an event once clicked on
 
     * Dropdown menu
       * Functional requirement(s)
