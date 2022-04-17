@@ -59,7 +59,7 @@ The other feature teams can apply the components in the UI Kit as they see fit a
       * Functional requirement(s)
         * Clickable
         * Display a list of options
-        * The items on the list once clicked should lead to either new webpages o non-functional requirementsr an event.
+        * Enable users to add the following functionality - if an item on the list is clicked it should lead to either new webpages or an event.
 
    * Cards
      * Functional requirement(s))
@@ -67,19 +67,19 @@ The other feature teams can apply the components in the UI Kit as they see fit a
        * Provide any necessary text to further describe its purpose
        * Clickable
        * Indicate a way to show that a mouse is currently hovering over it
-       * Once clicked an event/action should be delivered.
+       * Enable users to add the following functionality - once clicked on an event/action should be delivered.
 
     * Tabs
       * Functional requirement(s)
        * Clickable
-       * Lead to different webpages once clicked
+       * Enable users to add the following functionality - once a tab is clicked on it will lead to different webpages or actions/events
        * Display a descriptive name of a webpage it will lead to once clicked
 
    * Notifications
      * Functional requirement(s)
        * Clickable
        * Display a number symbolizing the number of unread notifications
-       * Once clicked must lead to a webpage where the unread notifications are situated. 
+       * Enable users to add the following functionality - Once clicked on it must lead to a webpage where the unread notifications are situated. 
 
 ### Use case diagram
 ![Screenshot from 2022-03-24 15-45-28](https://user-images.githubusercontent.com/100767058/159931359-386e42da-b992-4ae8-a86a-24a8ec5f54db.png)
