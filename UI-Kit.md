@@ -88,9 +88,7 @@ The other feature teams can apply the components in the UI Kit as they see fit a
 ### Quality requirements
   * The UI kit will be lightweight, considering it will only contain a few general UI elements. The fact that the UI kit is lightweight 
     makes it easier to manage, ensuring that it will perform fast and reliably.
- * The UI kit will be easily integrable and accessible. The kit will be a single file of code that will be uploaded into the developer's 
-   branch once released. Once each team updates their branch after the release of the UI kit, they will have to access the library and be 
-   able to use it as needed. Access is achieved by simply including the file.
+ * The UI kit will be easily integrable and accessible. The kit will be a single file of code containing 2-4 grouped components that will be uploaded into the developer's branch once released. Once each team updates their branch after the release of the UI kit, they will have to access the library and be able to use it as needed. Access is achieved by simply including the file.
 
 # Architectural requirements
 * The architecture will be made in such a way that the feature will be easily adaptable to changes (updating or creating new components).
