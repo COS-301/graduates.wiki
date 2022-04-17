@@ -73,7 +73,7 @@ The other feature teams can apply the components in the UI Kit as they see fit a
       * Functional requirement(s)
        * Clickable
        * Enable users to add the following functionality - once a tab is clicked on it will lead to different webpages or actions/events
-       * Display a descriptive name of a webpage it will lead to once clicked
+       * Enable users to add the following functionality - Display a descriptive name of a webpage it will lead to once clicked
 
    * Notifications
      * Functional requirement(s)
