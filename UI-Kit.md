@@ -93,7 +93,7 @@ The other feature teams can apply the components in the UI Kit as they see fit a
 # Architectural requirements
 * The architecture will be made in such a way that the feature will be easily adaptable to changes (updating or creating new components).
 * The UI elements will not be implemented within one file rather grouped into separate files ensuring separation of concerns.
-* the UI kit will have a few dependencies ensuring low coupling, therefore, having a minimal effect on the runtime.
+* The UI kit will have a few dependencies ensuring low coupling, therefore, having a minimal effect on the runtime.
 * The architecture will be simple, ensuring that its implementation focuses on one task at hand and does not ask users questions when implemented.
 
 # Components/services 
