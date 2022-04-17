@@ -326,30 +326,41 @@ Charlotte van Zyl ([@arlo216](https://github.com/arlo216))
 
 ### Overview: Students/companies will be able to view the blog as well as comment on the blog posts they wish. The editor (user with special permissions) will be able to see an "editor" button near the nav bar, which upon clicking/tapping on they will be taken to the "student blog editor" page where they can post, edit posts, delete posts and delete comments. 
 ### Documentation:
-    **Wireframes**
+    **Wireframes** 
+Web:
+![WebWireframe](https://user-images.githubusercontent.com/93917949/163734356-a6ded907-9a62-44d1-865c-7e451e97f0af.png)
+Mobile:
+![Mobile Wireframe](https://user-images.githubusercontent.com/93917949/163734368-8f79907a-2b67-4ff3-81ff-7921c4a9effc.png)
 
-![Studentblog_Web_Wireframe](https://user-images.githubusercontent.com/93917949/159993819-f80d785f-b52a-44bf-9fda-c13c14761805.png)
 
-![Studentblog_Mobile_Wireframe](https://user-images.githubusercontent.com/93917949/159993898-deb4465f-aee2-432d-a1b1-de49f7e56660.png)
 
-    **Mockups**
-Web: 
-![1_Web](https://user-images.githubusercontent.com/93917949/159994074-4d9a845a-3ae8-4db3-a9ac-d0f3852d2156.png)
-![2_web](https://user-images.githubusercontent.com/93917949/159994090-632e8c9f-1831-464e-a86b-663fa080c0e0.png)
-![3_web](https://user-images.githubusercontent.com/93917949/159994098-78231ae1-645b-42bd-8f74-4edf8d2e9e7e.png)
-![4_web](https://user-images.githubusercontent.com/93917949/159994107-5b67019d-7766-4b16-8747-4e6824d7b4ce.png)
-![5_web](https://user-images.githubusercontent.com/93917949/159994113-e78f0a7e-ed1a-4754-b7ef-e2947bda64c2.png)
-![6_web](https://user-images.githubusercontent.com/93917949/159994118-660c89fb-fdad-4422-9cd0-0dd2747c7c57.png)
-![7_web](https://user-images.githubusercontent.com/93917949/159994126-2b13ec8e-11aa-4893-b87f-89aa0722bc8a.png)
-Mobile: 
-![1_Mobile](https://user-images.githubusercontent.com/93917949/159994193-d4e5719f-1656-43e8-9dfe-57ae85de3e0f.png)
-![2_Mobile](https://user-images.githubusercontent.com/93917949/159994205-47b2fedd-1c4c-4959-a312-c3171fd0a172.png)
-![3_Mobile](https://user-images.githubusercontent.com/93917949/159994215-a08c07ee-167f-4de3-a0fc-c922acf620b1.png)
-![4_Mobile](https://user-images.githubusercontent.com/93917949/159994218-5ba83be8-e6f2-4dbf-ae98-7395aa1e4165.png)
-![5_Mobile](https://user-images.githubusercontent.com/93917949/159994223-6a6f6fc6-4c61-47ff-89df-cf952ab89dcf.png)
-![6_Mobile](https://user-images.githubusercontent.com/93917949/159994236-61125dc6-256d-43f4-b498-9f812fb06ce1.png)
-![7_Mobile](https://user-images.githubusercontent.com/93917949/159994240-a03e8ef3-a8d0-4d65-b0c0-36f83663fa3c.png)
-![8_Mobile](https://user-images.githubusercontent.com/93917949/159994243-1684947e-36f2-4df2-b7ef-52bfc73b053c.png)
+    **Mockups** 
+Web:
+![1](https://user-images.githubusercontent.com/93917949/163734396-0a157e37-de6a-470f-915d-15300ed4a9e5.png)
+![2](https://user-images.githubusercontent.com/93917949/163734398-771b0d6d-679a-449b-9c0b-de57e1afd275.png)
+![3](https://user-images.githubusercontent.com/93917949/163734399-f2b5ab82-c963-49a0-adb1-b556156c92a5.png)
+![4](https://user-images.githubusercontent.com/93917949/163734401-122b7400-0f60-4322-b50f-56f6eef1eb1d.png)
+![5](https://user-images.githubusercontent.com/93917949/163734403-6de896cd-e388-4c42-8e25-8aab6af66e3f.png)
+![6](https://user-images.githubusercontent.com/93917949/163734404-9829edbe-7dc9-4fda-bdec-845a1f57ba27.png)
+![7](https://user-images.githubusercontent.com/93917949/163734408-8a86d630-8f60-4cb0-bf3e-922aba03dc1b.png)
+![8](https://user-images.githubusercontent.com/93917949/163734411-2d07eb5a-55cf-49aa-b27c-7a4b45807a45.png)
+![9](https://user-images.githubusercontent.com/93917949/163734415-43d58d80-0d51-441b-b430-523fde0d6267.png)
+![10](https://user-images.githubusercontent.com/93917949/163734416-045a2989-2abb-46a7-8b04-680fd0d39a93.png)
+
+Mobile:
+![Mobile-1](https://user-images.githubusercontent.com/93917949/163734440-aa56f2c6-8201-4c58-94ee-ac5b157ff11a.png)
+![Mobile-2](https://user-images.githubusercontent.com/93917949/163734443-d91026c0-6232-4d8c-9a29-e0f20b6f7f21.png)
+![Mobile-3](https://user-images.githubusercontent.com/93917949/163734444-46e5c612-887a-4b0b-8672-1852d32491de.png)
+![Mobile-4](https://user-images.githubusercontent.com/93917949/163734445-a466b03b-49e8-4fc1-a5a3-e00846c45b82.png)
+![Mobile-5](https://user-images.githubusercontent.com/93917949/163734447-1aef4928-4cf8-4ac8-a365-07948989f7e3.png)
+![Mobile-6](https://user-images.githubusercontent.com/93917949/163734450-e5995a1b-a6d7-47ba-805c-7167cf85a2ac.png)
+![Mobile-7](https://user-images.githubusercontent.com/93917949/163734451-6d523abc-9dde-4b65-8951-31cc3c28830d.png)
+![Mobile-8](https://user-images.githubusercontent.com/93917949/163734453-19a1ef86-c32b-4bd7-a4f1-fa869cc96b11.png)
+![Mobile-9](https://user-images.githubusercontent.com/93917949/163734456-1abaf0d0-06f6-4b7c-9f64-96088baaa8f2.png)
+
+
+
+
 
 
 **contributor** 
