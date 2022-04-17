@@ -288,11 +288,9 @@ Essentially the UI Kit will provide a set of files that contain critical UI comp
               * Display a number symbolizing the number of unread notifications
               * Once clicked must lead to a webpage where the unread notifications are situated. 
 
-    * Non-functional requirements(these requirements apply to each UI element that will be created):
-        * The UI elements must be designed using wireframes.
-        * The UI elements must be created using Angular Material.
-        * The UI elements must be accessible to all team’s UI engineers managing front-end development.
-        * Specification of a set of design rules that will be maintained (palette, font...) that each UI element will follow.
+    * Non-functional requirements:
+        * The UI kit will be lightweight, considering it will only contain a few general UI elements. The fact that the UI kit is lightweight makes it easier to manage, ensuring that it will perform fast and reliably.
+        * The UI kit will be easily integrable and accessible. The kit will be a single file of code containing 2-4 grouped components that will be uploaded into the developer's branch once released. Once each team updates their branch after the release of the UI kit, they will have to access the library and be able to use it as needed. Access is achieved by simply including the file.
 
     * Use case diagram:
 
