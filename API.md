@@ -1,5 +1,5 @@
 # Documentation
-# Hosting API (by Delivery team)
+# Hosting API (By Delivery team)
 ## Requirements
 ## Architecture 
 ## Implementation Details
