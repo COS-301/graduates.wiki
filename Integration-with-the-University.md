@@ -21,6 +21,8 @@
 ## Function and API Documentation
 ## Database Structure
 This feature does automatically what other features allow the user to do manually, and so it is important that the data is stored in the same place. This means that this feature will use the storage and student details features' databases. This is to allow for the data retrieved automatically to still accessible to their features.
+## Acceptance Criteria
+
 ## Testing
 
 # Roles for Sprint 2
