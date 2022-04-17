@@ -34,6 +34,10 @@ The other feature teams can apply the components in the UI Kit as they see fit a
 ### Requirements:
 * The UI kit will require/contain the following UI components:
 
+   * All components
+     * Functional requirement(s)
+       * Scalable between mobile and desktop
+
    * Navigation bar
      * Functional requirement(s)
        * Display tabs to different webpages
@@ -42,11 +46,9 @@ The other feature teams can apply the components in the UI Kit as they see fit a
    * Header
      * Functional requirement(s)
        * Display introductory content (e.g. logo)
-       * Display any navigational aids
 
    * Footer
      * Functional requirement(s)
-       * Display links to webpages
        * Display any copyright data
 
     * Buttons
