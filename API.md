@@ -1,5 +1,8 @@
 # Documentation
-
+# Hosting API (by Delivery team)
+## Requirements
+## Architecture 
+## Implementation Details
 # General Remarks
 - Use camelCase when naming things.
 
