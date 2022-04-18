@@ -3,7 +3,12 @@
 ## Requirements
 ## Architecture 
 ## Implementation Details
+# Storage API Documentation
+## Requirements
+## Architecture 
+## Implementation Details
 # General Remarks
+
 - Use camelCase when naming things.
 
 # Meeting Minutes
