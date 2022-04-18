@@ -11,6 +11,8 @@ Backend/Service Engineers - IP (Isak) van der Walt, JG (Hanroe) Geyser <br/>
 Data Engineers - AR (Ashleigh) Govender <br/>
 Testers - KC (Cornel) Coetzee <br/>
 # Requirements
+##SRS Document
+[SRS Document for Company Explore - Cobol.pdf](https://github.com/COS-301/graduates/files/8505866/SRS.Document.for.Company.Explore.-.Cobol.pdf)
 ## Functional requirements
 * FR1: The system must retrieve pertinent information (e.g. Company Logo, Company Name) from the Company profile for each registered Company and display this information correctly.
 * FR2: Users should be able to use the Search function to locate a specific company, or any Company/Companies that match the search criteria given by the user, and will be displayed.
