@@ -3,20 +3,28 @@
 ## 1. Introduction
 The purpose of the Mobile Feature is to ensure that the UP Computer Science Graduates portal fulfills the main requirements of a PWA (Progressive Web App), namely installability, offline functionality and mobile friendliness in terms of UI/UX. This is being done by the JavaScript Team who will be responsible for overseeing that all other features of the Graduates portal adhere to the PWA requirements, as well as assisting the various feature teams in implementing their features accordingly using the knowledge gained throughout our research into the matter.
 
-## 2. Functional Requirements
+## 2. Functional Requirements:
+
       FR1. Once the user opens the graduates portal, they must be able to install the web app and thereafter access it on their device.
-          FR1.1. The web app must have a web manifest with the correct fields  
-          FR1.2. The web app must have a secure HTTPS domain  
-          FR1.3. The web app must have an icon to represent it on the users device  
-          FR1.4. The web app must have a registered service worker    
+
+          FR1.1. The web app must have a web manifest with the correct fields. 
+
+          FR1.2. The web app must have a secure HTTPS domain.  
+
+          FR1.3. The web app must have an icon to represent it on the users device.  
+
+          FR1.4. The web app must have a registered service worker.    
  
-      FR2. When the web app is opened the user must have an experience on par with a mobile app.   
+      FR2. When the web app is opened the user must have an experience on par with a mobile app.  
+ 
           FR2.1. The web app must have a simple installation process 
 
       FR3. The web app must be responsive to a generic device (ie. smartphone).  
+
             FR3.1. The web app must have icons and images of appropriate size of the generic device. 
   
       FR4. The web app must work independent of internet connection (ie. work offline or at low network quality). 
+
            FR4.1. The user must be able to revisit pages they have once visited, even when internet connection is critical. 
 
            FR4.2. The web app must have a cached shell to load when offline.
@@ -29,86 +37,136 @@ The purpose of the Mobile Feature is to ensure that the UP Computer Science Grad
 
 ![image](https://user-images.githubusercontent.com/93667417/159969011-3db72a92-393d-4616-bcf6-48dd648c8aed.png)
 
-## 3. Non-functional Requirements
-* Quality Requirements
+## 3. Non-functional Requirements:
+
+### Quality Requirements:
+
            NFR1.   The web app must be linkable, the user must have the ability to link to the web app using a specific URL without the need for an app 
                    store or a complicated installation procedure.
+
            NFR2.   The web app must have a look that aligns with the user interface of the graduates portal.
+
            Performance: 
+
            NFR3.   The performance of the web app must be similar to that of a mobile app.
+
                    NFR3.1. The time it takes from when the application loads to the user being able to interact with it must be under 3.8  seconds.
+ 
                    NFR3.2. The time at which the first text or image is painted must be under 1.8 seconds.
+
                    NFR3.3. The time in which content is visually displayed during page load must be under 3.4 seconds.
+
                    NFR3.4. The render time of the largest image or text block visible within the viewport, relative to when the page first started 
+
                            loading must be under 2.5 seconds.
+
                    NFR3.5. The total amount of time that the application’s pages are blocked from responding to user input should be under 0.2 seconds.
+
                    NFR3.6. The largest burst of layout shift of layout shift scores for every unexpected layout shift that occurs during the entire 
+
                            lifespan of a page should have a score of 0.1 or less.
 
-* Architectural Requirements:
+### Architectural Requirements:
+
            Flexibility:
+
            NFR4. The PWA must function on a generic mobile device (ie. smartphone).
+
            NFR5. The PWA must work in all browsers (eg. Firefox and Google chrome).  
+
            NFR6. The PWA must be installable from a common variety of web browsers  (ie. Firefox & Google Chrome).
+
                  NFR6.1. The PWA must be usable on a basic level (ie. version 1.0) on older browsers.
 
            Maintainability: 
+
            NFR7. There must be constant communication between developers of the PWA and the project owners in order to identify and repair errors thus 
                  improving the quality of application and user experience. 
+
                  NFR7.1. Clear and concise documentation on software requirements specification must be provided.
 
            NFR8. The Angular framework is used to build the Graduates Portal and as the PWA uses a single codebase, in turn it must use the same                  
                  framework. 
+
                  NFR8.1. Component-based architecture is more manageable and maintainable. 
+
                  NFR8.2. Components must be decoupled to aid  more efficient maintenance and updates of code.
 
            NFR9. The PWA must contain a manifest file that must be kept up to date as it contains information about the website. 
+
                  NFR9.1. The manifest file of the PWA can be modified to reflect updates. 
+
                          NFR9.1.1. Updatable Web Manifest fields include:
+
                              - Theme colour 
+
                              - Scope 
+
                              - Display
+
                              - Icons 
+
                              - Shortcuts 
 
                  NFR9.2. The name or location of the PWA manifest file must not be tampered with, as this prevents the browser from updating the PWA.
 
            Scalability:
+
                  NFR10. The server scalability is closely related to the scalability of the web app host server.
 
                  NFR11. The PWA caters for offline functionality once it has been installed, this in term increases the ability for users to use the 
                         PWA at the same time, as it is installed. 
 
                  NFR12. PWA must work anywhere from a  single codebase as it is installable. 
+
                         NFR12.1. Single code base caters for wrapping up, which in turn  provides high scalability. 
 
            Availability: 
+
                  NFR13. The PWA must be available on any common web browser.
+
                  NFR14. The PWA must be available and easily accessed by any device, desktop or mobile. 
+
                  NFR15. The PWA must be available at all times ( day or night, connected to the internet or not) once it is installed.
 
            Reliability: 
+
                  NFR16. The installation of the PWA is reliable on internet connection.
+
                  NFR17. The PWA must have the capability of working offline, (i.e. independent of internet connection). 
+
                         NFR17.1. The service worker of the PWA must be responsible for caching content.
+
                         NFR17.2. The PWA must use the  application shell and IndexedDB to enable the web app to function regardless of internet 
+
                         connection. 
+
                  NFR18. The PWA must ensure a stable experience to the user regardless of the quality of internet connection.
 
            Usability:
+
                  NFR19. The PWA must use UI components developed by the UI kit team. 
+
                  NFR20. The PWA must use a single codebase as the graduates portal, which is built on the Angular Framework which uses component-based 
-                        architecture. 
+                       
+                         architecture.
+ 
                          NFR20.1. Components are self-sufficient and thus developers can reuse components throughout the the application (ie. the 
-                         Graduates Portal, as a whole). 
+                       
+                          Graduates Portal, as a whole). 
+
                          NFR21. The PWA must be mobile friendly. 
 
            Deployability:
+
                  NFR22. The PWA must be deployable to various platforms, such as: 
+
                         NFR22.1. Web application (ie. web browser), 
+
                         NFR22.2. Android 
 
-* Architectural Constraints:
+### Architectural Constraints:
+
            3.1.3.1. The PWA’s frontend must be implemented using the Angular framework.
 
            3.1.3.2. The PWA’s backend must be implemented using the NestJS framework.
