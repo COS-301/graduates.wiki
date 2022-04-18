@@ -30,3 +30,39 @@ Testers - KC (Cornel) Coetzee
 * QR6: The feature must minimise the time taken to load all necessary information used.
 # What is to be done by future groups
 (To be added)
+# Information regarding the feature's implementation
+## Entities structer
+ApiCompanyExploreEntity {
+  id: string
+  email: string  password: string
+  passwordSalt: string  name: string;
+  dateOfBirth: Date;
+  companyID: string;
+  created: Date;
+  suspended: boolean;
+  validated: boolean;
+  Userprofile: ApiCompanyExploreUserprofileEntity;
+}
+ApiCompanyExploreUserprofileEntity{
+  userId: string;
+  profilePicture: string;
+  bio: string;
+}
+ApiCompanyExploreTaggedEntity{
+  UserId: string
+  tag: string
+  user: ApiCompanyExploreUserEntity;
+}
+ApiCompanyExploreUserEntity{
+  id: string
+  email: string
+  password: string
+  passwordSalt: string
+  name: string;
+  dateOfBirth: Date;
+  companyID: string;
+  created: Date;
+  suspended: boolean;
+  validated: boolean;
+}
+## API
