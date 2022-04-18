@@ -108,11 +108,25 @@ API
 ### Endpoints
 |Function Call | Passed Values | Expected Result| 
 |:---|:--:|---:|
-| AllBlogs |  | Blog[]
-| BlogById  | blogId : String  | Blog |
-| createBlog  | title : String<br/>content : String<br/>userId : String<br/>date : Date  | status  : String
-
-Here goes information about API
+| blogById | blogId: string | Blog \| null | 
+| allBlogs |  | Blog[] \| null | 
+| allArchivedBlogs |  | Blog[] \| null | 
+| blogByUserId | userId: string | Blog[] \| null | 
+| allComments |  | BlogComment[] \| null | 
+| commentsByBlogId | blogId: string | BlogComment[] \| null | 
+| commentsByCommentId | commentId: string | BlogComment \| null | 
+| nameByUserId | userId: string | status: string \| null | 
+| mediaByBlogId | blogId: string | BlogMedia[] \| null | 
+| createBlog |  title : string<br/> content : string<br/>archived : boolean<br/>userId : string | Blog | 
+| updateBlogTitle | blogId : string<br/>title : string | Blog \| null | 
+| updateBlogContent | blogId : string<br/>content : string | Blog \| null | 
+| updateBlogArchived | blogId : string<br/>archived : boolean | Blog \| null | 
+| deleteBlog | blogId : string | status: string | 
+| createComment | id : string<br/>blogId : string<br/>userId : string<br/>content : string | BlogComment \| null | 
+| updateComment | commentId : string<br/>commentContent : string | status: string | 
+| deleteComment | commentId : string | status: string | 
+| deleteCommentsByBlogId | blogId : string | status: string | 
+| createMedia |  blogId : string<br/>media : string | BlogMedia \| null | 
 
 User Interface (UI)
 ---
