@@ -30,7 +30,7 @@ The purpose of the Mobile Feature is to ensure that the UP Computer Science Grad
 ![image](https://user-images.githubusercontent.com/93667417/159969011-3db72a92-393d-4616-bcf6-48dd648c8aed.png)
 
 ## 3. Non-functional Requirements
-*Quality Requirements
+* Quality Requirements
            NFR1.   The web app must be linkable, the user must have the ability to link to the web app using a specific URL without the need for an app 
                    store or a complicated installation procedure.
            NFR2.   The web app must have a look that aligns with the user interface of the graduates portal.
@@ -45,7 +45,7 @@ The purpose of the Mobile Feature is to ensure that the UP Computer Science Grad
                    NFR3.6. The largest burst of layout shift of layout shift scores for every unexpected layout shift that occurs during the entire 
                            lifespan of a page should have a score of 0.1 or less.
 
-*Architectural Requirements:
+* Architectural Requirements:
            Flexibility:
            NFR4. The PWA must function on a generic mobile device (ie. smartphone).
            NFR5. The PWA must work in all browsers (eg. Firefox and Google chrome).  
@@ -108,17 +108,26 @@ The purpose of the Mobile Feature is to ensure that the UP Computer Science Grad
                         NFR22.1. Web application (ie. web browser), 
                         NFR22.2. Android 
 
-*Architectural Constraints:
-           3.1.3.1. The PWA’s frontend must be implemented using the Angular framework  
+* Architectural Constraints:
+           3.1.3.1. The PWA’s frontend must be implemented using the Angular framework.
+
            3.1.3.2. The PWA’s backend must be implemented using the NestJS framework.
+
            3.1.3.3. The PWA’s service worker capabilities must be extended using IndexedDB and app shell to make it work offline.
+
            3.1.3.4. All testing of the PWA’s capabilities must be performed using Cypress and Jest.
+
            3.1.3.5. Designs of the PWA must be done on (but limited to) Figma. 
+
            3.1.3.6. For retrieving data from an API into the PWA, GraphQL must be used.
+
                     -POST request methods are used by GraphQL to send data to the API server.
+
                     -Service Workers that are set up by Angular only cache API with GET methods
+
                     -In order to solve this problem, another service worker needs to be implemented. This service worker must override the event                                         
-                     listener of the Angular service worker. 
+                     listener of the Angular service worker.
+ 
            3.1.3.7. GitHub and Visual Studio Code must be used to share source code and collaborate with other developers
 
 
