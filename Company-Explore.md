@@ -70,6 +70,6 @@ ApiCompanyExploreUserEntity{<br/>
 }<br/>
 ## API
 * getCompanyById(id: string) returns ApiCompanyExploreEntity
-* GetListOfComapnies() returns Array of ApiCompanyExploreEntity
+* GetListOfCompanies() returns Array of ApiCompanyExploreEntity
 * GetCompanySearchResult(company_name: string) returns Array of ApiCompanyExploreEntity
 * GetCompanyTagged(inputTag: string) returns Array of ApiCompanyExploreTaggedEntity
