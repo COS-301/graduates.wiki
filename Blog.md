@@ -120,6 +120,57 @@ User Interface (UI)
 ### Design
 
 Designs and description of designs here
+Web Design:
+![1](https://user-images.githubusercontent.com/93917949/163807983-f72de786-ff8e-4be9-a063-c1d7b3e44ae5.png)
+![2](https://user-images.githubusercontent.com/93917949/163807988-8b25e235-e77b-4342-9d0b-69d4cbce1796.png)
+![3](https://user-images.githubusercontent.com/93917949/163807993-4ea1ea72-159b-4bc2-bf2e-914fa27a4b81.png)
+![4](https://user-images.githubusercontent.com/93917949/163807996-b8282c07-a457-4e19-a9d5-74f5f25a3ce5.png)
+![5](https://user-images.githubusercontent.com/93917949/163807997-d9d6c572-11d9-401a-a4b7-5f018c750aee.png)
+![6](https://user-images.githubusercontent.com/93917949/163807998-c0981da0-04ae-441d-809f-6fbf1bdd123e.png)
+![7](https://user-images.githubusercontent.com/93917949/163808000-893a87db-bf35-47ee-8d0f-3b7da32d3c9d.png)
+![8](https://user-images.githubusercontent.com/93917949/163808003-b122fef0-807d-49ca-8b82-ce5dcde392f2.png)
+![9](https://user-images.githubusercontent.com/93917949/163808005-c7636999-5383-40bf-aed7-ab713b99035b.png)
+![10](https://user-images.githubusercontent.com/93917949/163808008-0009e634-fdc2-43fb-8653-a0dcb528bd77.png)
+
+Mobile:
+![Mobile-1](https://user-images.githubusercontent.com/93917949/163808228-1b9fd54a-9807-4a91-86d4-4e66ce513582.png)
+![Mobile-2](https://user-images.githubusercontent.com/93917949/163808233-b038c532-bebe-4341-a78c-7c66cb69b040.png)
+![Mobile-3](https://user-images.githubusercontent.com/93917949/163808235-18c9874f-7836-4ad5-8f0a-bf44ce2da148.png)
+![Mobile-4](https://user-images.githubusercontent.com/93917949/163808239-f413ae68-cae5-4c71-9105-abd54ebde772.png)
+![Mobile-5](https://user-images.githubusercontent.com/93917949/163808241-06841c8e-6592-443d-a3ac-3b6c696189ea.png)
+![Mobile-6](https://user-images.githubusercontent.com/93917949/163808243-ed016d5d-ef88-4fba-8231-00d65c894223.png)
+![Mobile-7](https://user-images.githubusercontent.com/93917949/163808246-02a460e0-594f-44b3-9a43-b1e90c2cac6e.png)
+![Mobile-8](https://user-images.githubusercontent.com/93917949/163808250-4e0f2c69-4e20-417a-895b-d33ddcdd8369.png)
+![Mobile-9](https://user-images.githubusercontent.com/93917949/163808254-ed005ea9-b0ef-4ca5-bc69-82dbef0656b3.png)
+
+I have made the mock-up for our feature using the U.I kit designed by the U.I kit team. 
+Students and companies will be able to view the UP student blog.
+
+The page that they will see first will contain cards of all the blog posts, this is so they can 
+get a quick rundown of what the blog has to offer, there is also a button placed on these cards 
+if they are interested in reading that blog post. Students/companies will be able to view 
+these posts as cards with the option of sorting the posts how they would like (oldest first, 
+newest first) using a drop-down menu. After choosing to view a post, the 
+students/companies will also be given the opportunity to write their comment in the 
+textbox provided below the blog post, with a “post” button to publish the comment on the 
+post.
+The user with special permissions will be able to see the “Editor” button located near the 
+navigation bar. Once they click on this button, they will be able to view the “UP Student 
+Blog editor” page. They will be able to view a textbox with options to change the text’s font, 
+font colour, font size as drop-down menus. They can also change the text to bold text, 
+italics as well as change the alignment of the text with provided buttons. They can also 
+upload images or links using the provided button and then publish the post using the 
+provided “Post” button on the lower right corner of the textbox or cancel this by clicking on 
+the provided “Cancel” button. They will be able to view the posts as cards and be able to 
+sort it as the viewers can with a drop-down menu. Three buttons will be on each card, a 
+button to edit the post, Delete the post and view the post. If the admin chooses to edit the 
+post, the post will open in the textbox to allow the admin to edit the post and update it. If the 
+admin choses to delete the post, the post will be deleted. If the admin chooses to view the 
+post, they will be able to view the post as well as the comments, along with the ability to 
+delete the comments, with the trash can button placed next to each comment. The layout 
+is simple and easy for any user to navigate.
+
+
 
 ### UI Implementation
 
