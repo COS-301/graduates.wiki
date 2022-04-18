@@ -2,6 +2,10 @@ Introduction
 ------------
 A short description of the feature
 
+### Functional Requirements
+
+### Non-Functiona; Requirements
+
 Database
 --------
 Here goes the database information
@@ -12,10 +16,27 @@ Here goes the backend information
 
 API
 ---
-Here goes information about API. Such as API endpoints
+
+### Endpoints
+|Function Call | Passed Values | Expected Result| 
+|:---|:--:|---:|
+| AllBlogs |  | Blog[]
+| BlogById  | blogId : String  | Blog |
+| createBlog  | title : String<br/>content : String<br/>userId : String<br/>date : Date  | status  : String
+
+Here goes information about API
 
 User Interface (UI)
 ---
-Here goes UI designs and information
+
+### Design
+
+Designs and description of designs here
+
+### UI Implemnetation
+
+Description of the implementation of UI. Mention framework and how api calls are made/used
+
+
 
 
