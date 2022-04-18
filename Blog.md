@@ -214,7 +214,10 @@ is simple and easy for any user to navigate.
 The UI was implemented using Angular with SCSS.
 The UI connects through the database using the API in the form Apollo queries and mutations.
 This makes it easy to fetch and send data to the database. The implementation also makes it
-mobile friendly as it is all scalable to the screen size and makes use of wrapping.
+mobile friendly as it is all scalable to the screen size and makes use of wrapping. All this
+is done and then displayed to the user using HTML
+
+Each function below is implemented in their respective .js file
 
 ### Functions
 | Function | Page | Description |
