@@ -7,6 +7,11 @@
 ## Requirements
 ## Architecture 
 ## Implementation Details
+# Student Explore API Documentation
+## Requirements
+## Architecture 
+## Implementation Details
+## Remarks for future Teams
 # General Remarks
 
 - Use camelCase when naming things.
