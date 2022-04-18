@@ -26,21 +26,21 @@ Database relations for the blog:
 
 
 **User Table**
-Field Name	Description	Datatype
-user_id	Primary key to identify each user	String(cuid)
+| Field Name | | Description | | Datatype |
+| user_id | | Primary key to identify each user | | String(cuid) |
 
 
 **blog Table**
 Description: 
 Stores the data of blog posts.
 Description of fields:
-Field Name	Description	Datatype
-blog_id	Primary key. Unique ID to intentify the blog post	String (cuid)
-user_id	Foreign key from user table. Unique ID to identify the author of the post	String
-title	The post title to be displayed when viewing	String
-content	The post data	String?
-date	Stores the date and time at which the blog post was created	DateTime
-archived	Indicates whether the post has been archived. Only non-archived blog posts are displayed	Boolean
+| Field Name | | Description | | Datatype
+| blog_id | | Primary key. Unique ID to indentify the blog post | | String (cuid) |
+| user_id | | Foreign key from user table. Unique ID to identify the author of the post | | String |
+| title | | The post title to be displayed when viewing| | String |
+| content | | The post data | |	String? |
+| date | | Stores the date and time at which the blog post was created	DateTime
+| archived | | Indicates whether the post has been archived. Only non-archived blog posts are displayed	Boolean
 
 
 **blog_comment Table**
