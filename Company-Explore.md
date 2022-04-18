@@ -66,3 +66,7 @@ ApiCompanyExploreUserEntity{<br/>
  validated: boolean;<br/>
 }<br/>
 ## API
+getCompanyById(id: string) returns ApiCompanyExploreEntity
+GetListOfComapnies() returns Array<ApiCompanyExploreEntity>
+GetCompanySearchResult(company_name: string) returns Array<ApiCompanyExploreEntity>
+GetCompanyTagged(inputTag: string) returns Array<ApiCompanyExploreEntity>
