@@ -212,6 +212,27 @@ is simple and easy for any user to navigate.
 ### UI Implementation
 
 Description of the implementation of UI. Mention framework and how api calls are made/used
+| Function | Page | Description |
+|:---|:--:|---:|
+| ngOnInit() | Blog Create  | Gets parameters from URL and calls displayBlog(param) |
+| cancel() | Blog Create | Return to Blog Explore |
+| displayBlog(blogID: string) | Blog Create | Populate fields with blog to edit using blogId |
+| post() | Blog Create | Update/Create a blog using the data retrieved from the input fields |
+| loadGrid() | Blog Explore | Creates grid for cards containing the blogs to load into |
+| ngOnInit() | Blog Explore | Calls loadBlogs |
+| createBlog() | Blog Explore | Opens a Create Blog page |
+| readBlog(blogID: string) | Blog Explore | Opens a View Blog page with current blog loaded |
+| editBlog(blogID: string) | Blog Explore | Opens a Create/Edit Blog page with current blog loaded |
+| deleteBlog(blogID: string) | Blog Explore | Deletes the comments for the blog and then the blog itself from the database |
+| newestFirst() | Blog Explore | Sorts blogs by newest first |
+| oldestFirst() | Blog Explore | Sorts blogs by oldest first |
+| changeAdmin() | Blog Explore | Switches to admin mode |
+| loadBlogs() | Blog Explore | Load in all the blogs from the database |
+| ngOnInit() | Blog View | Gets parameters from URL and calls displayBlog(param) as well as comments |
+| displayBlog(blogID: string) | Blog View | Displays all the blog details for the given blogId |
+| diplayComments() | Blog View | Displays all the blog comments for the given blogId |
+| return() | Blog View | Return to Blog Explore |
+| post() | Blog View | Creates a comment for the blog using the values from the input |
 
 Testing
 -------
