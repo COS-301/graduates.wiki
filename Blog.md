@@ -203,7 +203,7 @@ Status: 	     Passed
 Date:		     2022/04/16
 Tester(s):	     Regan Shen
 Developer(s):	     Ryan Healy
-Description:	     The implementation of the api-blog-service.service.spec test. Passed 25 out of the 25 Tests(short)
+Description:	     The implementation of the api-blog-service.service test. Passed 25 out of the 25 Tests(short)
 ```
 PR884-2
 ```
@@ -212,7 +212,7 @@ Commit Hash:         d6767efef2a99851feaaf6130fb8d3ce48127579
 Status: 	     Passed
 Date:		     2022/04/16
 Tester(s):	     Regan Shen
-Developer(s):	     Ryan Healy
+Developer(s):	     Ryan Healy / Estian Nel
 Description:	     The implementation of the api-blog-repository.repository test. Passed 29 out of the 29 Tests
 ```
 PR893
@@ -222,7 +222,7 @@ Commit Hash:         42b9c8b976446fa934cd1eb2852471f2f401d92e
 Status: 	     Passed
 Date:		     2022/04/16
 Tester(s):	     Regan Shen
-Developer(s):	     Ryan Healy
+Developer(s):	     Ryan Healy / Estian Nel
 Description:	     The implementation of the api-blog-resolver.resolver test and a update to the api-blog-service.service test. Passed 33 out of the 33 
                      Tests for api-blog-resolver.resolver
 ```
@@ -233,7 +233,7 @@ Commit Hash:         0d1ffe966b41b244b7efe8f08207b10706bad4d9
 Status: 	     Passed
 Date:		     2022/04/17
 Tester(s):	     Regan Shen
-Developer(s):	     Ryan Healy
+Developer(s):	     Ryan Healy / Estian Nel
 Description:	     The implementation of the api-blog-repository.repository test. 29 tests passed out of the 29 tests. Update to the comment-entity 
                      code after it failed a test, now comment-entity is successful.
 ```
