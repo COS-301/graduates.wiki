@@ -192,6 +192,61 @@ Description of the implementation of UI. Mention framework and how api calls are
 
 Testing
 -------
-will add the logs here
+
+### Log
+
+PR884-1
+```
+PR Number:           884
+Commit Hash:         bab90a2771ff358a4ec53612a2d640021dd5e150
+Status: 	     Passed
+Date:		     2022/04/16
+Tester(s):	     Regan Shen
+Developer(s):	     Ryan Healy
+Description:	     The implementation of the api-blog-service.service.spec test. Passed 25 out of the 25 Tests(short)
+```
+PR884-2
+```
+PR Number:           884
+Commit Hash:         d6767efef2a99851feaaf6130fb8d3ce48127579
+Status: 	     Passed
+Date:		     2022/04/16
+Tester(s):	     Regan Shen
+Developer(s):	     Ryan Healy
+Description:	     The implementation of the api-blog-repository.repository test. Passed 29 out of the 29 Tests
+```
+PR893
+```
+PR Number:           893
+Commit Hash:         42b9c8b976446fa934cd1eb2852471f2f401d92e
+Status: 	     Passed
+Date:		     2022/04/16
+Tester(s):	     Regan Shen
+Developer(s):	     Ryan Healy
+Description:	     The implementation of the api-blog-resolver.resolver test and a update to the api-blog-service.service test. Passed 33 out of the 33 
+                     Tests for api-blog-resolver.resolver
+```
+PR985
+```
+PR Number:           958
+Commit Hash:         0d1ffe966b41b244b7efe8f08207b10706bad4d9
+Status: 	     Passed
+Date:		     2022/04/17
+Tester(s):	     Regan Shen
+Developer(s):	     Ryan Healy
+Description:	     The implementation of the api-blog-repository.repository test. 29 tests passed out of the 29 tests. Update to the comment-entity 
+                     code after it failed a test, now comment-entity is successful.
+```
+PR1044
+```
+PR Number:           1044
+Commit Hash:         3bc6bde59ae2d62e3e1be4b182409fe91cb96bcf
+Status: 	     Passed
+Date:		     2022/04/18
+Tester(s):	     Regan Shen
+Developer(s):	     Dylan Spies
+Description:	     The implementation of the client-blog-create.component, client-blog-explore.component, client-blog-view..component and client-blog- 
+                     feature.module tests was completed. All the tests were passed.
+```
 
 
