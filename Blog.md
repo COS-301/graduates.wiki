@@ -211,7 +211,12 @@ is simple and easy for any user to navigate.
 
 ### UI Implementation
 
-Description of the implementation of UI. Mention framework and how api calls are made/used
+The UI was implemented using Angular with SCSS.
+The UI connects through the database using the API in the form Apollo queries and mutations.
+This makes it easy to fetch and send data to the database. The implementation also makes it
+mobile friendly as it is all scalable to the screen size and makes use of wrapping.
+
+### Functions
 | Function | Page | Description |
 |:---|:--:|---:|
 | ngOnInit() | Blog Create  | Gets parameters from URL and calls displayBlog(param) |
