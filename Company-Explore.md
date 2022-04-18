@@ -31,7 +31,7 @@ Testers - KC (Cornel) Coetzee
 # What is to be done by future groups
 (To be added)
 # Information regarding the feature's implementation
-## Entities structer
+## Entities structure
 ApiCompanyExploreEntity {<br/>
  id: string<br/>
  email: string  password: string<br/>
