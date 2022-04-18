@@ -52,3 +52,17 @@ This workflow is run on every push/commit to the repo's main, develop, and any r
 Tests run are test-all in index.yml.
 
 This is used to check the entire repo and not only the affected portions.
+
+
+### Coverage Reports
+
+  
+#### Jest
+
+Jest coverage reports are created in the coverage folder in lcov format, defined in the jest.preset.js
+
+1. Reports are generated using the --coverage flag on the jest test command (nx test or nx run-many --target=test), these reports are located in /coverage folder.
+
+2. These reports are then sent to Codecov through the Github action codecov/codecov-action@v2
+
+3. Coverage reports can then be previewed on https://codecov.io/gh/COS-301/graduates or clicking the badge in the README
