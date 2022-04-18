@@ -8,6 +8,7 @@ Graduates that worked on this project:
 Repository Documentation:
 * [Getting Started](https://github.com/COS-301/graduates/wiki/Getting-Started)
 * [Testing](https://github.com/COS-301/graduates/wiki/Testing)
+* [CI/CD](https://github.com/COS-301/graduates/wiki/CI-CD)
 
 Hosting Documentation:
 * [Environments](https://github.com/COS-301/graduates/wiki/Environments)
