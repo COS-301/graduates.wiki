@@ -119,7 +119,7 @@ User Interface (UI)
 
 Designs and description of designs here
 
-### UI Implemnetation
+### UI Implementation
 
 Description of the implementation of UI. Mention framework and how api calls are made/used
 
