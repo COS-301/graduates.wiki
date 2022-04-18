@@ -1,0 +1,30 @@
+# Description
+Students will make use of this feature to browse the companies that have signup on the system. They will be able to search for a specific company or filter the companies by certain categories to be determined, e.g. industry. This feature will have its own page on the site where a feed of all the companies will be displayed as well as the search and filter options. A default feed will be displayed after opening the page that will update routinely to display newly registered companies.
+# Group members and roles for 2022
+Project Managers, API Engineers - RR (Rina Rene) du Toit
+Business Analysts, Developer Operations - RC (Robyn) Hancock
+Designers - C (Charlotte) van Zyl
+UI Engineers - T (Thivessh) Jhugroo
+Backend/Service Engineers - IP (Isak) van der Walt, JG (Hanroe) Geyser
+Data Engineers - AR (Ashleigh) Govender
+Testers - KC (Cornel) Coetzee
+# Requirements
+## Functional requirements
+FR1: The system must retrieve pertinent information (e.g. Company Logo, Company Name) from the Company profile for each registered Company and display this information correctly.
+FR2: Users should be able to use the Search function to locate a specific company, or any Company/Companies that match the search criteria given by the user, and will be displayed.
+FR3: Users should be able to filter through the List of Companies displayed using the filter function. This results in only companies' whose profile matches the filter criteria will be displayed.
+FR4: The Feed for the Company explore must be dynamic, so that newly registered companies are automatically added to this feed.
+FR5: Upon opening this page, the feed will automatically display.
+## Non-functional requirements
+NFR1: The feed will only contain concise information about the Companies' displayed, such as the Company Logo and Company Name, to avoid cluttering the feed.
+NFR2: The retrieval of the information from the Company profile should be fast and efficient to avoid bottlenecks and backlogs.
+NFR3: The Company Explore feed shall only display information that is publicly available from the Company profiles.
+## Quality Requirements
+QR1: The feature must pass all testing requirements, including the pull request testing requirements and the compilation testing requirements created by the team tester. 
+QR2: The design of the feature must be compatible with the design of other features within the overall project.
+QR3: The feature must be implemented in such a manner that maintenance is easy to carry out.
+QR4: The feature must be user friendly.
+QR5: The feature must have a reliability of 99.99%.
+QR6: The feature must minimise the time taken to load all necessary information used.
+# What is to be done by future groups
+(To be added)
