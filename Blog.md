@@ -26,12 +26,14 @@ Database relations for the blog:
 
 
 **User Table**
+
 | Field Name | Description | Datatype |
 |:---|:--:|---:|
 | user_id | Primary key to identify each user | String(cuid) |
 
 
 **blog Table**
+
 Description: 
 Stores the data of blog posts.
 
@@ -48,6 +50,7 @@ Description of fields:
 
 
 **blog_comment Table**
+
 Description: 
 Stores the data of comments made on blog posts.
 
@@ -62,25 +65,30 @@ Description of fields:
 | date | Stores the date and time at which the comment was created | DateTime |
 
 **blog_media Table**
+
 Description: 
 Stores information regarding the media used in blog posts.
 
 Description of fields:
 
-Field Name	Description	Datatype
-blog_id	Partial Key. Foreign key from blog table. Used to identify which blog the media is used on	String
-media	Partial Key. Identifies the filename of the media	String
+| Field Name | Description | Datatype |
+| blog_id | Partial Key. Foreign key from blog table. Used to identify which blog the media is used on | String |
+| media	| Partial Key. Identifies the filename of the media | String |
+
 
 **Permissions:**
+
 Types of users:
 Admin
 Student
 Company
 
 **User Permissions:**
+
 All permissions will not be accessible by all users. Specific users will be given different permissions. Any user will be allowed to view and comment on any blog post.
 
 **Admin permissions:**
+
 POST_BLOG_ADMIN: to put a blog post to the blog page. 
 EDIT_BLOG_ADMIN: to edit a blog post on the blog page.
 REMOVE_BLOG_ADMIN: to remove a blog post from the blog page
@@ -88,13 +96,16 @@ Only admins will be allowed to post, edit, and remove a blog.
 
 
 **Student and Company Permissions:**
+
 Both students and companies will however be allowed to comment on any blog. No specific permissions are required for this. Comments will be limited to text. They will not be limited to the number of comments they can post. They however will not be allowed to post, edit, or remove a blog post.
 
 **Future features:**
+
 Tags could be added to each blog post.
 They could be a way for students or companies to post a blog, but it should first be checked by admin/UP staff before being made public. If they approve it, then it goes live otherwise it is removed.
 
 **Description of Code:**
+
 api/blog/api/shared/entities/data-access/src/lib :
 •	api-blog-entity.entity.ts : We define the blog as an object type. All the blog fields are also added. We also add the field for the BlogMedia and BlogComments that are related to that blog
 •	api-blog-comment-entity.entity.ts : We define the blogComment as an object type. All the blogComment fields are also added. We also add the blogComment foreign key which is the blogid. This allows each comment to be linked to a blog
