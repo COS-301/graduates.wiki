@@ -33,36 +33,36 @@ Testers - KC (Cornel) Coetzee
 # Information regarding the feature's implementation
 ## Entities structer
 ApiCompanyExploreEntity {<br/>
-> id: string<br/>
-> email: string  password: string<br/>
-> passwordSalt: string  name: string;<br/>
-> dateOfBirth: Date;<br/>
-> companyID: string;<br/>
-> created: Date;<br/>
-> suspended: boolean;<br/>
-> validated: boolean;<br/>
-> Userprofile: ApiCompanyExploreUserprofileEntity;<br/>
+ id: string<br/>
+ email: string  password: string<br/>
+ passwordSalt: string  name: string;<br/>
+ dateOfBirth: Date;<br/>
+ companyID: string;<br/>
+ created: Date;<br/>
+ suspended: boolean;<br/>
+ validated: boolean;<br/>
+ Userprofile: ApiCompanyExploreUserprofileEntity;<br/>
 }<br/>
 ApiCompanyExploreUserprofileEntity{<br/>
-> userId: string;<br/>
-> profilePicture: string;<br/>
-> bio: string;<br/>
+ userId: string;<br/>
+ profilePicture: string;<br/>
+ bio: string;<br/>
 }<br/>
 ApiCompanyExploreTaggedEntity{<br/>
-> UserId: string<br/>
-> tag: string<br/>
-> user: ApiCompanyExploreUserEntity;<br/>
+ UserId: string<br/>
+ tag: string<br/>
+ user: ApiCompanyExploreUserEntity;<br/>
 }<br/>
 ApiCompanyExploreUserEntity{<br/>
-> id: string<br/>
-> email: string<br/>
-> password: string<br/>
-> passwordSalt: string<br/>
-> name: string;<br/>
-> dateOfBirth: Date;<br/>
-> companyID: string;<br/>
-> created: Date;<br/>
-> suspended: boolean;<br/>
-> validated: boolean;<br/>
+ id: string<br/>
+ email: string<br/>
+ password: string<br/>
+ passwordSalt: string<br/>
+ name: string;<br/>
+ dateOfBirth: Date;<br/>
+ companyID: string;<br/>
+ created: Date;<br/>
+ suspended: boolean;<br/>
+ validated: boolean;<br/>
 }<br/>
 ## API
