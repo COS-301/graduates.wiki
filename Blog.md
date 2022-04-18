@@ -22,6 +22,8 @@ Introduction
 This document describes the database used to store the content of the blog feature. This is an updated version of the document from sprint 1. This document contains the changes made during sprint 2.
 
 Database relations for the blog: 
+![image](https://user-images.githubusercontent.com/93875648/163806911-fe960354-c105-4df4-9d2e-390417c416da.png)
+
 
 **User Table**
 Field Name	Description	Datatype
