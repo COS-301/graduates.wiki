@@ -26,8 +26,8 @@ Database relations for the blog:
 
 
 ### User Table
-|Field Name |Description|Datatype|
-|user_id|Primary key to identify each user|String(cuid)|
+|Field Name | Description | Datatype|
+|user_id | Primary key to identify each user | String(cuid)|
 
 
 **blog Table**
