@@ -115,14 +115,14 @@ API
 | allComments |  | BlogComment[] \| null | 
 | commentsByBlogId | blogId: string | BlogComment[] \| null | 
 | commentsByCommentId | commentId: string | BlogComment \| null | 
-| nameByUserId | userId: string | status: string \| null | 
+| nameByUserId | userId: string | User \| null | 
 | mediaByBlogId | blogId: string | BlogMedia[] \| null | 
 | createBlog |  title : string<br/> content : string<br/>archived : boolean<br/>userId : string | Blog | 
 | updateBlogTitle | blogId : string<br/>title : string | Blog \| null | 
 | updateBlogContent | blogId : string<br/>content : string | Blog \| null | 
 | updateBlogArchived | blogId : string<br/>archived : boolean | Blog \| null | 
 | deleteBlog | blogId : string | status: string | 
-| createComment | id : string<br/>blogId : string<br/>userId : string<br/>content : string | BlogComment \| null | 
+| createComment | blogId : string<br/>userId : string<br/>content : string | BlogComment \| null | 
 | updateComment | commentId : string<br/>commentContent : string | status: string | 
 | deleteComment | commentId : string | status: string | 
 | deleteCommentsByBlogId | blogId : string | status: string | 
