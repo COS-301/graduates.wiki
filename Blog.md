@@ -1,6 +1,3 @@
-Blog
-====
-
 Introduction
 ------------
 A short description of the feature
