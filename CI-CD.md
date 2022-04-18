@@ -24,8 +24,8 @@ The first step to interacting with the repository is to make a fork of it, and t
 Your fork should be kept up to date with the parent repository by fetching upstream daily. This is important so that you can fetch any fixes made by the other teams and ensures your code will work when you make a pull request. 
 
 Use: 
-git fetch --all and then:
-git pull upstream develop
+`git fetch --all` and then:
+`git pull upstream develop`
 
 ### Committing changes
 Changes made in your local clone of the repo should be constantly committed with descriptions of the changes.
