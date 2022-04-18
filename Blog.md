@@ -190,6 +190,8 @@ is simple and easy for any user to navigate.
 
 Description of the implementation of UI. Mention framework and how api calls are made/used
 
-
+Testing
+-------
+will add the logs here
 
 
