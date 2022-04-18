@@ -205,7 +205,7 @@ Status: 	     Passed
 Date:		     2022/04/16
 Tester(s):	     Regan Shen
 Developer(s):	     Ryan Healy
-Description:	     The implementation of the api-blog-service.service test. Passed 25 out of the 25 Tests(short)
+Description:	     The implementation of the api-blog-service.service test. Passed 25 out of the 25 Tests
 ```
 PR884-2
 ```
