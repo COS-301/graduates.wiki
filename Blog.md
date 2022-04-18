@@ -4,7 +4,7 @@ A short description of the feature
 
 ### Functional Requirements
 
-### Non-Functiona; Requirements
+### Non-Functional Requirements
 
 Database
 --------
