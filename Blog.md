@@ -100,7 +100,7 @@ This is where the schema for each table is stored. Tables are linked with each o
 
 Service/Backend
 --------
-Here goes the backend information
+The service layer exports a BlogService class which consists of a command bus, a query bus, and a function for each operation that can be performed on the repository. These operations are defined as queries if they do not modify the repository, or commands if they do. Each query and command is defined in its own class and each of these classes has a corresponding handler class. When a function in BlogService is called, an object of the appropriate query/command class is instantiated and sent to either the query bus or the command bus to be executed. The query/command bus invokes the handler corresponding to the object it is given, which will then execute the appropriate query/command on the repository. 
 
 API
 ---
@@ -127,6 +127,8 @@ API
 | deleteComment | commentId : string | status: string | 
 | deleteCommentsByBlogId | blogId : string | status: string | 
 | createMedia |  blogId : string<br/>media : string | BlogMedia \| null | 
+
+The API instantiates a BlogService object (described above) in its constructor. Each endpoint in the API executes its corresponding function in the BlogService object and returns the result.
 
 User Interface (UI)
 ---
