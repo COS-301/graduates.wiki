@@ -3,13 +3,13 @@ Students will make use of this feature to browse the companies that have signup 
 ## Project board link
 https://github.com/COS-301/graduates/projects/10 
 # Group members and roles for 2022
-Project Managers, API Engineers - RR (Rina Rene) du Toit
-Business Analysts, Developer Operations - RC (Robyn) Hancock
-Designers - C (Charlotte) van Zyl
-UI Engineers - T (Thivessh) Jhugroo
-Backend/Service Engineers - IP (Isak) van der Walt, JG (Hanroe) Geyser
-Data Engineers - AR (Ashleigh) Govender
-Testers - KC (Cornel) Coetzee
+Project Managers, API Engineers - RR (Rina Rene) du Toit <br/>
+Business Analysts, Developer Operations - RC (Robyn) Hancock <br/>
+Designers - C (Charlotte) van Zyl <br/>
+UI Engineers - T (Thivessh) Jhugroo <br/>
+Backend/Service Engineers - IP (Isak) van der Walt, JG (Hanroe) Geyser <br/>
+Data Engineers - AR (Ashleigh) Govender <br/>
+Testers - KC (Cornel) Coetzee <br/>
 # Requirements
 ## Functional requirements
 * FR1: The system must retrieve pertinent information (e.g. Company Logo, Company Name) from the Company profile for each registered Company and display this information correctly.
@@ -29,7 +29,8 @@ Testers - KC (Cornel) Coetzee
 * QR5: The feature must have a reliability of 99.99%.
 * QR6: The feature must minimise the time taken to load all necessary information used.
 # What is to be done by future groups
-(To be added)
+**Database:** <br/>
+Students next year should update the database schema, by adding isCompany field to the User table. By adding this field, it will assist the developers in differentiating a registered Company from a registered Student. Data engineers will only need to check this field in the User table instead of checking if CompanyId is null in the User table and if StudentNumber is null and employeeStatus is false in the UserProfile table when determining if a User is a company or student. 
 # Information regarding the feature's implementation
 ## Entities structure
 ApiCompanyExploreEntity {<br/>
