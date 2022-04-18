@@ -34,7 +34,9 @@ Database relations for the blog:
 **blog Table**
 Description: 
 Stores the data of blog posts.
+
 Description of fields:
+
 | Field Name | Description | Datatype
 |:---|:--:|---:|
 | blog_id | Primary key. Unique ID to indentify the blog post | String (cuid) |
@@ -48,18 +50,23 @@ Description of fields:
 **blog_comment Table**
 Description: 
 Stores the data of comments made on blog posts.
+
 Description of fields:
-Field Name	Description	Datatype
-comment_id	Primary Key. Unique ID to identify the comment	String (cuid)
-blog_id	Foreign key from blog table. Used to identify which blog the comment is posted on	String
-user_id	Foreign key from user table. Used to identify which user posted the comment	String
-content	The comment data	String
-date	Stores the date and time at which the comment was created	DateTime
+
+| Field Name | Description | Datatype |
+|:---|:--:|---:|
+| comment_id | Primary Key. Unique ID to identify the comment | String (cuid) |
+| blog_id | Foreign key from blog table. Used to identify which blog the comment is posted on | String |
+| user_id | Foreign key from user table. Used to identify which user posted the comment	| String |
+| content | The comment data | String |
+| date | Stores the date and time at which the comment was created | DateTime |
 
 **blog_media Table**
 Description: 
 Stores information regarding the media used in blog posts.
+
 Description of fields:
+
 Field Name	Description	Datatype
 blog_id	Partial Key. Foreign key from blog table. Used to identify which blog the media is used on	String
 media	Partial Key. Identifies the filename of the media	String
