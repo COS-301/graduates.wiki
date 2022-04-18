@@ -72,6 +72,7 @@ Stores information regarding the media used in blog posts.
 Description of fields:
 
 | Field Name | Description | Datatype |
+|:---|:--:|---:|
 | blog_id | Partial Key. Foreign key from blog table. Used to identify which blog the media is used on | String |
 | media	| Partial Key. Identifies the filename of the media | String |
 
