@@ -25,9 +25,9 @@ Database relations for the blog:
 ![image](https://user-images.githubusercontent.com/93875648/163806911-fe960354-c105-4df4-9d2e-390417c416da.png)
 
 
-### User Table
-|Field Name | Description | Datatype|
-|user_id | Primary key to identify each user | String(cuid)|
+**User Table**
+Field Name	Description	Datatype
+user_id	Primary key to identify each user	String(cuid)
 
 
 **blog Table**
