@@ -1,20 +1,19 @@
-# COS301 MINI PROJECT
 # TEAM PHP
 
-## SPRINT 1: WIKI DOCUMENT
+## WIKI DOCUMENT
 
 Formulated by Project Manager: Miss Sarah King (u20481218)
 ______________________________________________________
 Team Members
-Project Manager:		Sarah King (u20481218)
-Business Analyst:		Micheal Geere (u20466570)
-API Engineer:			Thebe Kgaphola (u18371435)
-Data Engineer:			Kaylee Posthumus (u19062359)
-Designer:			Tariq Carrim (u20581018)
-Developer Operations:		Kaylee Posthumus (u19062359)
-Service Engineer:	        Neo Seefane (u19114738)
-Tester:				Joshua Young (u20442018)
-UI Engineer:			Bevan Slabbert (u20528036)
+* Project Manager: Sarah King (u20481218)
+* Business Analyst: Micheal Geere (u20466570)
+* API Engineer: Thebe Kgaphola (u18371435)
+* Data Engineer: Kaylee Posthumus (u19062359)
+* Designer: Tariq Carrim (u20581018)
+* Developer Operations: Kaylee Posthumus (u19062359)
+* Service Engineer: Neo Seefane (u19114738)
+* Tester:	Joshua Young (u20442018)
+* UI Engineer: Bevan Slabbert (u20528036)
 
 
 ## INTRODUCTION
@@ -27,15 +26,15 @@ Our team was assigned the “Admin Interface to Manage the Site” feature upon 
 
 ## FUNCTIONAL REQUIREMENTS
 
-FR1: Administrators are required to have full access to the graduates portal along with an additional admin console from which they can perform administrative actions.
-FR2: Administrators must be able to create other administrative accounts.
-FR3: Administrators must be able to create any standard user (student/business/business rep) account.
-FR4: Administrators must be able to approve or suspend a standard user account that is created by any standard user.
-FR5: Administrators must be able to suspend standard user accounts (in the case of misconduct) as well as re-activate them.
-FR6: Administrators must be able to archive content on the website, hiding the content from all standard users because of misconduct or other reasons but still being able to access it themselves.
-FR7: Administrators must be able to edit the settings of the graduate portal.
-FR8: Administrators must have the ability to change limited details of a standard user account upon agreement with that specific standard user.
-FR9: Administrators should be provided with an interface to perform all of the aforementioned actions.
+* FR1: Administrators are required to have full access to the graduates portal along with an additional admin console from which they can perform administrative actions.
+* FR2: Administrators must be able to create other administrative accounts.
+* FR3: Administrators must be able to create any standard user (student/business/business rep) account.
+* FR4: Administrators must be able to approve or suspend a standard user account that is created by any standard user.
+* FR5: Administrators must be able to suspend standard user accounts (in the case of misconduct) as well as re-activate them.
+* FR6: Administrators must be able to archive content on the website, hiding the content from all standard users because of misconduct or other reasons but still being able to access it themselves.
+* FR7: Administrators must be able to edit the settings of the graduate portal.
+* FR8: Administrators must have the ability to change limited details of a standard user account upon agreement with that specific standard user.
+* FR9: Administrators should be provided with an interface to perform all of the aforementioned actions.
 
 
 
@@ -46,10 +45,10 @@ FR9: Administrators should be provided with an interface to perform all of the a
 
 ### Quality Requirements:
 
-N-FR1: Availability - The administrative interface/console must be accessible at any time to an administrative user.
-N-FR2: Usability - The console must also allow for simple creation/suspension/approval of user accounts.
-N-FR3: Scalability - The console must able to register/create large groups of user accounts (i.e., a new year of COS students)
-N-FR4: Performance - Administrative and user accounts should be created/suspended within a reasonable timeframe. Administrative accounts must be able to immediately archive content on the website
+* N-FR1: Availability - The administrative interface/console must be accessible at any time to an administrative user.
+* N-FR2: Usability - The console must also allow for simple creation/suspension/approval of user accounts.
+* N-FR3: Scalability - The console must able to register/create large groups of user accounts (i.e., a new year of COS students)
+* N-FR4: Performance - Administrative and user accounts should be created/suspended within a reasonable timeframe. Administrative accounts must be able to immediately archive content on the website
 
 
 ## COMPONENTS/SERVICES OF OUR FEATURE
