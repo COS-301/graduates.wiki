@@ -246,3 +246,25 @@ Software Requirements:
 ## Test Deliverables 
 * Test Plan
 * Test Case Document/Log 
+
+
+***
+
+# Usability Test Report 
+
+_Tester:_ Jade Peche 
+_Date of tests:_ 10 April 2022
+
+## Intent of this Document 
+The purpose of this document is to show the results of the usability tests performed on the components of the UI kit created by the UI engineers and designers. 
+The tests will highlight whether the components are effective, efficient and user friendly and don't disable the users in any way.
+If the components pass the test, the components will be pushed to the repository. If they fail the test, the UI engineers will be informed, and the components will be retested until they pass the test.
+The next few pages contain the results from the usability tests performed. 
+
+## Component: Headers and Footers 
+Creator: Unaizah Mohamed 
+
+### Effectiveness of the component 
+![image](https://user-images.githubusercontent.com/99653954/163987892-1663ab2d-6b73-4807-ab59-a131ec40e0f6.png)
+
+
