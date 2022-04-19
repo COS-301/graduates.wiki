@@ -64,16 +64,6 @@ https://drive.google.com/file/d/1sMa09tRVIkN709J_VzcLor_YVsmG_sYj/view
 
 Wireframes, Design Mockups and Design Components of the Admin Console produced by team Designer: Mr Tariq Carrim (20581018).
 
-Wireframes:
-
-
-Mockup Designs: Web App:
-
-
-
-Mockup Designs: Mobile App
-
-
 Link to Design Page of the Repository Wiki:
 https://github.com/COS-301/graduates/wiki/Design#1-ui-kit
 
