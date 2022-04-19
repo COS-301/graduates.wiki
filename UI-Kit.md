@@ -265,6 +265,7 @@ The next few pages contain the results from the usability tests performed.
 Creator: Unaizah Mohamed 
 
 ### Effectiveness of the component 
-![image](https://user-images.githubusercontent.com/99653954/163987892-1663ab2d-6b73-4807-ab59-a131ec40e0f6.png)
+![image](https://user-images.githubusercontent.com/99653954/163988016-fc7ea562-7d37-4ae2-9bf0-b7a83c9f32e5.png)
+
 
 
