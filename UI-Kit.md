@@ -325,3 +325,32 @@ Creator: Emmanuel Khoza
 # Signing off feature
 ![Acceptance Criteria Checklist - Sheet1_page-0001](https://user-images.githubusercontent.com/100767058/164003636-e8610bf1-dbe7-49db-b79c-d15b4bdae8a1.jpg)
 
+# Coding Standards: UI Kit
+
+Firstly, all components will be made using angular and uploaded to the graduate’s repo via a feature branch from your forked repo.
+
+## Creation of a project:
+Projects must be created in Angular.
+Libraries must be created using the Nx console and commands, not by Angular CLI.
+Components must be generated via the Nx console and not by the Angular CLI.
+
+## HTML:
+HTML5 must be used where applicable. 
+Meta tags must be included declaring who created the component and what the purpose of it is, as well as a short description of the component so that it is searchable in the library.
+
+## CSS:
+All CSS must be done in files with the extension SCSS.
+Tailwind must be included as a dependent framework for CSS.
+No Bootstrap styling may be used.
+Make sure to use a very specific class name as style selector for the elements and not something as general as “.button”, because this can override the styling for many elements which is not necessarily intended.
+
+## JavaScript/Typescript:
+Must be done in files with the .ts extension.
+No functionality may be given to components outside of visuals and animations.
+Components need to be exported as modules for other groups to import and use.
+If it is something general that will be used on every page, then links can be hardcoded (e.g. links in a navbar), but otherwise functionality must be added in the constructor of the component so that the UI engineer can edit the link or text of the component.
+
+## Dependencies:
+Tailwind.
+
+
