@@ -141,9 +141,23 @@ My responsibilities as the person in charge of the developer operations for the 
 ## 8. Acceptance Criteria
 
 The storage feature provides a backbone for the entire Mini-Project as a core functional requirement is data upload/retrieval by the respective users. With this fact in mind, we have set significant acceptance criteria before the release of this feature:
-- Data upload/retrieval must have a near perfect success rate, when users use our feature there must be minimal errors when interacting with the database through the API. Any errors in the regard must be caught and the user must be notified of the issue immediately.
-- The database must be very secure, this feature will not be suitable for release if infiltrators can damage/steal valuable information that our users have stored.
-- The UI must be aesthetically pleasing and completely functional, a UI with even a few faults will make the user-experience inadequate. This in turn will damage our entire system's reputation among other repercussions.
+
+* File upload must have a near perfect success rate, when users use our feature there must be minimal errors when interacting with the database.  Any errors while uploading must be caught and the user must be notified.
+* File download must be quite reliable as well. When a user attempts to download the file it must be:
+ 
+    * The correct file selected by the user.
+ 
+          * 
+          * The same file format that  was uploaded.
+          * Not corruptible in any way.
+
+
+
+*  The UI must be aesthetically pleasing and completely functional, a UI with even a few faults will make the user-experience inadequate. This in turn will damage our entire system's reputation among other repercussions.
+* Feature should be able to integrate the other features and the mini-project as a whole.
+* Interface: 
+    * Feature must contain a user-friendly interface for the user to upload their files. This includes a "file upload" button as well as a brief menu 
+      to select which files to upload.
 
 
 
