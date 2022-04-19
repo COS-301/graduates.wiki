@@ -267,5 +267,57 @@ Creator: Unaizah Mohamed
 ### Effectiveness of the component 
 ![image](https://user-images.githubusercontent.com/99653954/163988016-fc7ea562-7d37-4ae2-9bf0-b7a83c9f32e5.png)
 
+### Efficiency of the component 
+![image](https://user-images.githubusercontent.com/99653954/163988165-5c4a1741-3be0-4286-90f7-87e96a4046b9.png)
+
+### User Friendliness
+![image](https://user-images.githubusercontent.com/99653954/163988360-821add7a-1845-4e08-b235-7bf459c6733b.png)
+
+## Component: Buttons and Dropdown 
+Creator: Markus van Tubbergh 
+
+### Effectiveness of the component 
+![image](https://user-images.githubusercontent.com/99653954/163988425-49bb9ecd-4c85-4ed8-9dd9-7a76ba3dbb95.png)
+
+### Efficiency of the component 
+![image](https://user-images.githubusercontent.com/99653954/163988462-47a57a25-77f8-4c47-b174-7a53be387c00.png)
+
+### User Friendliness
+![image](https://user-images.githubusercontent.com/99653954/163988512-4be17284-6b1c-4928-82fd-e2401203a1e7.png)
 
 
+## Component: Cards
+Creator: Matthew Marsden
+
+### Effectiveness of the component 
+![image](https://user-images.githubusercontent.com/99653954/163988602-396cebfe-c718-411c-b139-5addb012bcbf.png)
+
+### Efficiency of the component 
+![image](https://user-images.githubusercontent.com/99653954/163988656-5a8cec80-9a28-43aa-b5be-adb4894b6baa.png)
+
+### User Friendliness
+![image](https://user-images.githubusercontent.com/99653954/163988683-00e5fd94-702b-4520-afb4-9bf2b4976f0b.png)
+
+## Component: Navbar
+Creator: Emmanuel Khoza
+
+### Effectiveness of the component 
+![image](https://user-images.githubusercontent.com/99653954/163988778-c38b8fa8-5ff1-419f-afe6-4670dc4a7ed1.png)
+
+### Efficiency of the component 
+![image](https://user-images.githubusercontent.com/99653954/163988811-d304900c-9f7d-4237-a4f2-c955e9a6d10a.png)
+
+### User Friendliness
+![image](https://user-images.githubusercontent.com/99653954/163988847-b665361a-e4eb-4f32-a7ff-21fb929cf5f4.png)
+
+## Component: Tabs
+Creator: Emmanuel Khoza
+
+### Effectiveness of the component 
+![image](https://user-images.githubusercontent.com/99653954/163988935-27302037-66ac-45df-9d75-c14773d797fb.png)
+
+### Efficiency of the component 
+![image](https://user-images.githubusercontent.com/99653954/163988960-3b6697eb-3f02-49a4-b31f-aba153b05abf.png)
+
+### User Friendliness
+![image](https://user-images.githubusercontent.com/99653954/163989000-fd1dbca7-cd9e-4093-87de-757fe2355259.png)
