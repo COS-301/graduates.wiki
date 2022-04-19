@@ -76,5 +76,6 @@ ApiCompanyExploreUserEntity{<br/>
 
 ## Designs
 Final Mobile Mockups:
+
 <img width="317" alt="Screenshot 2022-04-19 201753" src="https://user-images.githubusercontent.com/85834971/164069728-8247e10d-6ccc-4711-8652-06ff85a37db8.png">
 
