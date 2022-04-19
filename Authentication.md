@@ -45,6 +45,9 @@ As documented in the following research section, the team has undergone meticulo
 
 [Repository Data-access](https://docs.google.com/document/d/1dve-zOGic_iEy3HsTD4i4-LUm56pf1FGmGKJCTIx_qY/edit?usp=sharing): This document is the contract created by Leonardo about the functions created in the authentication features repository.
 
+## Contracts
+
+
 ## Functional Requirements
 ### FR1: Registration
 This entails that the portal has an Email verification to make sure that the email is a student email when registering and not a random person trying to access the portal. The emails must also be checked to see if they are valid email addresses in use and not ‘dummy’ emails. The passwords of users need to meet a certain criteria for the users safety such as the passwords being a minimum 8 characters in length and containing at least 1 special character. The password also needs to be hashed and salted so the user's login details are encrypted and can not easily be stolen.
