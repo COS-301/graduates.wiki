@@ -65,13 +65,22 @@ Process: Checks Email to ensure the user is registered and checks password to de
 Output: The user will be logged in to the portal.
 
 ### FR3: Session Identification/Tokens/AuthGuards
-Session identification can be put in place to ensure that users are not taken advantage of such as a hacker using their session ID to use the portal for malicious purposes. We could potentially implement refresh tokens to stop this as the hacker would only have a certain amount of time before the token expires and a new one needs to be issued. Provide an API to identify the session, that will allow for admins to check the session. When Creating an account the email will be checked with OAuth to determine if the Gmail account is a University of Pretoria student account or if its another email that should not be allowed to create an account. When a user is logging in they will receive a JWT (JSON Web token) to authenticate them during their user session.
+Session identification can be put in place to ensure that users are not taken advantage of such as a hacker using their session ID to use the portal for malicious purposes. We could potentially implement refresh tokens to stop this as the hacker would only have a certain amount of time before the token expires and a new one needs to be issued. Provide an API to identify the session, that will allow for admins to check the session. When a user is logging in they will receive a JWT (JSON Web token) to authenticate them during their user session.
 
 Input: (There is no input the user would log in)
 
 Process: The user receives a session token
 
 Output: There is no output unless the session times out which will state the user has timed out.
+
+### FR4: Google OAuth
+Google OAuth was a necessary feature when creating an account. The email will be checked with OAuth to determine if the Gmail account is a University of Pretoria student account and not another Gmail account meaning that it is not associated with the University. This allows for a better way of validating accounts and ensuring that only users who are students can create student graduate accounts. 
+
+Input: An Email is entered
+
+Process: The Email is checked through Google OAuth to ensure it is a student of the University of Pretoria.
+
+Output: The account will be allowed to be created and registered.
 
 ## Use case diagrams
 
@@ -154,6 +163,10 @@ Authentication as a feature holds much importance in the scope of this project. 
 * Registration must check to see if users are students of the University of Pretoria for the sake on integrity.
 * Login must accurately assign the correct token to the user who has logged in.
 * Users data must be secure during the registration to ensure it is not used maliciously.
+
+## Expanding on the feature
+After completing the work of the authentication feature there are thoughts on what the following year will do to expand on the feature. With Authentication there are the goals to implement a forgot password feature for students to access their passwords. Another goal of creating 2-factor authentication for login to ensure a safer and more reliable system of confirming the user. The existing functions of the Login, Registration and session identification could also updated or expanded upon to create a better system than what was previously made. There are many options and methods to use for a new and improved take on authentication, future teams will need to research in to what can be done and present a better version of what currently exists.
+
 
 ## UI Engineer
 ### Component Structure Diagrams 
