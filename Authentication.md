@@ -56,7 +56,7 @@ Process: Check the Email to be a student/company email and password follows stan
 Output: The user will be logged in.
 
 ### FR2: Login
-The login feature requires Email validation to ensure it is on the system for an existing user and that the email address is correct for a user. Passwords must also be checked to be correct and correspond if the email address is valid. A forgotten password system could potentially be in place in the case that the user forgets their password allowing them to recover it to login.
+The login feature requires Email validation to ensure it is on the system for an existing user and that the email address is correct for a user. Login is done through OAuth to ensure it is a student Gmail account. Passwords must also be checked to be correct and correspond if the email address is valid. A forgotten password system could potentially be in place in the case that the user forgets their password allowing them to recover it to login.
 
 Input: Enter Email and Password
 
@@ -74,13 +74,13 @@ Process: The user receives a session token
 Output: There is no output unless the session times out which will state the user has timed out.
 
 ### FR4: Google OAuth
-Google OAuth was a necessary feature when creating an account. The email will be checked with OAuth to determine if the Gmail account is a University of Pretoria student account and not another Gmail account meaning that it is not associated with the University. This allows for a better way of validating accounts and ensuring that only users who are students can create student graduate accounts. 
+Google OAuth was a necessary feature when creating an account or when logging in to use the portal. The email will be checked with OAuth to determine if the Gmail account is a University of Pretoria student account and not another Gmail account meaning that it is not associated with the University. This allows for a better way of validating accounts and ensuring that only users who are students can create student graduate accounts.
 
 Input: An Email is entered
 
 Process: The Email is checked through Google OAuth to ensure it is a student of the University of Pretoria.
 
-Output: The account will be allowed to be created and registered.
+Output: The account will be allowed access to the portal.
 
 ## Use case diagrams
 
