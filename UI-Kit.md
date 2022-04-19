@@ -325,6 +325,8 @@ Creator: Emmanuel Khoza
 # Signing off feature
 ![Acceptance Criteria Checklist - Sheet1_page-0001](https://user-images.githubusercontent.com/100767058/164003636-e8610bf1-dbe7-49db-b79c-d15b4bdae8a1.jpg)
 
+***
+
 # Coding Standards: UI Kit
 
 Firstly, all components will be made using angular and uploaded to the graduate’s repo via a feature branch from your forked repo.
