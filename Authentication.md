@@ -85,15 +85,16 @@ Output: The account will be allowed access to the portal.
 ## Use case diagrams
 
 ### Registration
-![Registration](https://user-images.githubusercontent.com/93526910/163652407-0d3ffbde-325e-435e-b925-27021ab81e03.jpg)
+![Registration](https://user-images.githubusercontent.com/93526910/164004384-7117bcb9-4af3-4437-930e-b08c277418ed.jpg)
 
 
 ### Login
-![Login](https://user-images.githubusercontent.com/93526910/163652416-8f0ff154-3b4d-4122-8aaf-1ddc4e5ec8e7.jpg)
+![Login](https://user-images.githubusercontent.com/93526910/164004401-70d40b5f-77c8-4a7a-afd6-2c28ee59a3d5.jpg)
+
 
 
 ### Authentication
-![Authentication system](https://user-images.githubusercontent.com/93526910/163652425-76efa7fc-4e8b-4b33-af3b-b5deca0a9991.jpg)
+![Authentication system](https://user-images.githubusercontent.com/93526910/164004416-5c2c4db3-f3b0-4c0d-855f-53be9097bd88.jpg)
 
 
 
