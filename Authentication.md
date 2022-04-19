@@ -177,3 +177,6 @@ After completing the work of the authentication feature there are thoughts on wh
 ![PostRegistration](https://user-images.githubusercontent.com/100567494/159992300-7907cb01-b0c8-4fdb-a187-322a5f73fd56.jpg)
 ![PostLogin](https://user-images.githubusercontent.com/100567494/159992311-681a9f94-52f7-4198-9545-b8bc6549d9a3.jpg)
 
+## Signature
+The Business Analyst for Team Delphi was Damian Vermeulen, he created the use case diagrams for the wiki, the SRS document, this wiki page for authentication, helped research various information needed for the features success, the original functional requirements page that has been updated since and created the entry for team Delphi in the requirements page.
+Signed off by DPA Vermeulen
