@@ -77,7 +77,7 @@ Process: The user receives a session token
 Output: There is no output unless the session times out which will state the user has timed out.
 
 ### FR4: Google OAuth
-Google OAuth was a necessary feature when creating an account or when logging in to use the portal. The email will be checked with OAuth to determine if the Gmail account is a University of Pretoria student account and not another Gmail account meaning that it is not associated with the University. This allows for a better way of validating accounts and ensuring that only users who are students can create student graduate accounts.
+Google OAuth was a necessary feature when logging in to use the portal. The email will be checked with OAuth to determine if the Gmail account is a University of Pretoria student account and not another Gmail account meaning that it is not associated with the University. If the account is a student account then the user will be logged in using Google OAuth. This allows for a better way of validating accounts and ensuring that only users who are students can create student graduate accounts.
 
 Input: An Email is entered
 
