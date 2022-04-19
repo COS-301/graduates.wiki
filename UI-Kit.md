@@ -321,3 +321,7 @@ Creator: Emmanuel Khoza
 
 ### User Friendliness
 ![image](https://user-images.githubusercontent.com/99653954/163989000-fd1dbca7-cd9e-4093-87de-757fe2355259.png)
+
+# Signing off feature
+![Acceptance Criteria Checklist - Sheet1_page-0001](https://user-images.githubusercontent.com/100767058/164003636-e8610bf1-dbe7-49db-b79c-d15b4bdae8a1.jpg)
+
