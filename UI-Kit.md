@@ -176,3 +176,73 @@ The other feature teams can apply the components in the UI Kit as they see fit a
       team.
 
 
+***
+
+# Test Plan 
+## Introduction 
+This document describes the Feature Test Plan for the UI Kit feature of the graduate portal.
+The UI kit will provide a variety of UI elements that will be available for all the teams working on the graduate portal, therefore these UI elements will need to be tested using usability tests. We cannot do unit tests, because there is no
+functionality to the components in the UI Kit – the functionality will be added by the other teams that use the components.
+
+## References
+UI Kit Requirements Documentation 
+
+## Features to be tested
+* Navigation bar
+* Tabs
+* Buttons
+* Cards
+* Dropdown menu
+* Footer 
+* Headers
+
+## Features not to be tested 
+* Theme
+
+## Test Approach
+The tester will perform usability tests for every UI component using their knowledge on user interface design and multimedia practices.
+
+## Entry Criteria 
+* Testing will commence when the UI components have been created
+* Testing will continue if/when new UI components are added further
+along in the development process
+
+## Exit Criteria 
+* Testing will end when all possible UI components have been tested and have passed the tests
+
+## Test Logging Process
+* Each test will be documented and logged in a Test Log Document/Rubric
+* Each entry of the log will have the following information:
+> * Name of component 
+> * Date tested 
+> * Creator of component 
+> * Tester 
+> * Pass/Fail 
+> * Comments 
+
+## Test fail process 
+* If a test fails:
+> * The UI engineer will be sent the following information:
+> > * the name of the component that failed the test 
+> > * The reason the test failed
+> > * Possibly a solution to the problem
+> * Once the UI engineer or another team member has resolved the issue, the component will be tested again.
+
+## Roles and Responsibilities 
+Tester: Jade Peche 
+* Responsibilities: Test planning, test documentation, test execution 
+
+## Schedule 
+1. Create test plan document 
+2. Create Usability Test Rubric 
+3. Generate tests for each UI component 
+
+## Test Environment 
+Software Requirements:
+* Visual Studio Code
+* Node.js
+* Angular CLI
+
+## Test Deliverables 
+* Test Plan
+* Test Case Document/Log 
