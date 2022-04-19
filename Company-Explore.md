@@ -81,5 +81,6 @@ Initial Mobile Mockups:
 
 Final Mobile Mockups:
 
-<img width="317" alt="Screenshot 2022-04-19 201753" src="https://user-images.githubusercontent.com/85834971/164069728-8247e10d-6ccc-4711-8652-06ff85a37db8.png">
+![image](https://user-images.githubusercontent.com/85834971/164070943-27523d45-c1ff-4d20-a081-86a51c3a25b2.png)
+![image](https://user-images.githubusercontent.com/85834971/164070970-2da0dbff-3e41-4087-897d-bed569b3c84c.png)
 
