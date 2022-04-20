@@ -104,6 +104,6 @@
 > All acceptance criteria should be completed.
 > 1. The Student’s name and student number must be present.
 > 2. The Student’s contact details must to be present.
-> 3. The Student Profile page must be require other user to request for access
+> 3. The Student Profile page must include the request for access component
 
 
