@@ -37,8 +37,9 @@
 # **Components/Services**
 > ## 1. Adir Miller [Project Manager]:
 > > ### Tasks:
-> > > * Was project manager
-
+> > > * Kept track of the project and made sure team was working on correct features
+> > > * Helped with Bug Fixes
+> > > * Organized and monitored integration with other teams
 
 > ## 2. Rourke Amiss [Business Analyst]:
 > > ### Tasks:
@@ -50,7 +51,6 @@
 > > > > [SRS Document for Student Profiles.pdf](https://github.com/COS-301/graduates/files/8519650/Student.Profiles.SRS.Documentation.pdf)
 > > > * Compiled the wiki
 > > > * Signed off on the Acceptance Criteria
-
 
 > ## 3. Xander Coetzer [Role]:
 > > ### Tasks:
