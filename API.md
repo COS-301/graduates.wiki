@@ -1,26 +1,79 @@
 # Documentation
 # Hosting API Documentation (By Delivery team)
+
 ## Requirements
 
-## Architecture 
-The hosting API is made up of two string objects, a name, and a status
-***
+All APIs, and services need to have a status so that we know whether they are running or not an example is the twitter status API: https://api.twitterstat.us/
 
+The hosting API should work similar to the twitter status API and ping all the various services to see if they are running or not.
+
+## Architecture
+
+### Hosting Entity (called ApiHosting)
+
+The ApiHosting is made up of two string objects, a name, and a status.
 
 ![image](https://user-images.githubusercontent.com/90533439/164194131-d000e78f-5a24-496f-977e-87bc430096a8.png)
 
-the name is the name of the service
-The status is the, status of the service status can be either: Operational, Non-Operational, or Under Development
+name: the name of the API/ service
+status: the status of the API/service which can be either: Operational, Non-Operational, or Under Development
 
-status use cases:
-Operational: All APIs and Services that are up should be Operational. 
-***
+status Options:
+**Operational:** All APIs and Services that are up should be Operational.
+**Non-Operational:** All APIs that exists, however are not functionating for some reason, are Non-Operational.
+**Under development:** All APIs and services that are not yet implemented should been Under Development.
 
-Non-Operational: All APIs that exists, however are not functionating for some reason, are Non-Operational.
-Under development: All APIs and services that are not yet implemented should been Under Development.
+the status was not implemented as an enum at the point as the requirement for the type of status is subject to change in future.
+
+### Hosting Resolver
+
+The hosting API only has one query which returns an array of ApiHosting objects.
+
+![5970cd9892cf35e2c5c2a2d46f4f9acd.png](:/f350bfc416214ec48edcafa5aa8c71eb)
+
 ## Implementation Details
 
+### Imports
+
+the @nestjs/terminus library was used to to ping check the various services documentation for @nestjs/terminus that was used :
+
+-https://docs.nestjs.com/recipes/terminus
+
+-https://wanago.io/2021/10/11/api-nestjs-health-checks-terminus-datadog/
+
+### Performing health checks:
+
+to perform health checks the following needs to be present:
+
+![139435b20930f48d287c143489b49ef4.png](:/22996e7593a84401a1b60b5b8bb972c8)
+
+one needs a HealthCheckService and a HttpHealthIndicator because the health checks are performed using a get request, if the services is unable to respond to the get request then it is "Non-Operational" otherwise it is "Operational"
+
+Since all the API are implemented using graphQL the get request needs to send an actual query to http://localhost:3333/graphql instead of using the various existing queries and specializing the get request for each API a simple ping check query was added to each API, that simple returns a string with the text "on". The Query is name is as follows "pingNameOfTheAPI" for the example the query inside the resolver of the Storage API is as follows:
+
+![2ed3c2adcfa8ff69fb53d8082ffe5fca.png](:/90aba2b5bdbe4d56b21befe12b195863)
+
+One can now ping  the storage API with a get request using the following URL [http://localhost:3333/graphql?query={pingStorage}](http://localhost:3333/graphql?query=%7BpingStorage%7D) this then allows us to create a generic health check function called checkApiHealth() which will not need to be updated as APIs are added and removed.
+
+![1e9a0145063ba212db761310c29ccc11.png](:/be19a79d510247eca2add7f03f1a68b9)
+
+the parameters are a HealthCheckParameters array which is an array that contains all the APIs that need to be ping checked.
+
+![2d36548eaea5242f2ac454008320b627.png](:/54d5d613a0434c89a96192192277efe4)
+
+new APIs and should be added to this array, those APIs should also have a pingNameOfTheAPI query insider their resolver as specified above.
+
+lastly we have the AddAllUnimplemented() function which simply adds all the API's and services that are Under Development. this should be updated during the development process.
+
+![0abf666e642072f248aaeb3791c46dc7.png](:/b6aa4c0e0ddf4bac8072585785f1de22)
+
 ## Future Plans
+
+- In future the API could potentially provide a way to check the up-time and down-time of APIs and services. 
+- consider the twitter Status API, it also provides a way to record past incidents were specific services were not available this will can be implemented as well.
+- A potential refactor in future, calling this API the hosting API might not be the best choice for a name a potential refactor might be needed.
+
+* * *
 
 # Storage API Documentation
 ## Requirements
