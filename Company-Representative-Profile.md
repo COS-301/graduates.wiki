@@ -81,6 +81,7 @@
 > > > * Generation of meeting minutes.
 
 > > ### Contributions:
+> > > * Did research on our given feature to prepare documentation and requirements.
 > > > * Generated the Use-Case Diagram
 > > > * Generated the SRS Document and Meeting Minutes
 > > > > 1.  [SRS Document for Ada](https://github.com/COS-301/graduates/files/8346502/Ada.-SRS.pdf)
