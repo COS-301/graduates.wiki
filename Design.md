@@ -83,6 +83,18 @@ https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sha
 **Final Version 5.0 Wireframes Preview:**
 https://xd.adobe.com/view/eaea7342-093d-4872-a08e-6a8af4ceb848-bfb9/
 
+&nbsp;&nbsp;&nbsp;
+
+**Final Version 6.0:**
+The final version 6.0 includes an admin console version of the UI Kit.
+
+**Final Version 6.0 Original Document:**
+https://drive.google.com/drive/folders/1s39ThrJ020QVkRg61iH-0Rd7BxV6-MdF?usp=sharing
+
+**Final Version 6.0 Wireframes Preview:**
+https://xd.adobe.com/view/9d6bc299-ed53-4d1b-9cd1-8539f28d943a-c838/
+
+
 
 **Contributor:**  MatthewRobinMarsden (Matthew Marsden)
 
