@@ -7,7 +7,8 @@
   other users and recruiters after requesting for access. It contains information that is used to identify the Student, such as their name, profile 
   photo, contact details and academic record.
 
-# **Functional Requirements**
+# **Functional Requirements And Use Case Diagram**
+> ## Functional Requirements:
 > > * FR1: Student Profile page must have the name and surname of the Student.
 > > * FR2: Student Profile page must have the contact information of the Student, either an email address and/or phone number.
 > > * FR3: Student Profile page must have a Profile Photo of the Student
@@ -16,8 +17,7 @@
 > > * FR6: Student Profile page must be accessible by other Students and Companies that have requested for access.
 > > * FR7: Student Profile page must have addable tags such that users and companies can identify the Student's interests (including employment status).
 
-# **Use Case Diagram**
-> ## Functional Requirements:
+> ## Use Case Diagram:
 > > ![image](https://user-images.githubusercontent.com/92760271/164324823-8fcde8b0-e484-42b6-9646-7ae9a9573a94.png)
 
 # **Optional Requirements**
