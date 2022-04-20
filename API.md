@@ -13,18 +13,6 @@ The hosting API should work similar to the twitter status API and ping all the v
 
 The ApiHosting is made up of two string objects, a name, and a status.
 
-## Requirements
-
-All APIs, and services need to have a status so that we know whether they are running or not an example is the twitter status API: https://api.twitterstat.us/
-
-The hosting API should work similar to the twitter status API and ping all the various services to see if they are running or not.
-
-## Architecture
-
-### Hosting Entity (called ApiHosting)
-
-The ApiHosting is made up of two string objects, a name, and a status.
-
 ![image](https://user-images.githubusercontent.com/90533439/164194131-d000e78f-5a24-496f-977e-87bc430096a8.png)
 
 name: the name of the API/ service
