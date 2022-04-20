@@ -168,7 +168,7 @@ FR5. All of the features of the web app must function as expected on a mobile ap
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.3.6. For retrieving data from an API into the PWA, GraphQL must be used.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-POST request methods are used by GraphQL to send data to the API server.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-POST methods are used by GraphQL to send data to the API server.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-Service Workers that are set up by Angular only cache API with GET methods
 
