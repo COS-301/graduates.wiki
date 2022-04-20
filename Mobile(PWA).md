@@ -48,7 +48,7 @@ FR5. All of the features of the web app must function as expected on a mobile ap
 
 &nbsp;&nbsp;NFR3.   The performance of the web app must be similar to that of a mobile app.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NFR3.1. The time it takes from when the application loads to the user being able to interact with it must be under 3.8  seconds.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NFR3.1. The time it takes from when the web app loads to the user being able to interact with it must be under 3.8  seconds.
  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NFR3.2. The time at which the first text or image is painted must be under 1.8 seconds.
 
