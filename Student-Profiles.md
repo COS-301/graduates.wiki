@@ -69,9 +69,10 @@
 > > ### Task:
 > > > 
 
-> ## 7. Tabitha Jemwa [Role]:
+> ## 7. Tabitha Jemwa [Service Engineer]:
 > > ### Task:
-> > > 
+> > > * Responsible for implementing the service layer and the business logic of the backend.
+> > > * [Backend for Student Profiles](https://github.com/COS-301/graduates/wiki/BackEnd-for-the-Student-Profile-Feature-by-Tabitha-Jemwa---u19294418)
 
 > ## 8. Cara Grobler [Role]:
 > > ### Task:
