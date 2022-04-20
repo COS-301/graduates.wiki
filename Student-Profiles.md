@@ -54,7 +54,7 @@
 > > > * Signed off on the Acceptance Criteria
 
 
-> ## 3. Xander Coetzer [Role]:
+> ## 3. Xander Coetzer [API Engineer]:
 > > ### Tasks:
 > > > * Responsible for creating the API for the Student Profiles feature.
 > > > > * This entailed creating an endpoint to retrieve the student profile and another endpoint to edit the data of a particular student.
