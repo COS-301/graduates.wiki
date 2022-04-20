@@ -4,6 +4,8 @@
 
 ## Architecture 
 The hosting API is made up of two string objects, a name, and a status
+***
+
 
 ![image](https://user-images.githubusercontent.com/90533439/164194131-d000e78f-5a24-496f-977e-87bc430096a8.png)
 
@@ -11,7 +13,9 @@ the name is the name of the service
 The status is the, status of the service status can be either: Operational, Non-Operational, or Under Development
 
 status use cases:
-Operational: All APIs and Services that are up should be Operational.
+Operational: All APIs and Services that are up should be Operational. 
+***
+
 Non-Operational: All APIs that exists, however are not functionating for some reason, are Non-Operational.
 Under development: All APIs and services that are not yet implemented should been Under Development.
 ## Implementation Details
@@ -54,3 +58,6 @@ The above mentioned team will create a system where it is possible to check if t
 - Mobile API is not needed, this will be communicated with Arne to figure out what needs to be done for the Mobile feature.
 - Storage will need to be done using a rest API instead of graphQL however everyone else will still need to use graphQL.
 - We need to contact the developer of the tuks timetable app as they can give us guidance on how to use the UP API.
+***
+
+***
