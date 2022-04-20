@@ -280,50 +280,62 @@ Creator: Unaizah Mohamed
 Creator: Markus van Tubbergh 
 
 ### Effectiveness of the component 
-![image](https://user-images.githubusercontent.com/99653954/163988425-49bb9ecd-4c85-4ed8-9dd9-7a76ba3dbb95.png
+![Screenshot 2022-04-20 at 19 35 43](https://user-images.githubusercontent.com/99653954/164289701-c3e5fb22-3277-4615-9f95-8bf29b731679.png)
+
 
 ### Efficiency of the component 
-![image](https://user-images.githubusercontent.com/99653954/163988462-47a57a25-77f8-4c47-b174-7a53be387c00.png)
+![Screenshot 2022-04-20 at 19 35 58](https://user-images.githubusercontent.com/99653954/164289734-3453426b-acc4-4a0d-8188-a608614e491e.png)
+
 
 ### User Friendliness
-![image](https://user-images.githubusercontent.com/99653954/163988512-4be17284-6b1c-4928-82fd-e2401203a1e7.png)
+![Screenshot 2022-04-20 at 19 36 17](https://user-images.githubusercontent.com/99653954/164289776-606abebf-0319-44d4-98ff-2f8445919e80.png)
 
 
 ## Component: Cards
 Creator: Matthew Marsden
 
 ### Effectiveness of the component 
-![image](https://user-images.githubusercontent.com/99653954/163988602-396cebfe-c718-411c-b139-5addb012bcbf.png)
+![Screenshot 2022-04-20 at 19 36 38](https://user-images.githubusercontent.com/99653954/164289838-db4215d4-4a95-4021-8f8b-e7578236422f.png)
+
 
 ### Efficiency of the component 
-![image](https://user-images.githubusercontent.com/99653954/163988656-5a8cec80-9a28-43aa-b5be-adb4894b6baa.png)
+![Screenshot 2022-04-20 at 19 36 56](https://user-images.githubusercontent.com/99653954/164289883-8f1841d9-9f4c-455a-8eb6-bdb3a9b70c7b.png)
+
 
 ### User Friendliness
-![image](https://user-images.githubusercontent.com/99653954/163988683-00e5fd94-702b-4520-afb4-9bf2b4976f0b.png)
+![Screenshot 2022-04-20 at 19 37 12](https://user-images.githubusercontent.com/99653954/164289927-48571680-72f5-4986-b266-c9df258266f5.png)
+
 
 ## Component: Navbar
 Creator: Emmanuel Khoza
 
 ### Effectiveness of the component 
-![image](https://user-images.githubusercontent.com/99653954/163988778-c38b8fa8-5ff1-419f-afe6-4670dc4a7ed1.png)
+![Screenshot 2022-04-20 at 19 37 28](https://user-images.githubusercontent.com/99653954/164289977-631cdfa7-f7b1-44ab-8ae8-dfaf4881520b.png)
+
 
 ### Efficiency of the component 
-![image](https://user-images.githubusercontent.com/99653954/163988811-d304900c-9f7d-4237-a4f2-c955e9a6d10a.png)
+![Screenshot 2022-04-20 at 19 37 47](https://user-images.githubusercontent.com/99653954/164290030-bccb6607-49c0-46b3-9244-9aa93d234901.png)
+
 
 ### User Friendliness
-![image](https://user-images.githubusercontent.com/99653954/163988847-b665361a-e4eb-4f32-a7ff-21fb929cf5f4.png)
+![Screenshot 2022-04-20 at 19 38 02](https://user-images.githubusercontent.com/99653954/164290060-71598769-a551-4e9d-800a-307de5c944aa.png)
+
 
 ## Component: Tabs
 Creator: Emmanuel Khoza
 
 ### Effectiveness of the component 
-![image](https://user-images.githubusercontent.com/99653954/163988935-27302037-66ac-45df-9d75-c14773d797fb.png)
+![Screenshot 2022-04-20 at 19 38 17](https://user-images.githubusercontent.com/99653954/164290105-9b8247ab-03a4-4999-9f2d-420e43036082.png)
+
 
 ### Efficiency of the component 
-![image](https://user-images.githubusercontent.com/99653954/163988960-3b6697eb-3f02-49a4-b31f-aba153b05abf.png)
+![Screenshot 2022-04-20 at 19 38 33](https://user-images.githubusercontent.com/99653954/164290160-35e2b242-e5f0-4a71-ae64-aeff95b814c4.png)
+
 
 ### User Friendliness
-![image](https://user-images.githubusercontent.com/99653954/163989000-fd1dbca7-cd9e-4093-87de-757fe2355259.png)
+![Screenshot 2022-04-20 at 19 38 59](https://user-images.githubusercontent.com/99653954/164290223-9cdf9926-85e6-439c-aaad-0bfbf099dab9.png)
+
+***
 
 # Signing off feature
 ![Acceptance Criteria Checklist - Sheet1_page-0001](https://user-images.githubusercontent.com/100767058/164003636-e8610bf1-dbe7-49db-b79c-d15b4bdae8a1.jpg)
