@@ -56,7 +56,7 @@
 > > ### Tasks:
 > > > * Responsible for creating the API for the Student Profiles feature.
 > > > > * This entailed creating an endpoint to retrieve the student profile and another endpoint to edit the data of a particular student.
-> > > > * ![Edit Endpoint Example](https://user-images.githubusercontent.com/92760271/164223800-6b38e2fc-7fbc-48a0-a31d-a0ba7408928a.jpg)
+> > > > * Edit Endpoint Example: ![Edit Endpoint Example](https://user-images.githubusercontent.com/92760271/164223800-6b38e2fc-7fbc-48a0-a31d-a0ba7408928a.jpg)
 
 > ## 4. David Roodt [Data Engineer]:
 > > ### Tasks:
