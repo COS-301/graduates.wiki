@@ -30,7 +30,7 @@ The purpose of the Mobile Feature is to ensure that the UP Computer Science Grad
 
 FR5. All of the features of the web app must function as expected on a mobile app. 
 
-  FR6. The web app must be mobile responsive.
+&nbsp;&nbsp;&nbsp; FR5.1 The web app must be mobile responsive.
 ### 2.1.1 Use Case Diagrams
 
 ![image](https://user-images.githubusercontent.com/93667417/159969011-3db72a92-393d-4616-bcf6-48dd648c8aed.png)
