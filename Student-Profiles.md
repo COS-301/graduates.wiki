@@ -89,7 +89,7 @@
 > > > * Kept an eye on my teams pull requests in case there was code that didn’t make sense or if any of the tests failed, to keep the pipeline intact.
 > > > *	Discussed the protocols that need to be taken ,with the rest of the Dev Ops, if the Pipeline broke.
 > > > *	If an issue  was identified when reviewing a pull request a meeting would take place between myself and the coder to discuss the issue at hand and how we can go about correcting it.
-> > > * ![Operation Protocols](https://user-images.githubusercontent.com/92760271/164326930-9c320aa3-df89-4896-8864-ef6526f02fef.jpg)
+> > > * [Operation Protocols](https://user-images.githubusercontent.com/92760271/164326930-9c320aa3-df89-4896-8864-ef6526f02fef.jpg)
 
 
 
