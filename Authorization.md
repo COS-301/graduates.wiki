@@ -195,9 +195,15 @@ TBD
 > > * I created the API that connected to the back-end. The endpoints for the API are listed below: [Authorization Endpoints.pdf](https://github.com/COS-301/graduates/files/8519935/Authorization.Endpoints.pdf).
 
 
-proof of working queries from API:
 
+
+proof of working queries from API:
+![Capture9](https://user-images.githubusercontent.com/62636817/164192124-d66bc159-421c-447e-905c-e1a6afe1dd58.PNG)
+![Capture6](https://user-images.githubusercontent.com/62636817/164192156-fe3cbfd4-82b9-4e7e-a542-1f6f19b527fd.PNG)
+![Capture7](https://user-images.githubusercontent.com/62636817/164192151-ab61136b-45b8-42cd-9244-4ba5ced8a718.PNG)
+![Capture8](https://user-images.githubusercontent.com/62636817/164192143-3fe4ef8a-63ac-46df-865e-d0634bcc01e5.PNG)
 ![Capture10](https://user-images.githubusercontent.com/62636817/164191857-601b8d19-272e-4060-98ee-5bd087468ced.PNG)
+
 
 ## 9. Service Engineer role completed by Mr KM(Khotso) Bore u19180642
 * Communicated and collaborated with other Service Engineers to establish the groundwork for the service layer
