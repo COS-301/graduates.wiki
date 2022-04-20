@@ -24,7 +24,7 @@ status Options:
 **Non-Operational:** All APIs that exists, however are not functionating for some reason, are Non-Operational.
 **Under development:** All APIs and services that are not yet implemented should been Under Development.
 
-the status was not implemented as an enum at the point as the requirement for the type of status is subject to change in future.
+the status was not implemented as an enum as the requirement for the type of status is subject to change in future.
 
 ### Hosting Resolver
 
@@ -37,7 +37,7 @@ The hosting API only has one query which returns an array of ApiHosting objects.
 
 ### Imports
 
-the @nestjs/terminus library was used to to ping check the various services documentation for @nestjs/terminus that was used:
+the @nestjs/terminus library was used to to ping check the various services, documentation for @nestjs/terminus to refer to:
 
 -https://docs.nestjs.com/recipes/terminus
 
@@ -50,14 +50,14 @@ to perform health checks the following needs to be present:
 ![image](https://user-images.githubusercontent.com/90533439/164213310-3100a2a2-6d5f-4e35-956c-facce96bb830.png)
 
 
-one needs a HealthCheckService and a HttpHealthIndicator because the health checks are performed using a get request, if the services is unable to respond to the get request then it is "Non-Operational" otherwise it is "Operational"
+one needs a HealthCheckService and a HttpHealthIndicator because the health checks are performed using a get request, if the services is unable to respond to the get request then it is "Non-Operational" otherwise it is "Operational".
 
-Since all the API are implemented using graphQL the get request needs to send an actual query to http://localhost:3333/graphql instead of using the various existing queries and specializing the get request for each API a simple ping check query was added to each API, that simple returns a string with the text "on". The Query is name is as follows "pingNameOfTheAPI" for the example the query inside the resolver of the Storage API is as follows:
+Since all the API are implemented using graphQL the get request needs to send an actual query to http://localhost:3333/graphql. instead of using the various existing queries and specializing the get request for each API a simple ping check query that simply returns a string with the text "on" was added to each API. The Query name is as follows "pingNameOfTheAPI" for the example the query inside the resolver of the Storage API is as follows:
 
 ![image](https://user-images.githubusercontent.com/90533439/164213333-931b2ccd-2624-41db-b092-f281eb866eee.png)
 
 
-One can now ping  the storage API with a get request using the following URL [http://localhost:3333/graphql?query={pingStorage}](http://localhost:3333/graphql?query=%7BpingStorage%7D) this then allows us to create a generic health check function called checkApiHealth() which will not need to be updated as APIs are added and removed.
+One can now ping the storage API with a get request using the following URL [http://localhost:3333/graphql?query={pingStorage}](http://localhost:3333/graphql?query=%7BpingStorage%7D) this then allows us to create a generic health check function called checkApiHealth() which will not need to be updated as APIs are added and removed.
 
 ![image](https://user-images.githubusercontent.com/90533439/164213368-d1d6cbfd-8803-4a96-88d9-24095b759ce7.png)
 
