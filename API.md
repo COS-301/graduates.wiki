@@ -16,6 +16,7 @@ The ApiHosting is made up of two string objects, a name, and a status.
 ![image](https://user-images.githubusercontent.com/90533439/164194131-d000e78f-5a24-496f-977e-87bc430096a8.png)
 
 name: the name of the API/ service
+
 status: the status of the API/service which can be either: Operational, Non-Operational, or Under Development
 
 status Options:
