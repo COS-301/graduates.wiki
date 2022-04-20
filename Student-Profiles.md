@@ -106,6 +106,8 @@
 > All acceptance criteria should be completed.
 > 1. The Student’s name and student number must be present.
 > 2. The Student’s contact details must to be present.
-> 3. The Student Profile page must include the request for access component
+> 3. Student data must be pulled dynamically from the API
+
+> [Signing off of Feature for Team Pascal.pdf](https://github.com/COS-301/graduates/files/8525321/Acceptance.Criteria.for.Student.Profiles.pdf)
 
 
