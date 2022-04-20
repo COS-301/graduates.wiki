@@ -7,12 +7,6 @@ The hosting API is made up of two string objects, a name, and a status
 
 ![image](https://user-images.githubusercontent.com/90533439/164194131-d000e78f-5a24-496f-977e-87bc430096a8.png)
 
-`JS
-type ApiHosting{
-    name: String!
-    status: String!
-}
-`
 the name is the name of the service
 The status is the, status of the service status can be either: Operational, Non-Operational, or Under Development
 
