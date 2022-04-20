@@ -19,6 +19,7 @@ This is the documentation following the SRS format:
 
 * [SRS Document for CICD-GO.pdf](https://github.com/COS-301/graduates/files/8506586/SRS.Document.for.CICD-GO.pdf)
 
-* [SRS Document for JavaScript (Mobile Feature).pdf](https://github.com/COS-301/graduates/files/8520580/SRS.Document.for.JavaScript.Mobile.Feature.pdf)
+* [SRS Document for JavaScript(Mobile Feature).pdf](https://github.com/COS-301/graduates/files/8520775/SRS.Document.for.JavaScript.Mobile.Feature.pdf)
+
 
 
