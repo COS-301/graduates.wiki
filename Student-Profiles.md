@@ -46,6 +46,8 @@
 > > > * Formulating all the technical requirements for the Student Profiles.
 > > > > 1. Functional Requirements
 > > > > 2. Non-Functional Requirements
+> > > * Compiled the SRS 
+> > > > [SRS Document for Student Profiles.pdf](https://github.com/COS-301/graduates/files/8519650/Student.Profiles.SRS.Documentation.pdf)
 > > > * Compiled the wiki
 > > > * Signed off on the Acceptance Criteria
 
