@@ -121,6 +121,10 @@ site should access these resources instantly. This is to say authorization shoul
 > > * Worked hand in hand with the design team to ensure that client's expectations would be met.
 > > * Worked hand in hand to ensure that the back-end's designs and mocks would meet the clients standards.
 
+##Sprint 2
+
+I hereby declare that all the acceptance criteria have been met.The Authorization library is a working feature, and can be accessed and utilized by any other features working on the graduates portal project.
+  
 ## 6. Designer role completed by Mr H(Hamza) Allimia u18219919 
 **Design requirements completed for splint 1**
 * User flow diagrams
