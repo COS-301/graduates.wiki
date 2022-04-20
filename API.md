@@ -90,6 +90,11 @@ lastly we have the AddAllUnimplemented() function which simply adds all the API
 ## Architecture 
 ## Implementation Details
 ## Remarks for future Teams
+# Student Profiles API Documentation
+## Requirements
+## Architecture 
+## Implementation Details
+## Future Plans
 # General Remarks
 
 - Use camelCase when naming things.
