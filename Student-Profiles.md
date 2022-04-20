@@ -53,29 +53,31 @@
 
 
 > ## 3. Xander Coetzer [Role]:
-> > ### Task:
+> > ### Tasks:
 > > > 
 
 
-> ## 4. David Roodt [Role]:
-> > ### Task:
-> > > 
+> ## 4. David Roodt [Data Engineer]:
+> > ### Tasks:
+> > > * Planning of Data base schema
+> > > * Implementation of Data Base Schema
+> > > * Sql calls in repository layer
 
 > ## 5. Mohamed Nizhar Aboobaker [Role]:
-> > ### Task:
+> > ### Tasks:
 > > > 
 
 > ## 6. Daniel de Nobrega [Role]:
-> > ### Task:
+> > ### Tasks:
 > > > 
 
 > ## 7. Tabitha Jemwa [Service Engineer]:
-> > ### Task:
+> > ### Tasks:
 > > > * Responsible for implementing the service layer and the business logic of the backend.
 > > > * [Backend for Student Profiles](https://github.com/COS-301/graduates/wiki/BackEnd-for-the-Student-Profile-Feature-by-Tabitha-Jemwa---u19294418)
 
 > ## 8. Cara Grobler [Role]:
-> > ### Task:
+> > ### Tasks:
 > > > 
 
  
@@ -83,7 +85,6 @@
 > Note: All acceptance criteria should be completed.
 > 1. The Student’s name and student number must be present.
 > 2. The Student’s contact details must to be present.
-> 3. The Student Profile page must have editing functionality present.
-> 4. The Student Profile page must be require other user to request for access
+> 3. The Student Profile page must be require other user to request for access
 
 
