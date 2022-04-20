@@ -48,7 +48,7 @@ The hosting API only has one query which returns an array of ApiHosting objects.
 
 ### Imports
 
-the @nestjs/terminus library was used to to ping check the various services documentation for @nestjs/terminus that was used :
+the @nestjs/terminus library was used to to ping check the various services documentation for @nestjs/terminus that was used:
 
 -https://docs.nestjs.com/recipes/terminus
 
