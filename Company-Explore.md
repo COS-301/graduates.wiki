@@ -32,7 +32,9 @@ Testers - KC (Cornel) Coetzee <br/>
 * QR6: The feature must minimise the time taken to load all necessary information used.
 # What is to be done by future groups
 **Database:** <br/>
-Students next year should update the database schema, by adding isCompany field to the User table. By adding this field, it will assist the developers in differentiating a registered Company from a registered Student. Data engineers will only need to check this field in the User table instead of checking if CompanyId is null in the User table and if StudentNumber is null and employeeStatus is false in the UserProfile table when determining if a User is a company or student. 
+Students next year should update the database schema, by adding isCompany field to the User table. By adding this field, it will assist the developers in differentiating a registered Company from a registered Student. Data engineers will only need to check this field in the User table instead of checking if CompanyId is null in the User table and if StudentNumber is null and employeeStatus is false in the UserProfile table when determining if a User is a company or student.<br/>
+**UI:**<br/>
+Students next year should focus on improving performance by implementing caching, which will store and call the company data as you scroll down the page, rather than request all the company data at once. Students should also try to to work with other features to create a good UI flow, and an overall uniform look.
 # Information regarding the feature's implementation
 ## Entities structure
 ApiCompanyExploreEntity {<br/>
