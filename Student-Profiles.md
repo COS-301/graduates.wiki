@@ -90,7 +90,11 @@
 > > > *	Discussed the protocols that need to be taken ,with the rest of the Dev Ops, if the Pipeline broke.
 > > > *	If an issue  was identified when reviewing a pull request a meeting would take place between myself and the coder to discuss the issue at hand and how we can go about correcting it.
 > > > * [Operation Protocols](https://user-images.githubusercontent.com/92760271/164326930-9c320aa3-df89-4896-8864-ef6526f02fef.jpg)
-
+> > > * Operations Performed: 
+> > > > ![Cara](https://user-images.githubusercontent.com/92760271/164328536-185988d9-295d-4309-b19b-6fe4a243916e.PNG)
+> > > > ![dismissal of approval](https://user-images.githubusercontent.com/92760271/164328546-82be2e61-c9f4-4eb0-bebe-a5510152d942.PNG)
+> > > > ![Approving merge request](https://user-images.githubusercontent.com/92760271/164328551-87a54d1b-1cce-4607-bf56-7e2a81f08e6b.PNG)
+> > > > ![Nizhar](https://user-images.githubusercontent.com/92760271/164328556-299c6c8b-9f4d-4279-a0b4-a026477ea325.PNG)
 
 
 > ## 7. Tabitha Jemwa [Service Engineer]:
