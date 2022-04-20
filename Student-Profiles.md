@@ -72,6 +72,8 @@
 > > ### Tasks:
 > > > * Responsible for the wireframes and mockups designs of the user interface
 > > > * Helped with implementing some of the UI components
+> > > ![d4c8be04-0cc1-46ce-8e23-4945df555be9](https://user-images.githubusercontent.com/92760271/164225568-f05047c8-caa5-481c-86d4-503cc32ca5e7.jpg)
+> > > ![073a5b29-2f3e-40e7-9b8a-88ffd98d0056](https://user-images.githubusercontent.com/92760271/164225601-846134bd-9cf2-4d97-8aed-e465f7b9c36d.jpg)
 
 
 > ## 6. Daniel de Nobrega [Role]:
@@ -95,7 +97,7 @@
 
  
 # **Acceptance Criteria**
-> Note: All acceptance criteria should be completed.
+> All acceptance criteria should be completed.
 > 1. The Student’s name and student number must be present.
 > 2. The Student’s contact details must to be present.
 > 3. The Student Profile page must be require other user to request for access
