@@ -96,25 +96,25 @@ lastly we have the AddAllUnimplemented() function which simply adds all the API
 ### Download
 ![download](https://user-images.githubusercontent.com/84350184/164331473-282002e9-d120-420c-812b-a905e32f0022.png)
 
-*userId: string , the user id needed to access the files 
-*fileCategory: string , the category is needed for access in firebase (check the FileCategory enum in prisma)
+* userId: string , the user id needed to access the files 
+* fileCategory: string , the category is needed for access in firebase (check the FileCategory enum in prisma)
 ### Delete
 ![delete](https://user-images.githubusercontent.com/84350184/164331528-4284ffdc-0703-4dd3-af75-9b433b7b3d92.png)
 * userId: string , the user id needed to access the files 
 * fileCategory: string , the category is needed for access in firebase (check the FileCategory enum in prisma)
 ## Implementation Details
 ### Upload
-- The upload receives the the Arguments stated in Architecture and they are joined together to create a ApiStorage Entity , that is passed along the layers and stored in The database and then true or false is returned depending on the result of the upload if it failed a false is returned if it is true then the upload is successful
+* The upload receives the the Arguments stated in Architecture and they are joined together to create a ApiStorage Entity , that is passed along the layers and stored in The database and then true or false is returned depending on the result of the upload if it failed a false is returned if it is true then the upload is successful
 ### Download
-- The call to download returns a string which is the URL link to the file downloaded and when a GET method is used against the URL that is returned it downloads the file that is to be downloaded. The download called with two arguments which are stated under Architecture, this two items are added to a ApiStorage entity and sent through all the layers and the relevant URL is returned  to the requested user 
+* The call to download returns a string which is the URL link to the file downloaded and when a GET method is used against the URL that is returned it downloads the file that is to be downloaded. The download called with two arguments which are stated under Architecture, this two items are added to a ApiStorage entity and sent through all the layers and the relevant URL is returned  to the requested user 
 ### Delete
-- The call to delete returns a string which is either 0 or 1 , 0 indicating that 0 items where deleted and there is nothing to delete and 1 indicating that 1 recorded was deleted and 1 file was deleted . The download called with two arguments which are stated under Architecture, this two items are added to a ApiStorage entity and sent through all the layers and the relevant URL is returned  to the requested user 
+* The call to delete returns a string which is either 0 or 1 , 0 indicating that 0 items where deleted and there is nothing to delete and 1 indicating that 1 recorded was deleted and 1 file was deleted . The download called with two arguments which are stated under Architecture, this two items are added to a ApiStorage entity and sent through all the layers and the relevant URL is returned  to the requested user 
 ## Future Plans 
--Improve the API to handle Files bigger that 100kb
--Use apollo file upload implementation for file uploads 
--Handle multiple downloads form a single user
--Stop the use of base64 and move to blobs 
--Able to upload zip files  
+* Improve the API to handle Files bigger that 100kb
+* Use apollo file upload implementation for file uploads 
+* Handle multiple downloads form a single user
+* Stop the use of base64 and move to blobs 
+* Able to upload zip files  
 # Student Explore API Documentation
 ## Requirements
 ## Architecture 
