@@ -84,25 +84,24 @@ lastly we have the AddAllUnimplemented() function which simply adds all the API
 # Storage API Documentation
 ## Requirements
 - The API can be queried either to upload , delete or download a file that was previously uploaded 
-- 
 
 ## Architecture 
 ### Upload
-![upload](https://user-images.githubusercontent.com/84350184/164330026-bfdf9e71-9872-417f-b3d8-be24b5e8ea17.png)
--filename: string , the file name of the file that is to be uploaded
--userId: string , the user id needed to access the files 
--fileCategory: string , the category is needed for access in firebase (check the FileCategory enum in prisma)
--fileExtension: string , needed because some file types can not be stored or encoded into base64 
--file: base64string 
+![upload](https://user-images.githubusercontent.com/84350184/164330026-bfdf9e71-9872-417f-b3d8-be24b5e8ea17.png) 
+* filename: string , the file name of the file that is to be uploaded
+* userId: string , the user id needed to access the files 
+* fileCategory: string , the category is needed for access in firebase (check the FileCategory enum in prisma)
+* fileExtension: string , needed because some file types can not be stored or encoded into base64 
+* file: base64string 
 ### Download
 ![download](https://user-images.githubusercontent.com/84350184/164331473-282002e9-d120-420c-812b-a905e32f0022.png)
 
--userId: string , the user id needed to access the files 
--fileCategory: string , the category is needed for access in firebase (check the FileCategory enum in prisma)
+*userId: string , the user id needed to access the files 
+*fileCategory: string , the category is needed for access in firebase (check the FileCategory enum in prisma)
 ### Delete
 ![delete](https://user-images.githubusercontent.com/84350184/164331528-4284ffdc-0703-4dd3-af75-9b433b7b3d92.png)
--userId: string , the user id needed to access the files 
--fileCategory: string , the category is needed for access in firebase (check the FileCategory enum in prisma)
+* userId: string , the user id needed to access the files 
+* fileCategory: string , the category is needed for access in firebase (check the FileCategory enum in prisma)
 ## Implementation Details
 ### Upload
 - The upload receives the the Arguments stated in Architecture and they are joined together to create a ApiStorage Entity , that is passed along the layers and stored in The database and then true or false is returned depending on the result of the upload if it failed a false is returned if it is true then the upload is successful
