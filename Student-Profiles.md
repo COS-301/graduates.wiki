@@ -2,7 +2,7 @@
 <p align="center"><em> Compiled by Rourke Amiss using information from team members <em></p>
 
 # **Introduction**
-  Student  should create and logs into their profile. After successful completion of this the student will be directed to the Student Profile Page.
+  Students should create and logs into their profile. After successful completion of this the student will be directed to the Student Profile Page.
   The Student Profiles is to give the Student an interface to display and edit their information and achievements associated with them, accessible by 
   other users and recruiters after requesting for access. It contains information that is used to identify the Student, such as their name, profile 
   photo, contact details and academic record.
