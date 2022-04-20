@@ -74,6 +74,10 @@
 > > > * Helped with implementing some of the UI components
 > > > ![d4c8be04-0cc1-46ce-8e23-4945df555be9](https://user-images.githubusercontent.com/92760271/164225568-f05047c8-caa5-481c-86d4-503cc32ca5e7.jpg)
 > > > ![073a5b29-2f3e-40e7-9b8a-88ffd98d0056](https://user-images.githubusercontent.com/92760271/164225601-846134bd-9cf2-4d97-8aed-e465f7b9c36d.jpg)
+> > ### Tasks: Meeting(s):
+> > > * 11 March 2022 (09:30 - 10:05)
+> > > * 14 March 2022 (13:30 - 14:02)
+> > > * 16 March 2022 (11:30 - 12:32)
 
 
 > ## 6. Daniel de Nobrega [Role]:
