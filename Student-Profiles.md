@@ -1,2 +1,86 @@
-Student Profiles documentation 
+<h3 align="center"> Pascal - Student Profiles </h3>
+<p align="center"><em> Compiled by Rourke Amiss using information from team members <em></p>
+
+# **Introduction**
+  Student  should create and logs into their profile. After successful completion of this the student will be directed to the Student Profile Page.
+  The Student Profiles is to give the Student an interface to display and edit their information and achievements associated with them, accessible by 
+  other users and recruiters after requesting for access. It contains information that is used to identify the Student, such as their name, profile 
+  photo, contact details and academic record.
+
+# **Functional Requirements**
+> ## Functional Requirements:
+> > * FR1: Student Profile page must have the name and surname of the Student.
+> > * FR2: Student Profile page must have the contact information of the Student, either an email address and/or phone number.
+> > * FR3: Student Profile page must have a Profile Photo of the Student
+> > * FR4: Student Profile page must have bio that details the Student
+> > * FR5: Student Profile page must have the ability for a Student to update/change any applicable information on the page.
+> > * FR6: Student Profile page must be accessible by other Students and Companies that have requested for access.
+> > * FR7: Student Profile page must have addable tags such that users and companies can identify the Student's interests (including employment status).
+
+# **Optional Requirements**
+> ## Optional Requirements:
+> > * The Student Profile page should allow students to add any personal interests and abilities.
+> > * The Student Profile page should allow Students to add professional information, including qualification and employment preference.
+> > * The Student Profile page should allow Students to link other socials (Instagram, Linkedin) on their Profile.
+> > * Student Profile page should allow Students to link their COS 301 Capstone Project
+
+# **Non-Functional Requirements**
+> ## Quality Requirements:
+> > * All features should me user friendly
+> > * Performance - All features should work as expected.
+
+# **Constraints**
+> * The Student Profile is to be created and maintained solely by the Pascal team and no other teams.
+> * No user may edit another Students profile other than their own.
+> * A company/recruiter must request for access to relevant information they will need from the Student.
+
+# **Components/Services**
+> ## 1. Adir Miller [Project Manager]:
+> > ### Tasks:
+> > > * Was project manager
+
+
+> ## 2. Rourke Amiss [Business Analyst]:
+> > ### Tasks:
+> > > * Formulate features from the given requirements.
+> > > * Formulating all the technical requirements for the Student Profiles.
+> > > > 1. Functional Requirements
+> > > > 2. Non-Functional Requirements
+> > > * Compiled the wiki
+> > > * Signed off on the Acceptance Criteria
+
+
+> ## 3. Xander Coetzer [Role]:
+> > ### Task:
+> > > 
+
+
+> ## 4. David Roodt [Role]:
+> > ### Task:
+> > > 
+
+> ## 5. Mohamed Nizhar Aboobaker [Role]:
+> > ### Task:
+> > > 
+
+> ## 6. Daniel de Nobrega [Role]:
+> > ### Task:
+> > > 
+
+> ## 7. Tabitha Jemwa [Role]:
+> > ### Task:
+> > > 
+
+> ## 8. Cara Grobler [Role]:
+> > ### Task:
+> > > 
+
+ 
+# **Acceptance Criteria**
+> Note: All acceptance criteria should be completed.
+> 1. The Student’s name and student number must be present.
+> 2. The Student’s contact details must to be present.
+> 3. The Student Profile page must have editing functionality present.
+> 4. The Student Profile page must be require other user to request for access
+
 
