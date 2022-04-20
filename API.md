@@ -109,6 +109,9 @@ lastly we have the AddAllUnimplemented() function which simply adds all the API
 * The call to download returns a string which is the URL link to the file downloaded and when a GET method is used against the URL that is returned it downloads the file that is to be downloaded. The download called with two arguments which are stated under Architecture, this two items are added to a ApiStorage entity and sent through all the layers and the relevant URL is returned  to the requested user 
 ### Delete
 * The call to delete returns a string which is either 0 or 1 , 0 indicating that 0 items where deleted and there is nothing to delete and 1 indicating that 1 recorded was deleted and 1 file was deleted . The download called with two arguments which are stated under Architecture, this two items are added to a ApiStorage entity and sent through all the layers and the relevant URL is returned  to the requested user 
+###Calling Storage API using Angular / Apollo
+![Calling](https://user-images.githubusercontent.com/84350184/164337814-16d7e66e-261d-44d8-93e6-bdf6dffbf284.png)
+* This is an example call to the delete method using Apollo server 
 ## Future Plans 
 * Improve the API to handle Files bigger that 100kb
 * Use apollo file upload implementation for file uploads 
