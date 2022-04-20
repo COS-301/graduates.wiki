@@ -13,9 +13,11 @@ This is the documentation following the SRS format:
 
 * [SRS Document for Feature Group Ada.pdf](https://github.com/COS-301/graduates/files/8346084/SRS.Document.for.Feature.Group.Ada.pdf)
 
-* [Student Profiles SRS Documentation.pdf](https://github.com/COS-301/graduates/files/8400554/Student.Profiles.SRS.Documentation.pdf)
+* [SRS Document for Student Profiles.pdf] (https://github.com/COS-301/graduates/files/8519650/Student.Profiles.SRS.Documentation.pdf)
 
 * [SRS Document for Company Explore - Cobol.pdf](https://github.com/COS-301/graduates/files/8464226/SRS.Document.for.Company.Explore.-.Cobol.pdf)
 
 * [SRS Document for CICD-GO.pdf](https://github.com/COS-301/graduates/files/8506586/SRS.Document.for.CICD-GO.pdf)
+
+
 
