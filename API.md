@@ -4,8 +4,15 @@
 
 ## Architecture 
 The hosting API is made up of two string objects, a name, and a status
-[[(https://user-images.githubusercontent.com/90533439/164192714-b2f6ca49-18f1-404d-8174-32c08ad90d5b.png]]
 
+![image](https://user-images.githubusercontent.com/90533439/164194131-d000e78f-5a24-496f-977e-87bc430096a8.png)
+
+=
+type ApiHosting{
+    name: String!
+    status: String!
+}
+=
 the name is the name of the service
 The status is the, status of the service status can be either: Operational, Non-Operational, or Under Development
 
