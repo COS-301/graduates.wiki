@@ -59,6 +59,7 @@
 > > > * Responsible for creating the API for the Student Profiles feature.
 > > > > * This entailed creating an endpoint to retrieve the student profile and another endpoint to edit the data of a particular student.
 > > > > * Edit Endpoint Example: ![Edit Endpoint Example](https://user-images.githubusercontent.com/92760271/164223800-6b38e2fc-7fbc-48a0-a31d-a0ba7408928a.jpg)
+> > > * [Student Profiles API Documentation.pdf](https://github.com/COS-301/graduates/files/8525245/Student.Profiles.API.Documentation.pdf)
 
 
 > ## 4. David Roodt [Data Engineer]:
@@ -98,6 +99,7 @@
 > > > * Created frontend based on given designs
 > > > * Implemented mobile responsiveness for the frontend
 > > > * Created API calls to populate the frontend with API data
+> > > * Final Implementation of Student Profile: ![3f3a1456-10b5-4f17-844b-e3fde74e8559](https://user-images.githubusercontent.com/92760271/164318328-f8b3b53b-f196-4773-99a5-a518dd6377e5.jpg)
 
  
 # **Acceptance Criteria**
