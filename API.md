@@ -1,8 +1,13 @@
 # Documentation
 # Hosting API Documentation (By Delivery team)
 ## Requirements
+
 ## Architecture 
+
 ## Implementation Details
+
+## Future Plans
+
 # Storage API Documentation
 ## Requirements
 ## Architecture 
