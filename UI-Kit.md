@@ -265,19 +265,22 @@ The next few pages contain the results from the usability tests performed.
 Creator: Unaizah Mohamed 
 
 ### Effectiveness of the component 
-![image](https://user-images.githubusercontent.com/99653954/163988016-fc7ea562-7d37-4ae2-9bf0-b7a83c9f32e5.png)
+![Screenshot 2022-04-20 at 19 23 20](https://user-images.githubusercontent.com/99653954/164287798-92ffb240-0a45-4430-8b5c-1898adfca40b.png)
+
 
 ### Efficiency of the component 
-![image](https://user-images.githubusercontent.com/99653954/163988165-5c4a1741-3be0-4286-90f7-87e96a4046b9.png)
+![Screenshot 2022-04-20 at 19 23 55](https://user-images.githubusercontent.com/99653954/164287887-2fe53427-f7f0-4450-92f2-6ac5470f800e.png)
+
 
 ### User Friendliness
-![image](https://user-images.githubusercontent.com/99653954/163988360-821add7a-1845-4e08-b235-7bf459c6733b.png)
+![Screenshot 2022-04-20 at 19 24 21](https://user-images.githubusercontent.com/99653954/164287945-80994e35-34fb-4af3-9daf-43b623cadb99.png)
+
 
 ## Component: Buttons and Dropdown 
 Creator: Markus van Tubbergh 
 
 ### Effectiveness of the component 
-![image](https://user-images.githubusercontent.com/99653954/163988425-49bb9ecd-4c85-4ed8-9dd9-7a76ba3dbb95.png)
+![image](https://user-images.githubusercontent.com/99653954/163988425-49bb9ecd-4c85-4ed8-9dd9-7a76ba3dbb95.png
 
 ### Efficiency of the component 
 ![image](https://user-images.githubusercontent.com/99653954/163988462-47a57a25-77f8-4c47-b174-7a53be387c00.png)
