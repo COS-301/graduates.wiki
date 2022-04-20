@@ -76,8 +76,12 @@ ApiCompanyExploreUserEntity{<br/>
 
 ## Design Progressions
 Initial Desktop Mockups:
+
 ![desktop_first-1](https://user-images.githubusercontent.com/85834971/164192933-9cca1f20-b99a-4f7b-a6dd-5a6eca26376f.png)
 
+Final Desktop Mockups:
+
+![desktop_second-1](https://user-images.githubusercontent.com/85834971/164198220-779c35e5-4cdb-41fa-ac4e-ebe6b2e1987d.png)
 
 Initial Mobile Mockups:
 
