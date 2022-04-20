@@ -41,6 +41,7 @@
 > > > * Helped with Bug Fixes
 > > > * Organized and monitored integration with other teams
 
+
 > ## 2. Rourke Amiss [Business Analyst]:
 > > ### Tasks:
 > > > * Formulate features from the given requirements.
@@ -52,11 +53,13 @@
 > > > * Compiled the wiki
 > > > * Signed off on the Acceptance Criteria
 
+
 > ## 3. Xander Coetzer [Role]:
 > > ### Tasks:
 > > > * Responsible for creating the API for the Student Profiles feature.
 > > > > * This entailed creating an endpoint to retrieve the student profile and another endpoint to edit the data of a particular student.
 > > > > * Edit Endpoint Example: ![Edit Endpoint Example](https://user-images.githubusercontent.com/92760271/164223800-6b38e2fc-7fbc-48a0-a31d-a0ba7408928a.jpg)
+
 
 > ## 4. David Roodt [Data Engineer]:
 > > ### Tasks:
@@ -64,19 +67,23 @@
 > > > * Implementation of Data Base Schema
 > > > * Sql calls in repository layer
 
+
 > ## 5. Mohamed Nizhar Aboobaker [Designer]:
 > > ### Tasks:
 > > > * Responsible for the wireframes and mockups designs of the user interface
 > > > * Helped with implementing some of the UI components
 
+
 > ## 6. Daniel de Nobrega [Role]:
 > > ### Tasks:
 > > > 
+
 
 > ## 7. Tabitha Jemwa [Service Engineer]:
 > > ### Tasks:
 > > > * Responsible for implementing the service layer and the business logic of the backend.
 > > > * [Backend for Student Profiles](https://github.com/COS-301/graduates/wiki/BackEnd-for-the-Student-Profile-Feature-by-Tabitha-Jemwa---u19294418)
+
 
 > ## 8. Cara Grobler [UI Engineer]:
 > > ### Tasks:
