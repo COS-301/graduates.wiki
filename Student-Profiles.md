@@ -8,7 +8,6 @@
   photo, contact details and academic record.
 
 # **Functional Requirements**
-> ## Functional Requirements:
 > > * FR1: Student Profile page must have the name and surname of the Student.
 > > * FR2: Student Profile page must have the contact information of the Student, either an email address and/or phone number.
 > > * FR3: Student Profile page must have a Profile Photo of the Student
