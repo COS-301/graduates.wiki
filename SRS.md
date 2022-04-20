@@ -19,7 +19,7 @@ This is the documentation following the SRS format:
 
 * [SRS Document for CICD-GO.pdf](https://github.com/COS-301/graduates/files/8506586/SRS.Document.for.CICD-GO.pdf)
 
-* [JavaScript_team_Requirements (2).pdf](https://github.com/COS-301/graduates/files/8520494/JavaScript_team_Requirements.2.pdf)
+* [SRS Document for JavaScript (Mobile Feature).pdf](https://github.com/COS-301/graduates/files/8520506/SRS.Document.for.JavaScript.Mobile.Feature.pdf)
 
 
 
