@@ -121,9 +121,12 @@ site should access these resources instantly. This is to say authorization shoul
 > > * Worked hand in hand with the design team to ensure that client's expectations would be met.
 > > * Worked hand in hand to ensure that the back-end's designs and mocks would meet the clients standards.
 
-##Sprint 2
+## Sprint 2
 
-I hereby declare that all the acceptance criteria have been met.The Authorization library is a working feature, and can be accessed and utilized by any other features working on the graduates portal project.
+> > * I documented the contract document/ endpoint document that will allow other feature teams to use our library 
+> >  The document stated above: [Authorization Endpoints.pdf](https://github.com/COS-301/graduates/files/8519831/Authorization.Endpoints.pdf)
+
+I hereby declare that all the acceptance criteria, functional requirements and non-functional requirements have been met.The Authorization library is a working feature, and can be accessed and utilized by any other features working on the graduates portal project.
   
 ## 6. Designer role completed by Mr H(Hamza) Allimia u18219919 
 **Design requirements completed for splint 1**
@@ -187,6 +190,14 @@ TBD
 > **Working on Problem**
 > > * Continue communicating with team members as to how best the API can be adjusted to meet the clients expectations.
 > > * Implement the API using the technologies required 
+
+## Sprint 2
+> > * I created the API that connected to the back-end. The endpoints for the API are listed below: [Authorization Endpoints.pdf](https://github.com/COS-301/graduates/files/8519935/Authorization.Endpoints.pdf).
+
+
+proof of working queries from API:
+
+![Capture10](https://user-images.githubusercontent.com/62636817/164191857-601b8d19-272e-4060-98ee-5bd087468ced.PNG)
 
 ## 9. Service Engineer role completed by Mr KM(Khotso) Bore u19180642
 * Communicated and collaborated with other Service Engineers to establish the groundwork for the service layer
