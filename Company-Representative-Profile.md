@@ -9,8 +9,8 @@
 
 # **Functional Requirements and Use Case Diagram**
 > ## Functional Requirements:
-> > 1. The system must allow the the company representative to have the ability to delete a profile.
-> > 2. The system must allow the the company representative to have the ability to edit the profile.
+> > 1. The system must allow the company representative to have the ability to delete a profile.
+> > 2. The system must allow the company representative to have the ability to edit the profile.
 > > > * add/remove basic profile information
 > > > * general information on the company representative
 > > 3. The system must allow the company representative to add a prospective student to the userScouted table
@@ -21,9 +21,9 @@
 # **Optional Requirements**
 > ## Optional Requirements:
 > > 1. The system must allow the company representative to have the ability to create a profile.
-> > 2. The system must allow the the company representative to be able to add/remove media.(profile picture, company logo, company feature videos) 
-> > 3. The system must allow the the company representative to be able to add/remove company contact details (email, phone number, branch locations) 
-> > 3. The system must allow the the company representative to be able to add a short Company description 
+> > 2. The system must allow the company representative to be able to add/remove media.(profile picture, company logo, company feature videos) 
+> > 3. The system must allow the company representative to be able to add/remove company contact details (email, phone number, branch locations) 
+> > 3. The system must allow the company representative to be able to add a short Company description 
 > > 4. The system must allow  the representative to explore students.
 
 # **Non-Functional Requirements**
