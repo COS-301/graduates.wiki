@@ -119,15 +119,16 @@ Throughout the sprint we were involved three main teams that associated with our
 > * Screenshots, documentation and links in PDF attached below.
 >   * [Kearon Foba - u13312694 - Contributions.pdf](https://github.com/COS-301/graduates/files/8534402/Kearon.Foba.-.u13312694.-.Contributions.pdf)
 
-### Mr Benjamin Osmers u16068344 API - Engineer
-* Created shared library for API.
-  * Created the api/shared/services/prisma/data-access library in which a Prisma Service was implemented. This connects a Prisma Client to the database and can now be used by all teams.
-* Created the library for our feature.
-  * Created an api/shorts/api/feature library in which the module and resolver for our feature was implemented. The resolver successfully injects a service which calls a mock api to fetch all user shorts in the database.
-  * Created an api/shorts/api/shared library in which an entity was created to represent a short.
-  * Created an api/shorts/service/feature library which contains a query, query handler, and shorts service. This injects the repository and queries the database to fetch all user shorts.
-  * Created an api/shorts/repository/data-access library which contains a repository which is used to communicate with the database.
-* Committed all changes, made pull requests, which were successfully merged.
+### Mr Benjamin Osmers u16068344 - API Engineer, Service Engineer, Data Engineer
+**Sprint 1**
+> * Created shared library for API.
+>   * Created the api/shared/services/prisma/data-access library in which a Prisma Service was implemented. This connects a Prisma Client to the database and can now be used by all teams.
+> * Created the library for our feature.
+>   * Created an api/shorts/api/feature library in which the module and resolver for our feature was implemented. The resolver successfully injects a service which calls a mock api to fetch all user shorts in the database.
+>   * Created an api/shorts/api/shared library in which an entity was created to represent a short.
+>   * Created an api/shorts/service/feature library which contains a query, query handler, and shorts service. This injects the repository and queries the database to fetch all user shorts.
+>   * Created an api/shorts/repository/data-access library which contains a repository which is used to communicate with the database.
+> * Committed all changes, made pull requests, which were successfully merged.
 
 ### Mr Alex Küsel u19236183 - Data Engineer
 > **Sprint 1**
