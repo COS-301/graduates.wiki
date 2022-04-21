@@ -82,12 +82,14 @@ The current decision is to use AWS _ECS_ (Elastic Container Service) paired with
 
 
 ### Takudzwanashe Muguti (API Engineer) - u20479884
+Sprint 1:
 
 *	Conducted extensive research on how the API for status page should work including looking at graphQL documentation and other resource to 
         understand what resources the API needs in order to serve information about the services that are available.
 *	Being involve on several one on one meetings with the designer of the status page to understand what information they need from my API.
 *	From the results of the extensive research , then created a mock API for the status page.
 *	Ensured that the mock API is pushed to GitHub for availability.
+Sprint 2:
 
 
 ### Luca Loubser (Data Engineer)  - u20439963
