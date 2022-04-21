@@ -77,6 +77,9 @@ ApiCompanyExploreUserEntity{<br/>
 * GetCompanyTagged(inputTag: string) returns Array of ApiCompanyExploreTaggedEntity
 
 ## Design Progressions
+Wireframe:
+![Wireframe](https://user-images.githubusercontent.com/85834971/164538710-ceaeb3df-c347-4686-9dd3-9adad3f8687f.png)
+
 Initial Desktop Mockups:
 
 ![desktop_first-1](https://user-images.githubusercontent.com/85834971/164192933-9cca1f20-b99a-4f7b-a6dd-5a6eca26376f.png)
