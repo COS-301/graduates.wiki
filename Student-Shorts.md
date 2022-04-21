@@ -83,7 +83,8 @@ Throughout the sprint we were involved three main teams that associated with our
 > * Created a detailed SRS document for our feature.
 > * Updated our feature's wiki such that it contains the most up to date and complete information regarding our feature.
 > * Compared our final product's test cases to my acceptance criteria in order to determine if our feature can be considered functional and signed off on the feature by creating a sign-off document.
-[Klara Meyer - u20428082 - Contributions.pdf](https://github.com/COS-301/graduates/files/8535501/Klara.Meyer.-.u20428082.-.Contributions.pdf)
+>
+> [Klara Meyer - u20428082 - Contributions.pdf](https://github.com/COS-301/graduates/files/8535501/Klara.Meyer.-.u20428082.-.Contributions.pdf)
 
 ### Mr Kearon Foba u13312694 - Testing
 > **Sprint 1**
@@ -181,4 +182,5 @@ Throughout the sprint we were involved three main teams that associated with our
 > * Extra:
 >   * Setup GitHub project board, updated team sheet on the wiki
 >   * Future plans: code the angular UI/Front-End based off the final designs (designs need approval)
+>
 > [Dylan Whiteford - u19214597 - Contribution.pdf](https://github.com/COS-301/graduates/files/8535430/Dylan.Whiteford.-.u19214597.-.Contribution.pdf)
