@@ -233,7 +233,32 @@ If this does not achieve what is needed, one will need to:
 ### Hosting
 Ideally the project should be hosted on the CS server.
 At the beginning of your Mini Project you will need to contact the CS Tech team.
-The container created for the graduates portal is powered down, you will need to ask for it to be started again and access.
+
+The container created for the graduates portal is powered down, you will need to ask for it to be started again and for access.
 As soon as you start, communicate with the CS team to open ports, they need to put a request in with the firewall team, this will take a long time before it goes through the necessary channels
 
+hexadecimal.cs.up.ac.za
+
+
 ### Docker
+Ideally the different docker containers should be hosted on the server.
+
+Currently the workflow is integrated with Docker Hub.
+When updates gets pushed to the repo, the images are built and pushed to the Docker Hub container registry.
+The Docker Hub repository is private and requires `docker login`
+username: mini301graduates
+password: n6la4bd01fhso5
+(These credentials are already added as secrets to the repo)
+
+A webhook is sent after the push that sends a POST request to the server.
+At the endpoint for the webhook a script can be executed to fetch the updated container images.
+
+```
+docker pull mini301graduates/graduates:releaseClient
+docker pull mini301graduates/graduates:releaseApi
+docker stop CLIENT_REL
+docker stop API_REL
+docker system prune -f
+docker run -d --name=API_REL mini301graduates/graduates:releaseApi
+docker run -p 80:80 -d --name=CLIENT_REL mini301graduates/graduates:releaseClient
+```
