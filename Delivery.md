@@ -302,7 +302,8 @@ Depending on the network configuration it might be necessary to expose the ports
 
 https://docs.docker.com/network/ contains more information on how docker containers can communicate with one another.
 
-After the containers are running and necessary network configuration is done execute the necessary commands on the container to get the services running.
+After the containers are running and necessary network configuration is in place,
+ execute the necessary commands on the container to get the services running.
 
 `docker exec -ti <container name> bash`
 
