@@ -144,12 +144,24 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 > * Added unit tests for the operations I coded
 > * Helped Benjamin where I could in developing the API
 
-### Mr Matthew Gotte u20734621 - Services Engineer
+### Mr Matthew Gotte u20734621 - Designer, Services Engineer, UI-Engnieer
 >**Sprint 1**
 >   * Watched resources on NestJS and learnt the CQRS pattern
 >   * Familiarized myself with the structure/template laid out by the Architecture team
 >   * Helped Dylan complete parts of the final mock design
 >   * Documented what services will need to be provided moving forward for our group
+
+>**Sprint 2**
+>**Took role as UI-Engineer with Mr Dylan Witheford**
+>   * Built upload story page with form validation
+>   * Build view story modal with Dylan
+>   * Build report modal with form validation
+>   * Linked front end to API with Dylan
+>   * Made front end responsive and fixed bugs in navigation
+>   * Coded a basic fuzzy search with Dylan
+
+**Screenshots of work**
+>   *[u20734621 - Contributions.pdf](https://github.com/COS-301/graduates/files/8535400/u20734621.-.Contributions.pdf)
 
 ### Mr Dylan Whiteford u19214597 - Designer, DevOp
 * Kept Up to date with information going through the DevOps discussion board
