@@ -124,3 +124,27 @@ async getTaggedCompany(inputTag: string) {<br/>
 }<br/>
 The above functions return an array of Companies, with their relevant information (Profile picture, name, bio), that meet the requirements. <br/>
 
+## UI
+#### Interfaces<br/>
+The following interfaces are used to represent a company's data:<br/>
+* Company{<br/>
+> companyID : number;<br/>
+name : string;<br/>
+Userprofile : UserProfile;<br/>
+}<br/>
+* UserProfile{<br/>
+> profilePicture : string;<br/>
+}<br/>
+#### NGXS
+_All ngxs operations are located in the 'store' folder of the company-explore/feature library_<br/>
+**Actions:**
+* GetCompanyList
+* SearchCompanyList<br/>-takes in a string as a parameter.
+* FilterCompanyList<br/>-takes in a string as a parameter.<br/>
+**Service:**<br/>
+This is where queries to API are made.There is a query to match each action respectfully. After the query has been successfully sent to the resolver,a JSON object is returned.<br/>
+**State:**
+an array of Company-type is stored, and is altered depending on the request.
+#### The flow of data between components
+Only the company-explore component makes use of the ngxs implementation. after the company-explore component receives the companies array it passes it to the respective content-component(either mobile or desktop). Once received a *NgIf is used to pass an individual company to the card component which is used to create the company card.<br/>
+The search bar and filter bar passes the selection or text via routing back to the company-explore component.the company-explore component will use to this to call the appropriate action and service.
