@@ -1,6 +1,7 @@
 # Documentation
 ***
 ## Introduction
+This feature will be responsible for the sharing of information between the graduate portal and the UP website. It shall retrieve the academic records of students for use by the authentication team. This feature will also facilitate any other communication that needs to take place between the portal and UP, such as student details, etc. Lastly, once blockchain integration has occurred, this feature will retrieve the degrees from UP to be accessible through the portal.
 ## System Functional Requirements
 ### Functional Requirements
 1. This feature shall get a students' name and details automatically.
