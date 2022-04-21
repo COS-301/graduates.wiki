@@ -330,6 +330,11 @@ On Click/Hover:
 Mobile - Default/On Click:
 ![Doc2-1](https://user-images.githubusercontent.com/85834971/159777730-98edce16-517f-46f3-bd53-95831cc18095.png)
 
+**Revised Mockups after collaboration with UI Engineer**
+![desktop_first-1](https://user-images.githubusercontent.com/85834971/164443292-00117145-75cb-4a25-ace1-cd022e6e453f.png)
+![desktop_second-1](https://user-images.githubusercontent.com/85834971/164443310-8487c4ab-2fe5-4062-bd41-7b828a185c38.png)
+![Doc1-1](https://user-images.githubusercontent.com/85834971/164443388-a51c94da-496b-4dec-a1e4-a84eaad97483.png)
+
 **contributor:** 
 
 Charlotte van Zyl ([@arlo216](https://github.com/arlo216))
