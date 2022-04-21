@@ -125,9 +125,22 @@ lastly we have the AddAllUnimplemented() function which simply adds all the API
 ## Remarks for future Teams
 # Student Profiles API Documentation
 ## Requirements
+This api allows users to to edit, return or delete a student profile.
 ## Architecture 
+### ApiStudentProfilesEntity
+* Specifies the format in which a student profile is returned.
+* ![image](https://user-images.githubusercontent.com/93422607/164416201-0ba16751-9c0c-4f3a-bffb-81e90e1a62ba.png)
+### ApiStudentProfilesInputEntity
+* Specifies the format of the input when editing a student profile.
+* ![image](https://user-images.githubusercontent.com/93422607/164416403-a808cead-362b-4749-895b-beadfd8e0a83.png)
+### ApiStudentProfilesResolver
+* Contains the logic of fetching the data from the database, constructing the return object and returning the student profile object.
 ## Implementation Details
+* See below pdf for more details on architecture and implementation of this api:
+>* [Student Profiles API Documentation.pdf](https://github.com/COS-301/graduates/files/8525245/Student.Profiles.API.Documentation.pdf)
 ## Future Plans
+* Implement unimplemented functions as specified in the above pdf.
+* Implement the deleteStudent endpoint.
 # General Remarks
 
 - Use camelCase when naming things.
