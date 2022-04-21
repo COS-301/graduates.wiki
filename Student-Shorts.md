@@ -48,6 +48,16 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 
 ***
 
+## The following should be implemented by next year’s students:
+* A graduate should be able to delete Shorts that they have uploaded.
+* A graduate should be able to edit existing Shorts’ tags.
+* When a graduate is uploading a Short, there should be an interface that allows the graduate to overlay text, effects, stickers, etc. over their Shorts before posting.
+* A graduate should be able to like a Short.
+* More advanced algorithms for determining in which order Shorts are displayed on the explore page: for example, a combination of recency and popularity.
+* Optional: graduates should be able to follow other graduates such that the followed graduates’ new Shorts are displayed first on the explore page.
+
+***
+
 ## Components
 ### Mr Rayden Burger u20424622 - PM
 * Effectively managed the coordination and planning throughout the entire project.
