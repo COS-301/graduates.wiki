@@ -151,17 +151,21 @@ Sprint 2:
 
 ### Brandon Kruger (DevOps) -  u18019499
 Sprint 1 & 2:
-*	Monitor Pull requests.
+*	Monitor and review pull requests.
 *	Fix pipeline issues.
 *	Check if protocols for pull requests are correct.
 
 Sprint 1:
 *	Help members with the local setup.
 *	Research options for automated deployments for AWS, CS server and Digital Ocean. 
+*	Research how to build docker images in github actions.
 
 Sprint 2:
+*	Setup Docker Hub account.
+*	Research web hooks for github and docker hub.
 *	Create github workflow for deployment. [[:page_facing_up: | https://github.com/COS-301/graduates/blob/release/1.0.x/.github/workflows/deploy.yml]]
-*	Write script to get latest containers/code on server.
+*	Test workflow and webhook endpoint
+*	Write script to get latest code from the repository on the server. Also created script to pull images and restart containers.
 
 ### Jonathan Enslin (Tester) - u19103345
 
