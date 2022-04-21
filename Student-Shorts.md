@@ -53,6 +53,8 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 * Discussed how the Wiki requirements should be done with the other the BA’s. (03/14/2022)
 
 ### Mr Kearon Foba u13312694 - Testing
+[Kearon Foba - u13312694 - Contributions.pdf](https://github.com/COS-301/graduates/files/8534402/Kearon.Foba.-.u13312694.-.Contributions.pdf)
+
 * Discussed the format and division of testing implementation for developers and testers (Meeting - 14/03/2022)
 * Deliberated with other testers and discussed the standard specification for testing and test result documentation (Meeting - 21/03/2022)
   * Agreed upon standard presentation of documentation
