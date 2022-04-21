@@ -232,6 +232,18 @@ Ada team and the project owners in order to identify and fix errors to improve t
 
 
 # **Work/Issues for Future Developers**
+> UI:
+> > Fix all edit page form validators
+> > Update form to be able to make one to many edits instead of the whole form.
+> > Edit Form needs to show the representative where their invalid inputs are.
+> > The website and experience part of the representative page cannot be updated. Needs to be implemented. 
+> > Make a loader/spinner so that when the representative's data is being loaded or updated, it is shown.
+> Design and implement a page (User_Scouted) where the representative can see the list of students/graduates he/she has scouted. Page should look similar to the student explore page.
+
+> API Layer:
+> > Implement the create profile mutation that the UI can use when a user can signs up. At the moment, a mutation getDefaultRepresentative is used to create a company representative.
+> Add more unit tests for the api.
+
 > Services Layer:
 > > The CreateUser function is incomplete and needs proper implementation.
 > > There were some tests I couldn’t complete and implement because we ran out of time in sprint 2. These are tests with regard to createUser, updateUser and deleteUser functions.
