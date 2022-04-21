@@ -154,8 +154,9 @@ Sprint 2:
 *	Monitor Pull requests.
 *	Fix pipeline issues.
 *	Help members with the local setup.
-*	Research options for automated deployments for AWS, CS server, Digital Ocean. 
-*	Create github workflow for deployment.
+*	Check if protocols for pull requests are correct.
+*	Research options for automated deployments for AWS, CS server and Digital Ocean. 
+*	Create github workflow for deployment. [[:page_facing_up: | https://github.com/COS-301/graduates/blob/release/1.0.x/.github/workflows/deploy.yml]]
 *	Write script to get latest containers/code on server.
 
 
