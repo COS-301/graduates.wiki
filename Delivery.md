@@ -131,9 +131,10 @@ my contribution statistics:
 *	Monitor Pull requests.
 *	Fix pipeline issues.
 *	Help members with the local setup.
-*	Research options for automated deployments for AWS, CS server, Digital Ocean.
+*	Research options for automated deployments for AWS, CS server, Digital Ocean. 
 *	Create github workflow for deployment.
 *	Write script to get latest containers/code on server.
+
 
 ### Jonathan Enslin (Tester) - u19103345
 
@@ -161,7 +162,55 @@ my contribution statistics:
 
 ![Status page](https://user-images.githubusercontent.com/11089799/160076726-33e41fc2-ad93-4ba0-a0d6-890b4b0288a5.png)
 
+#### Deployment
+CD pipeline
+Once changes gets pushed to the release or main branch a webhook (POST request) is sent to an endpoint on the server at port 20202.
+This is done with the following workflow: [[deploy.yml:page_facing_up: | https://github.com/COS-301/graduates/blob/release/1.0.x/.github/workflows/deploy.yml]]
 
+When the endpoint receives the POST request a script executes on the server:
+```
+#!/bin/bash
 
+set -e
+cd graduates
 
+local_branch=$(git rev-parse --symbolic-full-name --abbrev-ref HEAD)
+remote_branch=$(git rev-parse --abbrev-ref --symbolic-full-name @{u})
 
+#gets link for branch on remote repo 
+remote=$(git config branch.$local_branch.remote)
+
+#fetches remote repos contents
+git fetch $remote
+
+if git merge-base --is-ancestor $remote_branch HEAD; then
+    #up to date
+    exit 0
+else
+  cd
+  docker stop postgres
+  killall -q node
+  killall -q postgres
+
+  cd graduates
+
+  if git merge-base --is-ancestor HEAD $remote_branch; then
+      #successful forward
+      git merge --ff-only --stat $remote_branch
+  else
+      #cannot fast forward
+      git rebase --preserve-merges --stat $remote_branch
+  fi
+
+  cd
+  ./run.sh 
+fi
+```
+This script fetches the latest code from the repository.
+After it's execution another script is executed to restart the services.
+
+For manual deployment the easiest would be to rerun the deploy action from github.
+If this does not achieve what is needed, one will need to:
+* log in to the server
+* manually run the script to get the updated repository code
+* manually run the script to restart the services
