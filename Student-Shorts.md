@@ -1,5 +1,14 @@
 # Documentation
 
+## Roles:
+* Project Manager: Rayden Burger
+* Business Analyst: Klara Meyer
+* Testing: Kearon Foba
+* API Engineer: Benjamin Osmers
+* Data Engineer: Alex Küsel
+* Services Engineer: Matthew Gotte
+* Designer, UI Engineer, DevOp: Dylan Whiteford
+
 ***
 
 ## Introduction
