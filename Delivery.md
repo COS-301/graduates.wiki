@@ -320,3 +320,24 @@ After the containers are running and necessary network configuration is in place
 `docker exec <container name> yarn build`
 
 You will need to work with the architecture team to improve the Dockerfiles and make sure they work.
+
+### Testing Docker Containers
+
+Additional workflow(s) can be created to spin up the containers and test them during the development phase as part of CI/CD.
+The containers can be uploaded to docker hub and a test environment setup on the server for the students to access.
+Docker Hub also makes these built images accessible to all members, they can pull them to their local environment.
+Once the image is built you can specify to use it and run tests on it
+```
+name: workflow-name
+on: push
+
+jobs:
+  job-name:
+    runs-on: ubuntu-latest
+    container:
+      image: dockerhub-username:docker-built-image-tag
+```
+More resources about testing:
+https://gist.github.com/RizkyRajitha/ca945c55ab09bcc2c7c150b2fed7db13
+https://levelup.gitconnected.com/automated-deployment-using-docker-github-actions-and-webhooks-54018fc12e32
+https://dev.to/mihinduranasinghe/using-docker-containers-in-jobs-github-actions-3eof
