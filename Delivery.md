@@ -97,6 +97,10 @@ Sprint 2:
         documentation-by-delivery-team
 *	Helped with the Delivery and ensured that all the APIs work from the hosted environment.
 
+my contribution statistics:
+
+![image](https://user-images.githubusercontent.com/90533439/164459535-6cf43567-d97c-4e3d-8061-a80fdfcff0ef.png)
+ 
 
 ### Luca Loubser (Data Engineer)  - u20439963
 
