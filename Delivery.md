@@ -184,7 +184,7 @@ This is done with the following workflow: [[deploy.yml:page_facing_up: | https:/
 
 When the endpoint receives the POST request a script executes on the server:
 ```
-\#!/bin/bash
+#!/bin/bash
 
 set -e
 cd graduates
@@ -224,6 +224,7 @@ fi
 This script fetches the latest code from the repository.
 After it's execution another script is executed to restart the services.
 ####run.sh
+```
 rm nohup.out
 
 cd graduates
@@ -245,6 +246,7 @@ yarn run start:db --host 0.0.0.0 &
 yarn run start:api --host 0.0.0.0 &
 
 yarn run start --host 0.0.0.0 --disableHostCheck true &
+```
 
 
 
