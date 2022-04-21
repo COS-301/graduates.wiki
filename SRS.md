@@ -21,5 +21,6 @@ This is the documentation following the SRS format:
 
 * [SRS Document for JavaScript(Mobile Feature).pdf](https://github.com/COS-301/graduates/files/8520775/SRS.Document.for.JavaScript.Mobile.Feature.pdf)
 
+* [SRS Document for Student Shorts - Ruby.pdf](https://github.com/COS-301/graduates/files/8531502/SRS.Document.for.Student.Shorts.-.Ruby.pdf)
 
 
