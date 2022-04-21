@@ -59,7 +59,7 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 ***
 
 ## Collaboration with other teams:
-
+Throughout the sprint we were involved three main teams that associated with our system, namely Fortran(storage), PHP(admin console) and Pascal(Student profiles).
 
 ***
 
