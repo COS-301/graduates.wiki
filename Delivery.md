@@ -163,8 +163,10 @@ my contribution statistics:
 ![Status page](https://user-images.githubusercontent.com/11089799/160076726-33e41fc2-ad93-4ba0-a0d6-890b4b0288a5.png)
 
 ## Deployment
-CD pipeline
+
+### CD pipeline
 Once changes gets pushed to the release or main branch a webhook (POST request) is sent to an endpoint on the server at port 20202.
+
 This is done with the following workflow: [[deploy.yml:page_facing_up: | https://github.com/COS-301/graduates/blob/release/1.0.x/.github/workflows/deploy.yml]]
 
 When the endpoint receives the POST request a script executes on the server:
