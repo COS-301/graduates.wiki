@@ -45,7 +45,7 @@ All tests are run with an affected tag if run through this workflow.
 
 This workflow also has a dispatch so that individual jobs can be run manually on any branch.
 
-### nxtests.yml [[:page_facing_up: | https://github.com/COS-301/graduates/blob/release/1.0.x/.github/workflows/nxtests.yml]]
+### nxtests.yml [[:page_facing_up: | https://github.com/COS-301/graduates/blob/release/1.0.x/.github/workflows/nxtest.yml]]
 
 This is set up to be a reusable workflow that is called from files like index.yml and full.yml using conditional blocks.
 
