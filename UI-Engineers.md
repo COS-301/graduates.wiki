@@ -1,4 +1,11 @@
 # UI Engineers Wiki
+## Resources
+* Angular Material Themes: https://material.angular.io/
+* Angular Material Icons: https://www.angularjswiki.com/angular/angular-material-icons-list-mat-icon-list/
+* Getting familiar with Angular:
+  * Angular Documentation: https://angular.io/
+  * The Net Ninja YouTube Playlist: https://youtube.com/playlist?list=PL4cUxeGkcC9jqhk5RvBiEwHMKSUXPyng0
+    * Note: The above playlist is only useful for getting familiar with angular and learning key concepts such as data-binding and how components interact with each other. Also note that the playlist is making use of an older version of angular
 ## Student-Explore
 The student-explore page consists of a few components, each performing some sort of basic functionality. Components that you will find on this page are:
 * Header (Provided by the UI Kit)
