@@ -324,7 +324,7 @@ You will need to work with the architecture team to improve the Dockerfiles and 
 ### Testing Docker Containers
 
 Additional workflow(s) can be created to spin up the containers and test them during the development phase as part of CI/CD.
-The containers can be uploaded to docker hub and a test environment setup on the server for the students to access.
+The images can be uploaded to docker hub and a test environment setup on the server for the students to access.
 Docker Hub also makes these built images accessible to all members, they can pull them to their local environment.
 Once the image is built you can specify to use it and run tests on it
 ```
