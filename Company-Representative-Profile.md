@@ -231,6 +231,11 @@ Ada team and the project owners in order to identify and fix errors to improve t
 > > * 21 March 2022: Finalizing the type of tests, how to document the case in which a test pass/fails. What tools to use for writing and running tests, the workflow of testers and most importantly, who writes that test.
 
 
+# **Future Developers**
+> Services Layer:
+> > The CreateUser function is incomplete and needs proper implementation.
+> > There were some tests I couldn’t complete and implement because we ran out of time in sprint 2. These are tests with regard to createUser, updateUser and deleteUser functions.
+> > Testing edge cases: The functions are vulnerable to any user input that is an anomaly. To prevent any catastrophic failures, I recommend testing them carefully for edge cases.
 
  
 # **Acceptance Criteria**
