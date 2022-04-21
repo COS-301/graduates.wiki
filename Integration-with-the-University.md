@@ -31,10 +31,22 @@ The retrievals should be quick so as to not create a speed bottleneck for the wh
 ![Qualification drawio](https://user-images.githubusercontent.com/94800625/163278316-2bf16931-537a-4ab1-97ff-f282fbb1c4e5.png)
 
 ![UP Integration drawio](https://user-images.githubusercontent.com/94800625/163278350-21e85bfc-f5cc-457e-bba9-e4c4a1082de2.png)
-## Function and API Documentation
+## API Documentation
 ### getStudentDetailsUP(a)
 a : String that is the student number of the individual
-returns:
+returns: 1. studentNumber
+         2. userID
+         3. email
+         4. contactNumber
+         5. name
+         6. surname
+         7. course
+### getAcademicRecord()
+returns: 1. filesAsString
+Is a stub
+### getDegree()
+returns: 1. filesAsString
+Is a stub
 ## Database Structure
 This feature does automatically what other features allow the user to do manually, and so it is important that the data is stored in the same place. This means that this feature will use the storage and student details features' databases. This is to allow for the data retrieved automatically to still accessible to their features.
 ## Acceptance Criteria
