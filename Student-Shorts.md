@@ -7,6 +7,8 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 
 ***
 
+[SRS Document for Student Shorts - Ruby.pdf](https://github.com/COS-301/graduates/files/8532132/SRS.Document.for.Student.Shorts.-.Ruby.pdf)
+
 ## Functional requirements
 * FR1: A Short can be uploaded as a video or an image.
 * FR2: A person may upload multiple Shorts.
@@ -24,9 +26,14 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 ***
 
 ## Non-functional requirements
-### Quality requirements:
 * NFR1: The videos should have a maximum resolution / file size so that all videos can be loaded quickly.
 * NFR2: Navigation between Shorts, student profiles and tags should be intuitive.
+
+***
+
+## Acceptance Criteria
+* AC1: Students must be able to upload a video story.
+* AC2: Stories must be able to be viewed by other students.
 
 ***
 
