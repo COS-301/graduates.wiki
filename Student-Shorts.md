@@ -75,39 +75,39 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 
 
 ### Mr Kearon Foba u13312694 - Testing
-**Sprint 1**
-* Discussed the format and division of testing implementation for developers and testers (Meeting - 14/03/2022)
-* Deliberated with other testers and discussed the standard specification for testing and test result documentation (Meeting - 21/03/2022)
-  * Agreed upon standard presentation of documentation
-* Planned activities:
-  * Explain process of and direct developer in unit testing implementation
-  * Create test documentation
-    * Test Cases
-    * Test Execution Report
-  * Ensure the feature testing protocols are aligned with project
-  * Ensure feature testing complies with project testing to streamline testing with CI/CD once CI/CD is implemented
-  * Ensure tests cover edge cases
-  * Perform e2e (end-to-end) tests once all sub-features are implemented
-  * Perform integration tests once related features are implemented
-  * Ensure feature complies with all tests and can function within the environment of the project.
+> **Sprint 1**
+> * Discussed the format and division of testing implementation for developers and testers (Meeting - 14/03/2022)
+> * Deliberated with other testers and discussed the standard specification for testing and test result documentation (Meeting - 21/03/2022)
+>   * Agreed upon standard presentation of documentation
+> * Planned activities:
+>   * Explain process of and direct developer in unit testing implementation
+>   * Create test documentation
+>     * Test Cases
+>     * Test Execution Report
+>   * Ensure the feature testing protocols are aligned with project
+>   * Ensure feature testing complies with project testing to streamline testing with CI/CD once CI/CD is implemented
+>   * Ensure tests cover edge cases
+>   * Perform e2e (end-to-end) tests once all sub-features are implemented
+>   * Perform integration tests once related features are implemented
+>   * Ensure feature complies with all tests and can function within the environment of the project.
 
 
-**Sprint 2**
-* Reviewed team PRs to ensure CI compliance
-* Wrote integration tests for API and DB; and API and front-end.
-  * [PR #843](https://github.com/COS-301/graduates/pull/843)
-  * [PR #1221](https://github.com/COS-301/graduates/pull/1221)
-* Wrote E2E tests for feature
-  * [PR #1049](https://github.com/COS-301/graduates/pull/1049)
-  * [PR #1136](https://github.com/COS-301/graduates/pull/1136)
-  * [PR #1168](https://github.com/COS-301/graduates/pull/1168)
-* Wrote Test Cases for above tests
-* Performed UAT testing with Test Cases aligned to Functional Requirements
-* Wrote Test Summary Report
-* Assisted team wherever possible if PRs did not pass CI tests initially
-* Ensured tests remained updated as code was amended
-* Screenshots, documentation and links in PDF attached below.
-  * [Kearon Foba - u13312694 - Contributions.pdf](https://github.com/COS-301/graduates/files/8534402/Kearon.Foba.-.u13312694.-.Contributions.pdf)
+> **Sprint 2**
+> * Reviewed team PRs to ensure CI compliance
+> * Wrote integration tests for API and DB; and API and front-end.
+>   * [PR #843](https://github.com/COS-301/graduates/pull/843)
+>   * [PR #1221](https://github.com/COS-301/graduates/pull/1221)
+> * Wrote E2E tests for feature
+>   * [PR #1049](https://github.com/COS-301/graduates/pull/1049)
+>   * [PR #1136](https://github.com/COS-301/graduates/pull/1136)
+>   * [PR #1168](https://github.com/COS-301/graduates/pull/1168)
+> * Wrote Test Cases for above tests
+> * Performed UAT testing with Test Cases aligned to Functional Requirements
+> * Wrote Test Summary Report
+> * Assisted team wherever possible if PRs did not pass CI tests initially
+> * Ensured tests remained updated as code was amended
+> * Screenshots, documentation and links in PDF attached below.
+>   * [Kearon Foba - u13312694 - Contributions.pdf](https://github.com/COS-301/graduates/files/8534402/Kearon.Foba.-.u13312694.-.Contributions.pdf)
 
 ### Mr Benjamin Osmers u16068344 API - Engineer
 * Created shared library for API.
