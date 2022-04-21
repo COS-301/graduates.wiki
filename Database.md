@@ -3,9 +3,6 @@
 ## 1. User
 <img src="https://drive.google.com/uc?export=view&id=1kR4ckRmt-fH7pYU6wW2Lp7_VOZ_bkAkK">
 
-### 1.1 User Validation
-<img src="https://drive.google.com/uc?export=view&id=14Iq2TR9W27o3-cwkTK-l1N1MnTOjYPW4">
-
 ### 1.2 User Scouting
 <img src="https://drive.google.com/uc?export=view&id=1NxgoT-CMOU-5aSg8_NZhJfCA_rDHc5wN">
 
@@ -13,11 +10,20 @@
 <img src="https://drive.google.com/uc?export=view&id=1j1jesxXC-id-5aOzJsm8tXO0hZT7esAY">
 
 ### 1.4 User Profile
-<img src="https://drive.google.com/uc?export=view&id=1nmx89kYXH0SoOc1KmF-3LWXTTZ57eSF0">
-User tag table
+<img src="https://drive.google.com/uc?export=view&id=14bZMOkKUedAYZRpo5hloPHiS3TElZQee">
+
+### 1.4 UserTag Table
+#### 1.4.1 Description
+Stores the tags of a particular company (Web Development company, Technical Support company, Networking Company, IT Security company,Cloud Services, Other). This allows the user to filter based on the tags of a Company on the Company Explore Page.
+
+#### 1.4.2 Description of Fields
+| Field Name  | Description | Datatype |
+| --- | --- | --- |
+| user_id | Foreign key from the user table, used to identify the company that obtains the tag | CUID |
+| tag | Type of company - Web Development company, Technical Support company, Networking Company, IT Security company,Cloud Services and Other| String? |
 
 ## 2. Short
-<img src="https://drive.google.com/uc?export=view&id=17YqQDEApJkMabyeko0iOUtxGZHj3DFXR">
+<img src="https://drive.google.com/uc?export=view&id=1i7-rV1xZZEiUyIBwK7QicqIPxIY-v1J3">
 
 ### 2.1 short Table
 #### 2.1.1 Description
