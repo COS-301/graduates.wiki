@@ -35,7 +35,7 @@ Pull requests should be made constantly and in small increments i.e. minor chang
 
 # Pipeline Overview
 ## Workflows
-### index.yml [[:page_facing_up: | https://github.com/COS-301/graduates/blob/develop/.github/workflows/index.yml]]
+### index.yml [[:page_facing_up: | https://github.com/COS-301/graduates/blob/release/1.0.x/.github/workflows/index.yml]]
 
 This workflow is run on every PR to the repo's develop and main branches.
 
@@ -45,7 +45,7 @@ All tests are run with an affected tag if run through this workflow.
 
 This workflow also has a dispatch so that individual jobs can be run manually on any branch.
 
-### nxtests.yml [[:page_facing_up: | https://github.com/COS-301/graduates/blob/develop/.github/workflows/nxtest.yml]]
+### nxtests.yml [[:page_facing_up: | https://github.com/COS-301/graduates/blob/release/1.0.x/.github/workflows/nxtests.yml]]
 
 This is set up to be a reusable workflow that is called from files like index.yml and full.yml using conditional blocks.
 
@@ -55,7 +55,7 @@ All binaries for respective packages are cached using the yarn.lock
 
 Shas are derived for use with the affected tag.
 
-### meta.yml [[:page_facing_up: | https://github.com/COS-301/graduates/blob/develop/.github/workflows/metatest.yml]]
+### meta.yml [[:page_facing_up: | https://github.com/COS-301/graduates/blob/release/1.0.x/.github/workflows/metatest.yml]]
 
 This workflow runs on every PR when it is opened, reopened, and labeled.
 
@@ -63,7 +63,7 @@ The aim of this workflow is to ensure proper PR standards.
 
 Workflow checks for if all labels, projects, and milestones have been set.
 
-### full.yml [[:page_facing_up: |https://github.com/COS-301/graduates/blob/develop/.github/workflows/full.yml]]
+### full.yml [[:page_facing_up: | https://github.com/COS-301/graduates/blob/release/1.0.x/.github/workflows/full.yml]]
 
 This workflow is run on every push/commit to the repo's main, develop, and any release branches.
 
