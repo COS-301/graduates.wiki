@@ -979,3 +979,132 @@ Description:          Commit Title if passed and Error explanation if failed (sh
 - iii. Notify the involved developer(s).
 - iv.  Await valid and passed test results then close the GitHub Issue (only allowed by testers).
 - v.   Follow “Pass” step.
+
+### Project Contributions
+Project Manager: (Durandt Uys - u18286250)
+
+Sprint planning:
+Analyse the specifications and determine what roles and responsibilities our group has to fulfil regarding the Architecture.
+Setting up the gantt chart.
+Assigning the members of our team to a role.
+Assigning the necessary tasks to their roles.
+Arranging meetings 
+Communication - to assist team members and get answers on feedback queries from the client
+Setting up and presenting the first demo to the client 
+Assist on setting up and presenting the Final demo 
+
+	
+Business Analyst: (Heinrich van Tonder u20436077)
+
+	Setting up the Software Requirements Specification (SRS):
+Determine a brief understanding of the Mini-Project and what will be the expected outcome.
+Determining what our role as the architecture group will be and the Project scope out of an architectural view point.
+Listing the Functional requirements ,as well as updating them as new issues and problems arise. 
+Keeping track of tasks , ensuring all FR’s get assigned and implemented by the relevant members in their roles.
+ Ensure Non-Functional requirements are listed and updated as required and well understood by the members.
+ List known constraints and ones that might arise during development.
+Assist group members with high level overview diagrams of each feature to create a better understanding of the architecture for future developers continuing and expanding on our work .
+
+	Project Contribution documentation:
+
+Set up a “to-do” list for each member.
+Update tasks for each role as new problems occur and sign off on work if  fully completed.
+Ensure all tasks get done in time.
+
+Other:
+Document the developing process explaining what each file represents and will be used for. Serving as a guide for following years
+Developer operations: (Michael Viljoen - u20513667) 
+
+Monitor the pipeline:
+	
+Keep a constant lookout for breakages in the pipeline. If found consult with other DevOps 
+and fine solutions.
+Monitor & review pull requests from the team.
+
+	Docker files:
+Create docker files for the client, and send it for testing.
+Review feedback from testers regarding the Client docker , and fix bugs and faulty parts if required.
+ Create docker files for the api, and send it for testing.
+Review feedback from testers regarding the API docker , and fix bugs and faulty parts if required.
+
+Assistance: 
+	
+Inform DevOps from other groups about the Architecture
+Setting up host (Assisting deployment team)
+Setting up diagrams.
+
+
+Data Engineer: (Kyle Pottinger - u20660652) 
+
+Database :
+	
+Plan and meet-up with other Data-Engineers to discuss the structure for the database of the system that we would further base our designs on.
+Model the database using the 3-tier architecture.
+
+	Documentation:
+		
+Document the Database design and all the decisions made after consulting with other teams and their Data Engineers.
+List and explain the different users that may utilise the system and how they form part of the database and their permissions.
+Set up a file structure to be followed regarding the Prisma and tools folders on the GitHub.
+ Document and find resources regarding data-access libraries.
+
+Assistance: 
+	
+Update Architecture Wiki’s database and system progress.
+Sort out issues and decide on problems and changes regarding the database.
+Setting up diagrams
+Service Engineer: (Kyle Smith -  u20435992) 
+
+Defining a service layer :
+	
+Define the architecture pattern that will be used.
+Document how the chosen pattern would be used on this layer and how it would interact with the api layer and data layer of the project.
+Define how the service layer will communicate with the api- and data layer.
+
+	CQRS architecture pattern:
+Refined the pattern to allow for a more event-driven and reactive style.
+Set up required documentation to explain queries and commands from the CQRS pattern.
+
+	Development:	
+Create example of how the architectural pattern would followed in the context of the NestJS backend
+Review work supplied by other groups Service Engineers, and ensure correct implementation of the pattern.
+
+Assistance: 	
+Reviewing and testing other feature teams code .
+Develop a feature example which will then be used by the feature teams.
+Setting up diagrams
+
+
+Tester: (Teddy Thobane) 
+
+	Planning:
+Arrange meetings with other feature groups Testers.
+Construct a testing plan , with input from other testers.
+
+	Testing:
+Test files received from group members and send feedback.
+Set up  testing architecture diagrams
+
+
+	Assistance: 	
+Contribute to setting up the docker.
+Assist other Testers
+Setting up diagrams
+		
+
+UI Engineer: (Ruben Brits - u20463163) 
+
+	Planning:
+Arrange meetings with other feature groups UI Engineers.
+Decide on a structure that will be followed by all UI Engineers.
+
+Setup:
+Setting up the app-router for the client app.
+Set up feature routers implementation - for UI Engineers to follow 
+Documented the NGXS state management in the wiki.
+
+
+Assistance:
+Map the hierarchy of modules for features.
+Assist other feature groups with UI.
+Setup libraries and app for future expandability
