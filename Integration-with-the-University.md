@@ -36,12 +36,13 @@ My role for this sprint is organizing my team such that our mock feature is comp
 # Plans for future implementation
 ***
 ## Getting the Student Details
-In future, when access to the UP API becomes available then the student details can be fetched directly from the UP API instead of fetching only mock data from the database. 
+Currently the function getStudentDetailsUP gets the data directly from the systems database. This is what should be altered to get the data from the UP API. The data returned at present should not be used for validation.
+In future, when access to the UP API becomes available then the student details can be fetched directly from the UP API instead of fetching only mock data from the database. With this data that has been retrieved from the UP side, validation of the user can take place for example: a student does belong to the course that they specified when creating their account (being a CS student or an IKS student).
 
-If a UP API becomes available in the future, then it may be possible to get this data from there. This data is sensitive so it may be a challenge to get permission to use the API. Some data can also be collected by parsing through their academic record, however, this would require a pdf with rich text and not an image.
-## Verifying if Student is an IT Student
-This can be done via parsing the student's academic record. This component may fall under the responsibility of the Authentication team though.
 ## Getting Academic Record
-To get the academic record automatically, a UP API would need to be queried. This again may be challenging due to the sensitive nature of the data, and may require the course managers to negotiate with the UP tech team.
+Currently the user is expected to upload their academic record manually. This is done by making a call to the storage API as they have accounted for uploading files to the database.
+In future this process can be automated by getting the academic record directly from the UP API and uploading it to the database through the storage API. If this is not the case and the academic record is still expected to be uploaded manually then the retrieved one can be used to verify that the information is correct.
+
 ## Getting Degree
-This is a similar process to getting the UP academic record, and will face similar challenges, however, it is a more critical document to the functioning of the system.
+Similar to the academic record the user is currently expected to upload their degree manually. This is done by making a call to the storage API as they have accounted for uploading files to the database.
+In future this process can be automated by getting the academic record directly from the UP API and uploading it to the database through the storage API or the blockchain if that is functional. If this is not the case and the academic record is still expected to be uploaded manually then the retrieved one can be used to verify that the information is correct.
