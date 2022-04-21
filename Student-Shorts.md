@@ -58,6 +58,11 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 
 ***
 
+## Collaboration with other teams:
+
+
+***
+
 ## Components
 ### Mr Rayden Burger u20424622 - PM
 * Effectively managed the coordination and planning throughout the entire project.
