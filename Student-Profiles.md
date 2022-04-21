@@ -127,9 +127,6 @@
 >## UP integration
 >> * Link the student page with the UP servers allows for automatic pulling of data without the student needing to upload
 
-
-
- 
 # **Acceptance Criteria**
 > All acceptance criteria should be completed.
 > 1. The Student’s name and student number must be present.
@@ -137,5 +134,7 @@
 > 3. Student data must be pulled dynamically from the API
 
 > [Signing off of Feature for Team Pascal.pdf](https://github.com/COS-301/graduates/files/8525321/Acceptance.Criteria.for.Student.Profiles.pdf)
+
+ 
 
 
