@@ -58,7 +58,69 @@ The feature must get the student's personal details such as names and contact de
 [Acceptance Criteria Checklist.pdf](https://github.com/COS-301/graduates/files/8533253/Acceptance.Criteria.Checklist.pdf)
 
 ## Testing
+PR Number: 179
+Commit Hash: 690830e
+Status: Passed
+Date: 2022/03/21
+Tester: Awelani Murovhi
+Developer: Gabriel Grobler
+Description: ✨ (up-integration): Added initial stub
 
+PR Number: 798
+Commit Hash: f614980
+Status: Passed
+Date: 2022/04/15
+Tester: Awelani Murovhi
+Developer: Gabriel Grobler
+Description: 🎨 (up-integration): updated file structure, added .spec file
+
+PR Number: 864
+Commit Hash: 7e8adde
+Status: Passed
+Date: 2022/04/16
+Tester: Awelani Murovhi
+Developer: Thangeni Faresa
+Description: 🚧(service engineer)- add models, events and handlers
+
+PR Number: 879
+Commit Hash: a9a14f7
+Status: Passed
+Date: 2022/04/17
+Tester: Awelani Murovhi
+Developer: Phillipa Dufana
+Description: 🗃 (data engineer) Added gets and sets functions
+PR Number: 899
+Commit Hash: n/a
+Status: Failed
+Date: 2022/04/16
+Tester: Awelani Murovhi
+Developer: Wesley Pachai
+Description: A few checks failed, due to dependency errors.
+
+PR Number: 934
+Commit Hash: 76647ce
+Status: Passed
+Date: 2022/04/17
+Tester: Awelani Murovhi
+Developer: Wesley Pachai
+Description: ✨(UI): Added Basic Framework
+
+PR Number: 961
+Commit Hash: f830c21
+Status: Passed
+Date: 2022/04/17
+Tester: Awelani Murovhi
+Developer: Gabriel Grobler
+Description: 🎨(up-integration): expanded on academic record entity,
+added references
+
+PR Number: 978
+Commit Hash: 6b65960
+Status: Passed
+Date: 2022/04/17
+Tester: Awelani Murovhi
+Developer: Thangeni Faresa
+Description: 🚚 (service engineer)- fixed paths, called get methods
 # Roles for Sprint 2
 ***
 ## James Butler - u20437863 - Project Manager
