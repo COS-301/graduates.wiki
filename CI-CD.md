@@ -75,7 +75,7 @@ This is used to check the entire repo and not only the affected portions.
 
 This workflow is run on every push/commit to the repo's release branches.
 
-This workflow is used to keep the project host up to date.
+This workflow is used to automatically deploy the latest changes to the host.
 
 # Code Coverage
 
