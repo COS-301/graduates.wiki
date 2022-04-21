@@ -34,6 +34,26 @@
 > > 3. Security - Certain information on the company representatives profile that needs to remain private, for the company representative's eyes only, can not be accessed by anyone else unless they login to the company representatives profile.
 > > 4. Performance - All the features of the company representative profile must function as expected just as any profile on a web app should.
 
+# **Architectural requirements & constraints**
+> ## Architectural Requirements:
+> > 1. Flexibility
+> > > * The profile page must function on a device that has a UI.
+> > > * The profile page must function using all web browsers.
+> > 2. Maintainability
+> > > * There must be constant communication between developers of the
+Ada team and the project owners in order to identify and fix errors to improve the quality of the feature.
+> > > * Clear documentation of requirements must be provided to ensure maintainability.
+> > 3. Security
+> > > * Certain information on the company representatives profile that needs to remain private, for the company representative's eyes only, can not be accessed by anyone else unless they login to the company representatives profile.
+> > 4. Availability
+> > > * The company representative profile must be available and easily accessed by any device, desktop or mobile with a UI.
+> > > * The company representative profile must be available at all times.
+> > 5. Reliability
+> > > * The company representative profile is reliable on internet connection.
+> > > * The company representative profile must ensure a stable experience to the user.
+> > 6. Usability
+> > > * The company representative profile must be mobile friendly.
+
 # **Constraints**
 > 1. The profile must be maintained and managed by the Ada team.
 > 2. All profile implementation and documentation must be done by the Ada team.
