@@ -88,8 +88,12 @@ Sprint 1:
         understand what resources the API needs in order to serve information about the services that are available.
 *	Being involve on several one on one meetings with the designer of the status page to understand what information they need from my API.
 *	From the results of the extensive research , then created a mock API for the status page.
-*	Ensured that the mock API is pushed to GitHub for availability.
+*	Ensured that the mock API is pushed to GitHub for availability. * 
+
 Sprint 2:
+*       Ensured that the API is functional, and that it performs the health checks as requested
+*       Created Documentation explaining how the API which future generations can refer to https://github.com/COS-301/graduates/wiki/API#hosting-api-documentation-by-delivery-team
+*       Helped with the Delivery to ensure that the all the APIs work from the hosted environment.
 
 
 ### Luca Loubser (Data Engineer)  - u20439963
