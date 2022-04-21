@@ -43,6 +43,7 @@ The current decision is to use AWS _ECS_ (Elastic Container Service) paired with
   * Be able to deliver SSL certification for security
 
  ### 3.1.3.	Architectural constraints
+  * Finding hosting platforms that are affordable, in our case free
 
  ### Acceptance criteria
   * The website can be accessed and used as per expected
