@@ -110,15 +110,18 @@ NFR2: Login feedback
 ## Quality Requirements
 The Authentication features should reach a certain standard of reliability and availability when it comes to use. The features should be accessible at all times or at least while the graduate portal is active and the features should not fail in almost no circumstances. The registration, login and Session Identification should be secure and ensure that it will function as intended with no issues as this is the forefront of the portal which demands no errors to guarantee a good user experience. There should be as many guards as necessary to prevent human error as well as malicious tampering of these features. Through the use of Google OAuth we can help with achieving some these guards as only users who are registered students can login which will allow for better control over the system and keeping its users safe from hackers and data thieves.
 
+### Architectural Requirements
+The system being created by the Authentication team had to investigate the various functions we needed to have in place. Using this we were able to look in to ways of implementing it which could be done through various components. Using a JWT token we could move it around from the the system to the user to allow them access to the graduate portal. Also using the already in place architecture created by Google OAuth with their login allowed us some flexibility in the ways of implementing the system in question as Google handled that function. The system required both free to use architecture and reliable resources that could be used without fail which were both satisfied through our choice of software.
 
-
-
+### Architectural Constraints
+The architecture that we would use had to have some limitations or else most could fulfil the job required. Firstly it had to be open sourced or at least have a free option for the intentions we had planned for it. Second it had to be able to work reliably with sensitive data so there could be less chance of risk with all the data and give users some security over their data. Lastly the software had to be implemented inline with our features functions meaning it could only be used if it benefited the feature without doing too little for it to be justified in the system and also without it doing too much and it being a complete over estimation of what is needed.
 
 ## Components/Services
+We used components such as an API for the users login data, Google OAuth to handle the user logging in to the system and JWT tokens to be assigned to users when they had successfully logged in for a session. The Services provided by Authentication included providing a login and registration for users, session identification for users to be safer when using the graduate portal and through Google OAuth a safer way of authenticating users to be students of the University of Pretoria and prevent other non-students from logging in to use the students data.
 
 ### Mr Reece Stephenson - u20431997 
 Project Manager, Designer
-Managed team Delphi by planning and scheduling meetings. I managed my team on Github, added them all to the organisation and kept track of what each of my members were doing by using the Github boards that we created. I made sure they kept up a good working pace. Whenever a team member had problems I helped them get the right resources and information to be able to solve the problem. I communicated with my team on a regular basis in order to keep them up to date with changes to the repository. I spent time compiling documentation, and worked on my own tasks in a time-effective and efficient manner.
+Managed team Delphi by planning and scheduling meetings. I managed my team on GitHub, added them all to the organization and kept track of what each of my members were doing by using the Github boards that we created. I made sure they kept up a good working pace. Whenever a team member had problems I helped them get the right resources and information to be able to solve the problem. I communicated with my team on a regular basis in order to keep them up to date with changes to the repository. I spent time compiling documentation, and worked on my own tasks in a time-effective and efficient manner.
 I designed the login and registration pages by making the Initial wireframes of both of the pages, and turning these into mockups by using Figma. I added design documentation to the wiki and collaborated with all of the other designers to come up with the general design language of the website.
 
 ### Mr Damian Vermeulen - u20538945
@@ -135,7 +138,7 @@ I researched NGXS and implementation with authentication UI, paying close attent
 
 ### Mr Mohammed Moola - u18197729
 API Engineer
-Created the authentication feature library with NX Implemented the initial resolver and configured it to work with the GraphQL schema. Typescript decorators are also implemented to generate SDL from the class definition,following the code first approach.  
+Created the authentication feature library with NX Implemented the initial resolver and configured it to work with the GraphQL schema. Typescript decorators are also implemented to generate SDL from the class definition, following the code first approach.  
 Configured entities using the ObjectType decorator to define properties that will be present in  the database and graphQL schema. Hard coded data was used to display the properties of the API.
 
 ### Mr Mxolisi Mkanzi - u18059326
