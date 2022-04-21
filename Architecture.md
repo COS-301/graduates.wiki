@@ -52,6 +52,7 @@
 
 # Project Overview
 ## Project Architecture
+The software architecture of a system details the structure of the system with regards to: the interfacing, interaction among its components and subsystems and helps developers to design a system. The architecture of a system provides a crucial representation of a system that allows everyone that is a part of the system to have a joint understanding of the system.
 ### Architecture Overview
 
 ![N-Tier Architecture](https://user-images.githubusercontent.com/29174023/163147103-d4e610bc-56bf-4c5f-9ff2-daefd10b4eab.png)
