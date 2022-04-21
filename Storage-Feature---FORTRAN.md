@@ -138,8 +138,9 @@ My responsibilities as the person in charge of the developer operations for the 
 | 15/03/2022 | 40 minutes | Project boards |
 | 22/03/2022 | 27 minutes | Preparation for end of Sprint 1 |
 | 30/03/2022 | 17 minutes | Planning for the start of Sprint 2 |
-| 11/04/2022 | 17 minutes | Planning for the start of Sprint 2 |
-| 11/04/2022 | 17 minutes | Planning for the start of Sprint 2 |
+| 11/04/2022 | 24 minutes | General team update |
+| 18/04/2022 | 29 minutes | Deadline of Major Feature commits |
+| 21/04/2022 | 17 minutes | Demo 2 Preparations |
 
 ## 8. Acceptance Criteria
 
