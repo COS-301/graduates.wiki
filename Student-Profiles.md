@@ -63,6 +63,9 @@
 > > > > * This entailed creating an endpoint to retrieve the student profile, edit the data of a particular student and delete a student profile.
 > > > > * See the pdf below for example queries and a brief overview of the student profiles api:
 > > > > > * [Student Profiles API Documentation.pdf](https://github.com/COS-301/graduates/files/8525245/Student.Profiles.API.Documentation.pdf)
+> > > * I have also implemented unit tests to test the three main endpoints namely editStudent, getStudent and deleteStudent:
+> > > > * ![image](https://user-images.githubusercontent.com/93422607/164442387-f9316f5e-3811-446a-8fd4-48b1d4942500.png)
+
 
 
 > ## 4. David Roodt [Data Engineer]:
