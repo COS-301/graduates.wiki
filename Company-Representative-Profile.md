@@ -231,6 +231,10 @@ Ada team and the project owners in order to identify and fix errors to improve t
 > > * 14 march 2022: Proposing standardization, documentation, and type of tests to be carried out as well as tools and texting extensions to be used by testers and developers.
 > > * 21 March 2022: Finalizing the type of tests, how to document the case in which a test pass/fails. What tools to use for writing and running tests, the workflow of testers and most importantly, who writes that test.
 
+# **Sprint 2 Contributions:**
+> 1. Mr Isheanesu Joseph Dzingirai - u20536951
+> > Project Manager: [Project board](https://github.com/COS-301/graduates/projects/3)
+
 # **Features that have integrated with the company representative profile:**
 > 1. Storage: We used the Storage team's API(which sent our query/mutation to their FirebaseRepository and StorageRepository) to upload and retrieve the profile photo of the company representative which was then displayed on the page.
 > 2. Student-Explore: We linked the company representative page/UI with the student-explore team's UI. When the Find Graduates button is pressed from out menu, it took us the student explore page which displayed the graduates that are registered in the system.
