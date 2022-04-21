@@ -64,7 +64,7 @@ Acceptance Criteria:
 * The company website needs to be stored in the database.
 
 ## Integration updates:
-* Full integration with the company explore team. When a user searches for a company and clicks the company card, the page should redirect with a GET request to /company-profile?ID=<company-id>. This could not be done since the company explore API was not functional at the time that the release branch was made.
+* Full integration with the company explore team. When a user searches for a company and clicks the company card, the page should redirect with a GET request to /company-profile?ID=company-id. This could not be done since the company explore API was not functional at the time that the release branch was made.
 * Full integration with the storage team. The company logo and banner need to be stored on the server for retrieval. These API retrieval function will need to be created. This could not be done as the hosting and storage team did not have the website or the database hosted by the time the release branch was made.
 * Full integration with the company representatives’ team. When a user clicks on the representative on the company page, the website should redirect to the page of that representative. This was implemented however the company representatives API throws errors when trying to make the call and thus needs to be checked.
 
