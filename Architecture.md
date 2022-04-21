@@ -169,16 +169,11 @@ The prisma folder will have the following structure:
 ```
 ├── prisma
 │   ├── migrations
-│       ├── 20220227164227_initial_user_entity
-│           ├── migration.sql //Contains code representing the structure of the 'user' table in the database.    
-|	├── 20220311085616_adding_test_entity
-│           ├── migration.sql //Contains code that functions as client-side delegate layers to server tier APIs.
-|	├── 20220321132229_initial_design
-│           ├── migration.sql //Code representing the initial design of the Database.
-|	├── 20220322100557_altered_blog_fixed_ids
-│           ├── migration.sql //Code representing the blog entity in the Database.
-|	├── 20220322143333_fixed_nomenclature
-│           ├── migration.sql //Code representing the updated nomenclature.
+│       ├── dateAndId_changemade
+│           ├── migration.sql //Contains code representing the the sql added
+│   ├── schema.prisma //Code detailing the entire system schema
+│   ├── seed.ts //Code for authorization seeding
+│   ├── sow.ts //Code for authorization sowing
 ```
 
 ### Tools
@@ -190,7 +185,7 @@ The tools folder will have the following structure:
 ├── tools
 │   ├── generators
 │   ├── scripts 
-│       ├── //Contains client and api libs
+│       ├── merge-reports.js // Code for jest coverage of merge reports
 ```
 
 ## Design Architecture
@@ -623,6 +618,15 @@ The format of the service module file can be seen in the [Putting it all togethe
 ## Data Architecture
 
 The database for the Graduates Portal will serve as a resource where one can file and record the creation of data pertaining to the various users of the system. It will allow the entry, update, editing and reporting of all the data regarding the portal. 
+
+The structure of the database has been modelled after a 3 Tier Architecture, as it allows for development, maintenance, logic, data access, data storage, and user interface of the system’s database to be worked on independently as separate modules. This modular approach is beneficial for the Mini-Project due to the nature in which different teams work on separate features within the database and then come together at the end of the project to integrate all the features together. This modular approach helps simplify the independent workflow and helps make the integration of the many projects with the database much less complicated. 
+
+The 3 Tier Architecture pattern in which the system’s database portion is modelled after consists of three fundamental layers, namely, the client, server and database layers.
+ 
+This Architectural Pattern ensures that the users of the system will not have to work with the database directly. This is due to the server layer that separates the client and the database. The server will accept requests from the client, which it will then pass on to the database, the database will then proceed to handle these requests and subsequently sends a response back to the server which then passes the response back to the client.
+
+The main benefits and thus, reasons this Database Architecture Pattern was chosen was due to its ability to separate development of different features within the database. It also allowed for a more simplified integration of features through the database as well as an indirect communication between the Client and the Database, which is important for efficiency, simplicity and safety for all users of the system.
+
 
 ### Database Structure
 The basic file structure and the configuration relating to the database may be viewed under [prisma](#prisma).
