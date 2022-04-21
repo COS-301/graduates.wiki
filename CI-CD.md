@@ -71,6 +71,12 @@ Tests run are test-all in index.yml.
 
 This is used to check the entire repo and not only the affected portions.
 
+### deploy.yml [[:page_facing_up: | https://github.com/COS-301/graduates/blob/release/1.0.x/.github/workflows/deploy.yml]]
+
+This workflow is run on every push/commit to the repo's release branches.
+
+This workflow is used to keep the project host up to date.
+
 # Code Coverage
 
 ## how it works
