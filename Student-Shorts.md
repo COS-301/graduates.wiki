@@ -160,8 +160,8 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 >   * Made front end responsive and fixed bugs in navigation
 >   * Coded a basic fuzzy search with Dylan
 
-**Screenshots of work**
->   *[u20734621 - Contributions.pdf](https://github.com/COS-301/graduates/files/8535400/u20734621.-.Contributions.pdf)
+>**Screenshots of work**
+>   *[u20734621 - Matthew Gotte - Contributions.pdf](https://github.com/COS-301/graduates/files/8535400/u20734621.-.Contributions.pdf)
 
 ### Mr Dylan Whiteford u19214597 - Designer, DevOp
 * Kept Up to date with information going through the DevOps discussion board
