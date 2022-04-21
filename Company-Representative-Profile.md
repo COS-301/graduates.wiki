@@ -16,7 +16,8 @@
 > > 3. The system must allow the the profile to be graduate oriented, thus showing information related to the representative.
 > > 4. The system must allow  the representative to explore students.
 > ## Use Case Diagram:
-> > ![Use Case Diagram](https://user-images.githubusercontent.com/93042354/159913904-da4a37fa-a285-4c7f-b5fd-a1bc8ac11a29.PNG)
+> > ![Use Case Diagram](https://user-images.githubusercontent.com/93042354/164556277-ac5c2865-4468-45a1-b2f3-2e9b46c89662.jpeg)
+
 
 # **Optional Requirements**
 > ## Optional Requirements:
