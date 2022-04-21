@@ -284,9 +284,23 @@ At the endpoint for the webhook a script can be executed to fetch the updated co
 ```
 docker pull mini301graduates/graduates:releaseClient
 docker pull mini301graduates/graduates:releaseApi
+docker pull mini301graduates/graduates:releaseDB
 docker stop CLIENT_REL
 docker stop API_REL
+docker stop DB_REL
 docker system prune -f
-docker run -d --name=API_REL mini301graduates/graduates:releaseApi
+docker run -p 5432:5432 -d --name=DB_REL mini301graduates/graduates:releaseDB
+docker run -p 3333:3333 -d --name=API_REL mini301graduates/graduates:releaseApi
 docker run -p 80:80 -d --name=CLIENT_REL mini301graduates/graduates:releaseClient
+
 ```
+Docker automatically checks if the images are different, if they are the same it does not pull it again.
+`-p 80:80` binds the container port with the host port. `-p` runs the container in the background.
+Depending on the network configuration it might be necessary to expose the ports used for the respective containers to communicate with each other.
+https://docs.docker.com/network/ contains more information on how docker containers can communicate with one another.
+
+After the containers are running and necessary network configuration is done execute the necessary commands on the container to get the services running.
+`docker exec -ti <container name> bash`
+`docker exec <container name> yarn build`
+
+You will need to work with the architecture team to improve the Dockerfiles and make sure they work.
