@@ -136,7 +136,10 @@ My responsibilities as the person in charge of the developer operations for the 
 | 12/03/2022 | 25 minutes | Business analyst update and database discussion|
 | 15/03/2022 | 20 minutes | Meeting with team Ruby |
 | 15/03/2022 | 40 minutes | Project boards |
-| 22/03/2022 | 27minutes | Preparation for end of Sprint 1 |
+| 22/03/2022 | 27 minutes | Preparation for end of Sprint 1 |
+| 30/03/2022 | 17 minutes | Planning for the start of Sprint 2 |
+| 11/04/2022 | 17 minutes | Planning for the start of Sprint 2 |
+| 11/04/2022 | 17 minutes | Planning for the start of Sprint 2 |
 
 ## 8. Acceptance Criteria
 
