@@ -153,6 +153,32 @@ lastly we have the AddAllUnimplemented() function which simply adds all the API
 ## Architecture 
 ## Implementation Details
 ## Remarks for future Teams
+# Company Profile Page
+## Requirements
+An API to fetch information from the database about companies and allow company representatives to edit certain information.
+
+## Architecture
+The main entity is a ApiComanyProfilePage
+
+![image](https://user-images.githubusercontent.com/93043264/164525120-02ac431d-5b82-43fa-929e-f993d6d70736.png)
+
+This entity is made up of many other entities such as UserLocation and UserNumber. These sub-entities are show below:
+
+![image](https://user-images.githubusercontent.com/93043264/164525426-1deedcc6-e082-4eb6-9a0b-8418dc6cb4b9.png)
+
+Apart from querying for data, certain information of the companies can also be updated. This includes companyBio.
+
+![image](https://user-images.githubusercontent.com/93043264/164525807-af5efa4f-f7bf-4d79-842f-f5b467684f39.png)
+
+The API works by having the resolver take in the queries or mutations from the API call. The resolver then calls queries or commands in the service class which then calls functions in the repository class.
+An API call to fetch data and update data would look like the following: 
+
+![image](https://user-images.githubusercontent.com/93043264/164526630-aff12413-020e-4df3-b7dc-c71745646a79.png)
+![image](https://user-images.githubusercontent.com/93043264/164527025-d910a6f7-9402-4d00-b0a4-729b7749cfba.png)
+
+## Future Plans
+For this feature although most is complete we believe that all the companies details should be editable and that company reps can delete the company's profile page.
+
 # Student Profiles API Documentation
 ## Requirements
 This api allows users to to edit, return or delete a student profile.
