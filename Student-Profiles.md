@@ -73,6 +73,58 @@
 > > > * Planning of Data base schema
 > > > * Implementation of Data Base Schema
 > > > * Sql calls in repository layer
+> > ### Schema Explanation:
+>>### user
+>>	id				user id used to uniquely identify any user
+>>	email			email user signs up with
+>>	password		user's password
+>>	passwordSalt	password salt for encryption
+>>	name			user's full name
+>>	dateOfBirth		user's date of birth
+>>	companyId		only appliable to componies when they sign up. store realtion to compony table
+>>	created			Date account was created
+>>	suspended		If user's profile has been suspended
+>>	validated		If user is a validateduser
+>>	
+>>### UserProfile
+>>	userId				linked from user table
+>>	studentNumber		student number of user
+>>	profilePicture		link to UserProfileFile for picture
+>>	bio					user's bio
+>>	employmentStatus	if user is employed
+>>	openToOffers		if user is open tob job offers
+>>	
+>>### UserTag
+>>	userId	linked from user table
+>>	tag    	user tag
+>>	
+>>### model UserSocialMedia {
+>>	userId	linked from user table
+>>	type	type of social media
+>>	link	link to social media
+>>	
+>>### UserLocation
+>>	userId		linked from user table
+>>	location	Preffered location of user
+>>	
+>>### UserEmail
+>>	userId	linked from user table
+>>	email	addition emails of user
+>>
+>>### UserProfileFile
+>>	fileId			unique id of file
+>>	userId			linked from user table
+>>	filePath		file path in Firebase
+>>	fileCategory	type of file
+>>	fileExtension	type of file
+>>	
+>>### UserDegree
+>>	userID		linked from user table </br>
+>>	degreeType	type of Degree
+>>	degreeName	Name of Degree
+> ## Schema
+>> ![unknown](https://user-images.githubusercontent.com/37893674/164499723-4d8ba453-8bfa-4fa6-8c1d-6bd003c28979.png)
+>> ![unknown2](https://user-images.githubusercontent.com/37893674/164499829-2e84741c-ddee-411f-84ec-7a091e38dcdd.png)
 
 
 > ## 5. Mohamed Nizhar Aboobaker [Designer]:
@@ -85,7 +137,6 @@
 > > > * 11 March 2022 (09:30 - 10:05)
 > > > * 14 March 2022 (13:30 - 14:02)
 > > > * 16 March 2022 (11:30 - 12:32)
-
 
 > ## 6. Daniel de Nobrega [Developer Operations]:
 > > ### Tasks:
