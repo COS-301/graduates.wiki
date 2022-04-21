@@ -23,4 +23,5 @@ This is the documentation following the SRS format:
 
 * [SRS Document for Student Shorts - Ruby.pdf](https://github.com/COS-301/graduates/files/8531502/SRS.Document.for.Student.Shorts.-.Ruby.pdf)
 
+* [SRS Document for Storage Feature- Storage SRS.pdf](https://github.com/COS-301/graduates/files/8535425/Storage.SRS.1.pdf)
 
