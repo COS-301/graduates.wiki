@@ -135,10 +135,11 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 > * Helped Benjamin where I could in developing the API
 
 ### Mr Matthew Gotte u20734621 - Services Engineer
-* Watched resources on NestJS and learnt the CQRS pattern
-* Familiarized myself with the structure/template laid out by the Architecture team
-* Helped Dylan complete parts of the final mock design
-* Documented what services will need to be provided moving forward for our group
+>**Sprint 1**
+>   * Watched resources on NestJS and learnt the CQRS pattern
+>   * Familiarized myself with the structure/template laid out by the Architecture team
+>   * Helped Dylan complete parts of the final mock design
+>   * Documented what services will need to be provided moving forward for our group
 
 ### Mr Dylan Whiteford u19214597 - Designer, DevOp
 * Kept Up to date with information going through the DevOps discussion board
