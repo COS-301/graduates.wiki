@@ -429,8 +429,7 @@ Essentially the UI Kit will provide a set of files that contain critical UI comp
         * NFR2: Navigation between stories, student profiles and tags should be intuitive.
     * Acceptance criteria:
         * AC1: Students must be able to upload a video story.
-        * AC2: Students must be able to remove their own stories.
-        * AC3: Stories must be able to be viewed by other students.
+        * AC2: Stories must be able to be viewed by other students.
 
 * Architecture:
     * Project Manager: Durandt Uys
