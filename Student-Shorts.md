@@ -35,6 +35,8 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 * AC1: Students must be able to upload a video story.
 * AC2: Stories must be able to be viewed by other students.
 
+[Student Shorts sign-off.pdf](https://github.com/COS-301/graduates/files/8534768/Student.Shorts.sign-off.pdf)
+
 ***
 
 ## Components
