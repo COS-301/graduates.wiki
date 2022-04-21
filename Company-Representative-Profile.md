@@ -12,8 +12,7 @@
 > > 1. The system must allow the company representative to have the ability to delete a profile.
 > > 2. The system must allow the company representative to have the ability to edit the profile.
 > > > * The system must allow the company representative to be able to add/remove add/remove basic profile information.
-> > > * The system must allow the company representative to be able to add/remove general information on the company representative.
-> > > * The system must allow the company representative to be able to add/remove and change their profile picture.
+> > > * The system must allow the company representative to be able to add/update their profile picture.
 > > 3. The system must allow the the profile to be graduate oriented, thus showing information related to the representative.
 > > 4. The system must allow  the representative to explore students.
 > ## Use Case Diagram:
@@ -22,7 +21,6 @@
 # **Optional Requirements**
 > ## Optional Requirements:
 > > 1. The system must allow the company representative to have the ability to create a profile.
-> > 2. The system must allow the company representative to be able to add/remove media.(profile picture, company logo, company feature videos) 
 > > 3. The system must allow the company representative to be able to add/remove company contact details (email, phone number, branch locations) 
 > > 4. The system must allow the company representative to be able to add a short Company description 
 
