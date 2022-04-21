@@ -89,7 +89,8 @@ The feature must get the student's personal details such as names and contact de
 * I Worked on implementing the routing for the feature.
 * I Stayed up to date on the developments in the UI Engineer role, including the inclusion of the mobiles friendliness considerations from @SeePeeYou.
 ## Philippa Dufana - u19053313 - Data Engineer
-
+* I created the get and set functions that our feature requires. 
+* I had meetings and collaborated with the API and Service engineers.
 ## Awelani Murovhi - u18335412 - Tester
 
 # Plans for future implementation
