@@ -87,7 +87,11 @@ Sprint 1
 *	Currently in communication with the Architecture team to provide the containers to host and see if it works out well.
 Sprint 2
 *       Did research into various hosting providers and their capabilities
-
+*       Implmemnted various servers to test run them and their capabilities including Azure, AWS, CS servers, Digital ocean and various other providers
+*       Got a domain name and SSL certificate as well as set the final server to be digital ocean
+*       Set up the digital ocean server and granted access and testing capabilities to students
+*       Helped with automating the server to pull, build and run updated release
+*       Research and attempted to implement container architecture 
 
 
 ### Takudzwanashe Muguti (API Engineer) - u20479884
