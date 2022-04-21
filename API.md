@@ -1,4 +1,28 @@
 # Documentation
+# Request-For-Access API Documentation
+##request-access
+This api request is a graphql mutation.
+It requires the graduates id, company id and item that access is being requested for.
+Following graphql standards the data that was modified is returned, in this case a successful message is the request entity and a failed request is returned as null.
+
+The api makes use of the ApiRequestEntity and that is what is returned.
+![Uploading Screenshot 2022-04-21 at 12.42.04.png…]()
+
+Basic error checking takes place like ensuring that no parameter is the empty string.
+
+##access-status
+This api request is a graphql query.
+It requires the graduates id, company id.
+What is returned is an array of ApiAccessStatusEntities one entity for every item that a company has requested from graduate.
+
+The api makes use of the ApiAccessStatusEntity and that is what is returned.
+<img width="278" alt="Screenshot 2022-04-21 at 12 42 46" src="https://user-images.githubusercontent.com/52035435/164441666-c810c87e-a95d-4536-8457-8f3b7bd9a9e4.png">
+
+Basic error checking takes place like ensuring that no parameter is the empty string.
+
+##Note
+The api is split into two directories, request-access and access-status.
+
 # Hosting API Documentation (By Delivery team)
 
 ## Requirements
