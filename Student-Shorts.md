@@ -120,12 +120,19 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 * Committed all changes, made pull requests, which were successfully merged.
 
 ### Mr Alex Küsel u19236183 - Data Engineer
-* Agreed with the standards for the database as discussed in the meeting with all the data engineers on 8 March
-* Designed the relation for our feature to be included in the database schema.
-* Planned activities:
-  * Adding a description to our relation in the database wiki
-  * Creating the SQL files for creation and manipulation of our tables within the database
-  * Assisting in API and backend development where possible, especially where the database manipulation comes into play
+> ** Sprint 1 **
+> * Agreed with the standards for the database as discussed in the meeting with all the data engineers on 8 March
+> * Designed the relation for our feature to be included in the database schema.
+> * Planned activities:
+>   * Adding a description to our relation in the database wiki
+>   * Creating the SQL files for creation and manipulation of our tables within the database
+>   * Assisting in API and backend development where possible, especially where the database manipulation comes into play
+
+> ** Sprint 2 **
+> * Updated tables within the database related to our feature
+> * Added CRUD operations, which handled all data access required
+> * Added unit tests for the operations I coded
+> * Helped Benjamin where I could in developing the API
 
 ### Mr Matthew Gotte u20734621 - Services Engineer
 * Watched resources on NestJS and learnt the CQRS pattern
