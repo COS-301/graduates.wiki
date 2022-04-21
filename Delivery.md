@@ -74,6 +74,7 @@ The current decision is to use AWS _ECS_ (Elastic Container Service) paired with
 
 ### Henri Van der Grijp (Business Analyst)  - u19126353
 
+Sprint 1
 *	Defined functional and non-functional requirements
 *	Defined acceptance criteria
 *	Be in constant communication with UP integration team to ensure that their requirements will work with the hosting platform we will use.
@@ -84,6 +85,9 @@ The current decision is to use AWS _ECS_ (Elastic Container Service) paired with
 *	Setting up the AWS hosting platform and test it.
 *	Communicating with Architecture team to understand the docker containers they are building.
 *	Currently in communication with the Architecture team to provide the containers to host and see if it works out well.
+Sprint 2
+*       Did research into various hosting providers and their capabilities
+
 
 
 ### Takudzwanashe Muguti (API Engineer) - u20479884
