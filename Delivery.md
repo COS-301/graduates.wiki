@@ -184,8 +184,11 @@ Sprint 2:
 *   assisted the API engineer and UI engineer with writing integration and unit tests
 *   Implemented various unit tests and integration tests for the status API
 *   Helped find and correct bugs in the code through testing and restructuring code in the API
-*   Logged testing results and oversaw that code added or changed in pull requests made by team Basic are properly tested
+*   Logged testing results and oversaw that code added or changed in pull requests made by team Basic are properly tested  
 
+
+My contribution statistics:  
+![image](https://user-images.githubusercontent.com/93218824/164564392-68b770b9-49bc-47ae-91b7-71e29f1a4998.png)
 
 ![Testing overview](https://user-images.githubusercontent.com/11089799/160076490-fee33b48-2efb-438d-9a88-611d9271cbc9.png)
 
