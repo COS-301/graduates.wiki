@@ -10,6 +10,7 @@ This feature will be responsible for the sharing of information between the grad
 ### Non-Functional Requirements
 
 **Quality Requirements**
+
 Student privacy must always be maintained
 The retrievals should be quick so as to not create a speed bottleneck for the whole project.
 
