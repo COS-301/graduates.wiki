@@ -169,7 +169,7 @@ Sprint 2:
 *	Write script to get latest code from the repository on the server. Also created script to pull images and restart containers.
 
 ### Jonathan Enslin (Tester) - u19103345
-
+#### Sprint 1:
 *	Held multiple meetings and collaborations with the rest of the testers to discuss and formulate the testing plan, as well as the testing 
         protocols to be followed.
 *	Held meeting to discuss the initial testing plan, as well as what else would be standardised among the testers.
@@ -179,6 +179,13 @@ Sprint 2:
 *	Did research on how to use Git actions to automate testing.
 *	Now busy creating a document that detail testing for the delivery team
 *	Busy creating test examples as well. 
+#### Sprint 2
+*   Made contributions to the testing wiki and documentation
+*   assisted the API engineer and UI engineer with writing integration and unit tests
+*   Implemented various unit tests and integration tests for the status API
+*   Helped find and correct bugs in the code through testing and restructuring code in the API
+*   Logged testing results and oversaw that code added or changed in pull requests made by team Basic are properly tested
+
 
 ![Testing overview](https://user-images.githubusercontent.com/11089799/160076490-fee33b48-2efb-438d-9a88-611d9271cbc9.png)
 
@@ -365,3 +372,6 @@ https://gist.github.com/RizkyRajitha/ca945c55ab09bcc2c7c150b2fed7db13
 https://levelup.gitconnected.com/automated-deployment-using-docker-github-actions-and-webhooks-54018fc12e32
 
 https://dev.to/mihinduranasinghe/using-docker-containers-in-jobs-github-actions-3eof
+
+### Testing
+When making changes, adding, or removing code, ensure that tests are are still passed, and that tests are updated according to the changes made where necessary
