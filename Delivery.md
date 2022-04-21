@@ -37,6 +37,10 @@ The current decision is to use AWS _ECS_ (Elastic Container Service) paired with
   *	Availability, ensure that the system is available to users.
 
  ### 3.1.2.	Architectural requirements
+  * A server with enough processing power to be able build the application files or containers
+  * Enough power to be able to accommodate several users
+  * Enough storage space to allow for scaling and large user base
+  * Be able to deliver SSL certification for security
 
  ### 3.1.3.	Architectural constraints
 
