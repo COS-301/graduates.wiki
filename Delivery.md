@@ -217,3 +217,14 @@ If this does not achieve what is needed, one will need to:
 * log in to the server
 * manually run the script to get the updated repository code
 * manually run the script to restart the services
+
+
+## Future Team
+
+### Hosting
+Ideally the project should be hosted on the CS server.
+At the beginning of your Mini Project you will need to contact the CS Tech team.
+The container created for the graduates portal is powered down, you will need to ask for it to be started again and access.
+As soon as you start, communicate with the CS team to open ports, they need to put a request in with the firewall team, this will take a long time before it goes through the necessary channels
+
+### Docker
