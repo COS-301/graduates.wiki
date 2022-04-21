@@ -114,9 +114,9 @@
 
 # **For Future Teams**
 >## Implement the edit functionality
->>* Most of the service layer for this is complete
->>* Most of the API layer it finished
->>* Service layer of Edit needs to be linked to API
+>>* Most of the service layer for this is complete, need to finalize and test
+>>* Most of the API layer it finished, need to finalize and test
+>>* Service layer of Edit needs to be linked to API, this has been started but need to finalize and test
 >>* Edit Page needs to be designed
 >>* Edit Page needs to be linked to API
 >## Add more student information
