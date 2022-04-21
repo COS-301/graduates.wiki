@@ -60,8 +60,35 @@ The feature must get the student's personal details such as names and contact de
 # Roles for Sprint 2
 ***
 ## James Butler - u20437863 - Project Manager
-My role for this sprint is organizing my team such that our mock feature is completed by the deadline. I am coordinating with the other PMs to integrate our feature and querying the other teams on behalf of my team. I am also assisting the BA with getting the documentation complete and finishing the plans for future teams to implement.
-## 
+* I have fulfilled much of the same role as in sprint 1 in addition to the following points.
+* I have given guidance about how the different components should integrate.
+* I have given reviews and critiques of the code put forward in my teams’ PRs and merged them once I was satisfied that all issues were addressed.
+## Ponalo Notwane - u16115092 - Business Analyst
+* Worked on outlining the acceptance criteria of the feature.
+* I’ve been working closely with other BAs on figuring out how each document should  be formatted under a specific  given criteria which requires a bit of research first.
+* I’ve also drawn use case diagrams which can be seen on the wiki under the documentation page titled Diagrams.
+* Worked on compiling the team wiki document along with my PM
+* Assessing whether the whole feature does meet the acceptance criteria or not.
+## Thangeni Faresa - u18312374 - Service Engineer
+* I Fulfilled the role of a service engineer and applying the information and knowledge acquired from the research.
+* I Worked on implementing the service layer for the UP integration feature.
+* I Worked with the API engineer and Data engineer to integrate our code and their functionalities.
+* I Participated in service engineers and API engineers discussion to resolve and offer potential solutions to common problems.
+## Gabriel Grobler - u20534541 - API Engineer
+* I Worked on implementing the API layer for our feature so that it is currently a framework that acts as an example for future years to expand on.
+* I worked alongside the service and data engineer to implement the current API structure.
+* I worked on creating the unit tests for the API layer.
+## Brett du Plessis - u19037717 - Developer Operations
+* I helped with reviewing pull requests.
+* I followed the various DevOps channels and chats and stayed informed about any pipeline breakages.
+## Wesley Pachai - u20578688 - Designer and UI Engineer
+* I Collaborated with designers to finalize themes.
+* I Worked on implementing the User Interface for the feature.
+* I Worked on implementing the routing for the feature.
+* I Stayed up to date on the developments in the UI Engineer role, including the inclusion of the mobiles friendliness considerations from @SeePeeYou.
+## Philippa Dufana - u19053313 - Data Engineer
+
+## Awelani Murovhi - u18335412 - Tester
 
 # Plans for future implementation
 ***
