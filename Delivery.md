@@ -295,12 +295,17 @@ docker run -p 80:80 -d --name=CLIENT_REL mini301graduates/graduates:releaseClien
 
 ```
 Docker automatically checks if the images are different, if they are the same it does not pull it again.
+
 `-p 80:80` binds the container port with the host port. `-p` runs the container in the background.
+
 Depending on the network configuration it might be necessary to expose the ports used for the respective containers to communicate with each other.
+
 https://docs.docker.com/network/ contains more information on how docker containers can communicate with one another.
 
 After the containers are running and necessary network configuration is done execute the necessary commands on the container to get the services running.
+
 `docker exec -ti <container name> bash`
+
 `docker exec <container name> yarn build`
 
 You will need to work with the architecture team to improve the Dockerfiles and make sure they work.
