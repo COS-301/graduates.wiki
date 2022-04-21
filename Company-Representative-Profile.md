@@ -89,6 +89,7 @@
 > > > * Assisted Project manager in gathering information for the wiki.
 > > > * Assisted Project manager in making changes and editing the wiki.
 > > > * Assisted Project manager in compiling the wiki.
+> > > * Compiled all team members' documentation for the demo and presentation.
 
 > ## 3. Mr Sean Nkosi [Designer] - u19107383:
 > > ### Task:
