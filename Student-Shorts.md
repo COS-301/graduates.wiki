@@ -59,9 +59,8 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 * Planned activities:
   * Explain process of and direct developer in unit testing implementation
   * Create test documentation
-    * Design RTM (Requirements Traceability Matrix) for feature
     * Test Cases
-    * Test Execution Reports
+    * Test Execution Report
   * Ensure the feature testing protocols are aligned with project
   * Ensure feature testing complies with project testing to streamline testing with CI/CD once CI/CD is implemented
   * Ensure tests cover edge cases
