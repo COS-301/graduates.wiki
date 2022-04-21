@@ -209,7 +209,8 @@ fi
 This script fetches the latest code from the repository.
 After it's execution another script is executed to restart the services.
 
-For manual deployment the easiest would be to rerun the deploy action from github.
+### Manual deployment 
+The easiest would be to rerun the deploy action from github.
 If this does not achieve what is needed, one will need to:
 * log in to the server
 * manually run the script to get the updated repository code
