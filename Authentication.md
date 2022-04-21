@@ -46,11 +46,11 @@ As documented in the following research section, the team has undergone meticulo
 [Repository Data-access](https://docs.google.com/document/d/1dve-zOGic_iEy3HsTD4i4-LUm56pf1FGmGKJCTIx_qY/edit?usp=sharing): This document is the contract created by Leonardo about the functions created in the authentication features repository.
 
 ## Contracts
-
+Many other teams are using the Authentication features resources and API however the Authentication is not using any other teams data for our feature, as such all our work is independent of others.
 
 ## Functional Requirements
 ### FR1: Registration
-This entails that the portal has an Email verification to make sure that the email is a student email when registering and not a random person trying to access the portal. The emails must also be checked to see if they are valid email addresses in use and not ‘dummy’ emails. The passwords of users need to meet a certain criteria for the users safety such as the passwords being a minimum 8 characters in length and containing at least 1 special character. The password also needs to be hashed and salted so the user's login details are encrypted and can not easily be stolen.
+The emails must also be checked to see if they are valid email addresses in use and not ‘dummy’ emails. The passwords of users need to meet a certain criteria for the users safety such as the passwords being a minimum 8 characters in length and containing at least 1 special character. The password also needs to be hashed and salted so the user's login details are encrypted and can not easily be stolen.
 
 Input: Enter Email, Name, Surname, and create a password.
 
@@ -59,7 +59,7 @@ Process: Check the Email to be a student/company email and password follows stan
 Output: The user will be logged in.
 
 ### FR2: Login
-The login feature requires Email validation to ensure it is on the system for an existing user and that the email address is correct for a user. Login is done through OAuth to ensure it is a student Gmail account. Passwords must also be checked to be correct and correspond if the email address is valid. A forgotten password system could potentially be in place in the case that the user forgets their password allowing them to recover it to login.
+The login feature requires Email validation to ensure it is on the system for an existing user and that the email address is correct for a user. Login is done through OAuth to ensure it is a student Gmail account. Passwords must also be checked to be correct and correspond if the email address is valid. A forgotten password system could potentially be in place in the case that the user forgets their password allowing them to recover it to login. The login is set to be the front page of the graduate portal and as such must meet a decent quality and work without fault.
 
 Input: Enter Email and Password
 
@@ -68,7 +68,7 @@ Process: Checks Email to ensure the user is registered and checks password to de
 Output: The user will be logged in to the portal.
 
 ### FR3: Session Identification/Tokens/AuthGuards
-Session identification can be put in place to ensure that users are not taken advantage of such as a hacker using their session ID to use the portal for malicious purposes. We could potentially implement refresh tokens to stop this as the hacker would only have a certain amount of time before the token expires and a new one needs to be issued. Provide an API to identify the session, that will allow for admins to check the session. When a user is logging in they will receive a JWT (JSON Web token) to authenticate them during their user session.
+Session identification can be put in place to ensure that users are not taken advantage of such as a hacker using their session ID to use the portal for malicious purposes. We could potentially implement refresh tokens to stop this as the hacker would only have a certain amount of time before the token expires and a new one needs to be issued. Provide an API to identify the session, that will allow for admins to check the session. When a user is logging in they will receive a JWT (JSON Web token) to authenticate them during their user session. The JWT contains data on the users session which will be sent to them for the duration of the session.
 
 Input: (There is no input the user would log in)
 
@@ -108,7 +108,7 @@ NFR1: View password button
 NFR2: Login feedback
 
 ## Quality Requirements
-The Authentication features should reach a certain standard of reliability and availability when it comes to use. The features should be accessible at all times or at least while the graduate portal is active and the features should not fail in almost no circumstances. The registration, login and Session Identification should be secure and ensure that it will function as intended with no issues as this is the forefront of the portal which demands no errors to guarantee a good user experience. There should be as many guards as necessary to prevent human error as well as malicious tampering of these features.
+The Authentication features should reach a certain standard of reliability and availability when it comes to use. The features should be accessible at all times or at least while the graduate portal is active and the features should not fail in almost no circumstances. The registration, login and Session Identification should be secure and ensure that it will function as intended with no issues as this is the forefront of the portal which demands no errors to guarantee a good user experience. There should be as many guards as necessary to prevent human error as well as malicious tampering of these features. Through the use of Google OAuth we can help with achieving some these guards as only users who are registered students can login which will allow for better control over the system and keeping its users safe from hackers and data thieves.
 
 
 
