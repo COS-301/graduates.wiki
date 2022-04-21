@@ -93,4 +93,34 @@ Final Mobile Mockups:
 
 ![Doc1-1](https://user-images.githubusercontent.com/85834971/164073522-e47d84a4-1932-4d94-893e-f0d0232e5412.png)
 
+## Database
+
+The schema relating to our feature is designed as follows:
+#### 1. User
+<img src="https://drive.google.com/uc?export=view&id=1kR4ckRmt-fH7pYU6wW2Lp7_VOZ_bkAkK">
+
+#### 1. UserProfile and UserTag
+<img src="https://drive.google.com/uc?export=view&id=14bZMOkKUedAYZRpo5hloPHiS3TElZQee">
+
+The feature required the "created" attribute in the User table and a UserTag table to be created. <br/>
+The created attribute in the User table records the date that the User (Company or Student) registered on the graduate portal. This information is used to display the Companies on the Company Explore page in an order relating to the date that the Company Registered. In other words, most recently registered companies appear at the top of the page. <br/>
+The UserTag table was created to record the type(Web Development company, Technical Support company, Networking Company, IT Security company, Cloud Services, and Other) of Company registered. The tag is used to provide the users with the opportunity to filter their search based on company tags. <br/><br/>
+Four Functions are used to obtain data from the database: <br/><br/>
+// Function used when searching with id of a company 
+async getCompanyById(IdOfCompany: string){ <br/>
+         … <br/>
+}<br/><br/>
+// Function used when searching with the name of a company
+async getSearchResults(nameOfCompany: string){ <br/>
+ 	… <br/>
+}<br/><br/>
+// Function used to display a list of companies on the default page (Most recent companies first)
+async getDefaultCompany(){<br/>
+… <br/>
+}<br/><br/>
+// Function used to display companies based on their tags
+async getTaggedCompany(inputTag: string) {<br/>
+ 	…<br/>
+}<br/>
+The above functions return an array of Companies, with their relevant information (Profile picture, name, bio), that meet the requirements. <br/>
 
