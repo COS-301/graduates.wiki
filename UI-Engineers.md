@@ -6,4 +6,5 @@ The student-explore page consists of a few components, each performing some sort
 * Filter
 * Search Bar
 * Student Cards
+* Mobile Student Cards
 * Footer (Provided by the UI Kit)
