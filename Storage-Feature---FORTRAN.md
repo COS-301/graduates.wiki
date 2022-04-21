@@ -142,17 +142,17 @@ My responsibilities as the person in charge of the developer operations for the 
 
 The storage feature provides a backbone for the entire Mini-Project as a core functional requirement is data upload/retrieval by the respective users. With this fact in mind, we have set significant acceptance criteria before the release of this feature:
 
-* File upload must have a near perfect success rate, when users use our feature there must be minimal errors when interacting with the database.  Any errors while uploading must be caught and the user must be notified.
+* File upload must have a near perfect success rate, when users use our feature there must be minimal errors when interacting with the database.  Any errors while uploading must be caught and the user must be notified. [Signed by Christian Devraj - Business Analyst of Team FORTRAN]
 * File download must be quite reliable as well. When a user attempts to download the file it must be:
  
-    * The correct file selected by the user.
-    * The same file format that  was uploaded.
-    * Not corruptible in any way.
+    * The correct file selected by the user.  [Signed by Christian Devraj - Business Analyst of Team FORTRAN]
+    * The same file format that  was uploaded.  [Signed by Christian Devraj - Business Analyst of Team FORTRAN]
+    * Not corruptible in any way.  [Signed by Christian Devraj - Business Analyst of Team FORTRAN]
  
           
 
-*  The UI must be aesthetically pleasing and completely functional, a UI with even a few faults will make the user-experience inadequate. This in turn will damage our entire system's reputation among other repercussions.
-* Feature should be able to integrate the other features and the mini-project as a whole.
+*  The UI must be aesthetically pleasing and completely functional, a UI with even a few faults will make the user-experience inadequate. This in turn will damage our entire system's reputation among other repercussions.  [Signed by Christian Devraj - Business Analyst of Team FORTRAN]
+* Feature should be able to integrate the other features and the mini-project as a whole.  [Signed by Christian Devraj - Business Analyst of Team FORTRAN]
 
 
 
