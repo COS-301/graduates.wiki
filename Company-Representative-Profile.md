@@ -234,15 +234,16 @@ Ada team and the project owners in order to identify and fix errors to improve t
 # **Features that have integrated with the company representative profile:**
 > 1. Storage: We used the Storage team's API(which sent our query/mutation to their FirebaseRepository and StorageRepository) to upload and retrieve the profile photo of the company representative which was then displayed on the page.
 > 2. Student-Explore: We linked the company representative page/UI with the student-explore team's UI. When the Find Graduates button is pressed from out menu, it took us the student explore page which displayed the graduates that are registered in the system.
+> 3. The company representative feature is hosted on the 301graduates.live server where its API is monitored(Active / Not Active) by the hosting team. 
 
 # **Work/Issues for Future Developers**
 > UI:
 > > Fix all edit page form validators
 > > Update form to be able to make one to many edits instead of the whole form.
 > > Edit Form needs to show the representative where their invalid inputs are.
-> > The website and experience part of the representative page cannot be updated. Needs to be implemented. 
+> > The website and about me parts of the representative page cannot be updated. Needs to be implemented. 
 > > Make a loader/spinner so that when the representative's data is being loaded or updated, it is shown.
-> Design and implement a page (User_Scouted) where the representative can see the list of students/graduates he/she has scouted. Page should look similar to the student explore page.
+> Design and implement a page (UserScouted) where the representative can see the list of students/graduates he/she has scouted. Page should look similar to the student explore page.
 
 > API Layer:
 > > Implement the create profile mutation that the UI can use when a user can signs up. At the moment, a mutation getDefaultRepresentative is used to create a company representative.
@@ -252,7 +253,19 @@ Ada team and the project owners in order to identify and fix errors to improve t
 > > The CreateUser function is incomplete and needs proper implementation.
 > > There were some tests I couldn’t complete and implement because we ran out of time in sprint 2. These are tests with regard to createUser, updateUser and deleteUser functions.
 > > Testing edge cases: The functions are vulnerable to any user input that is an anomaly. To prevent any catastrophic failures, I recommend testing them carefully for edge cases.
+> > Create the commands and queries that will be used to add a student to the user scouted table and retrieve all scouted students.
 
+> Repository:
+> > Add functions that return all scouted students from the database, add a student to the UserScouted table.
+> > Add functions that updates the representative's website, experience and password.
+> > Make a new entity in the database that will make it easy to store the representative's about me and website.
+
+> Tester:
+> > Extend the given e2e and unit tests. The tests that currently exist are minimal.
+> > NB: Due to time constraints and major hurdles encountered during the development of the feature, user acceptance tests were not done externally. They were done internally (alpha beta testing).  
+
+> Integration with other features:
+> > The company representative profile needs to integrate with the authorization, authentication, notification and company profile features.
  
 # **Acceptance Criteria**
 > Note: All acceptance criteria listed should be enforced at the end of the second sprint.
