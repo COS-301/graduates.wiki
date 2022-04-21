@@ -8,13 +8,16 @@ This feature will be responsible for the sharing of information between the grad
 2. This feature shall get a student's academic record automatically.
 3. This feature shall get a student's degree automatically.
 ### Non-Functional Requirements
+
 **Quality Requirements**
 Student privacy must always be maintained
 The retrievals should be quick so as to not create a speed bottleneck for the whole project.
+
 **Architectural Requirements**
 * Scalability - The feature should be able to handle large numbers of retrievals.
 * Availability - The feature should be able to make retrievals whenever necessary.
 * Maintainability - The feature needs to be designed in a way that allows it to continue to perform its duty in spite of changes to the APIs on either the server or university’s sides.
+
 **Architectural Constraints**
 * The University does not have an API currently that we can use to retrieve the required data, so we will need to use mock data for our current implementation.
 * The feature will need to store the pdf files it retrieves with firebase, according to the storage team.
