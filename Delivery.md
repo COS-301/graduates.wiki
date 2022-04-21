@@ -85,6 +85,7 @@ Sprint 1
 *	Setting up the AWS hosting platform and test it.
 *	Communicating with Architecture team to understand the docker containers they are building.
 *	Currently in communication with the Architecture team to provide the containers to host and see if it works out well.
+
 Sprint 2
 *      Did research into various hosting providers and their capabilities
 *      Implmemnted various servers to test run them and their capabilities including Azure, AWS, CS servers, Digital ocean and various other providers
