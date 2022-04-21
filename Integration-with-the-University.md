@@ -92,6 +92,8 @@ The feature must get the student's personal details such as names and contact de
 * I created the get and set functions that our feature requires. 
 * I had meetings and collaborated with the API and Service engineers.
 ## Awelani Murovhi - u18335412 - Tester
+* I have worked on compiling the testing logs for my team’s PRs as per the specifications on the testing wiki.
+* I advised the rest of the team on implementing unit tests.
 
 # Plans for future implementation
 ***
