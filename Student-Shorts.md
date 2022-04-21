@@ -130,6 +130,15 @@ Throughout the sprint we were involved three main teams that associated with our
 >   * Created an api/shorts/repository/data-access library which contains a repository which is used to communicate with the database.
 > * Committed all changes, made pull requests, which were successfully merged.
 
+**Sprint 2**
+> * Took on the roles of API Engineer, Service Engineer, and Data Engineer
+> * For our feature, I filled three roles: API Engineer, Service Engineer, and Data Engineer. 
+> * As the data engineer I worked alongside fellow data engineer, Alex. We wrote the code for the repository layer which consisted of querying the database using Prisma client.
+> * As the Service Engineer I wrote commands, queries and their handlers. These actions are dispatched by the service class.
+> * As the API Engineer I wrote the code for the GraphQL Resolvers. I wrote resolvers for the Shorts. Short Reports, and Short Tags. 
+> * Together, these three layers form the API and backend for our feature. Unit tests for each layer were also implemented by me.
+> * To aid our frontend engineers and future groups, I wrote documentation for our API. Each route for our API is documented with descriptions and sample GraphQL queries. As well as descriptions of each parameter, and what each query returns.
+
 ### Mr Alex Küsel u19236183 - Data Engineer
 > **Sprint 1**
 > * Agreed with the standards for the database as discussed in the meeting with all the data engineers on 8 March
