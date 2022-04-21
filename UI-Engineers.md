@@ -21,3 +21,11 @@ The student-explore page consists of a few components, each performing some sort
 #### Search Bar Component
 * This component provides the functionality of retrieving a "Best-Match" list of students from the database using an API call
 * Student cards would be dynamically reloaded when the search bar function executes
+### Testing
+Each component that we created for this page underwent a battery of tests to ensure that they performed the way we expected them to perform. These tests can be found in any of the component.spec.ts files under the libs/client/student-explore directory.
+
+These tests include:
+* Loading of valid/invalid students for mobile student cards
+* Loading of valid/invalid students for desktop student cards
+* Loading of the Filter Options for the filter component
+* Ensuring that the correct search results are returned from a search query
