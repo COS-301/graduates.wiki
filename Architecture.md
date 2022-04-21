@@ -617,7 +617,7 @@ Just a quick note on how to bundle everything, it would be a good idea to place 
 The format of the service module file can be seen in the [Putting it all together](#putting-it-all-together). This module file should then be imported into a feature bundle alongside the controller and data-access files and should be added to the imports array in the module object.
 
 ## Data Architecture
-![image](https://user-images.githubusercontent.com/93247114/164486739-d7d93327-68ce-4deb-ac69-4b1f364a0520.png)
+![image](https://user-images.githubusercontent.com/93247114/164487013-22583163-adaf-48f5-ab78-8c8c1ec5f32d.png)
 
 The database for the Graduates Portal will serve as a resource where one can file and record the creation of data pertaining to the various users of the system. It will allow the entry, update, editing and reporting of all the data regarding the portal. 
 
