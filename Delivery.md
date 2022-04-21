@@ -330,11 +330,14 @@ After the containers are running and necessary network configuration is in place
 You will need to work with the architecture team to improve the Dockerfiles and make sure they work.
 
 ### Testing Docker Containers
+Collaborating with the CI/CD team.
+Late in the development the question was brought up on how to test containers during github worlflows, they said an environment is needed and redirected the query to us. https://github.com/COS-301/graduates/discussions/3#discussioncomment-2574303
 
-Additional workflow(s) can be created to spin up the containers and test them during the development phase as part of CI/CD.
-The images can be uploaded to docker hub and a test environment setup on the server for the students to access.
-Docker Hub also makes these built images accessible to all members, they can pull them to their local environment.
-Once the image is built you can specify to use it and run tests on it
+Additional workflow(s) can be created to build images and spin up the containers and test them using github actions as part of CI/CD. 
+As part of the workflow images can be uploaded to docker hub and a test environment setup on the server for the students to access. (On push to develop build images with separate tags, test them, push them to docker hub and host this testing environment so students can already see how their changes effects the project)
+
+Once the image is built in the workflow you can specify to use the image and run tests on it:
+
 ```
 name: workflow-name
 on: push
@@ -345,6 +348,8 @@ jobs:
     container:
       image: dockerhub-username:docker-built-image-tag
 ```
+Docker Hub also makes the built images accessible to all members, they can pull them to their local environment.
+
 More resources about testing containers:
 
 https://gist.github.com/RizkyRajitha/ca945c55ab09bcc2c7c150b2fed7db13
