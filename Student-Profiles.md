@@ -3,8 +3,8 @@
 
 # **Introduction**
   Students should create and logs into their profile. After successful completion of this the student will be directed to the Student Profile Page.
-  The Student Profiles is to give the Student an interface to display and edit their information and achievements associated with them, accessible by 
-  other users and recruiters after requesting for access. It contains information that is used to identify the Student, such as their name, profile 
+  The Student Profiles is to give the Student an interface to display their information and achievements associated with them, accessible by 
+  other users and recruiters. It contains information that is used to identify the Student, such as their name, profile 
   photo, contact details and academic record.
 
 # **Functional Requirements And Use Case Diagram**
@@ -111,6 +111,20 @@
 > > > * Implemented mobile responsiveness for the frontend
 > > > * Created API calls to populate the frontend with API data
 > > > * Final Implementation of Student Profile: ![3f3a1456-10b5-4f17-844b-e3fde74e8559](https://user-images.githubusercontent.com/92760271/164318328-f8b3b53b-f196-4773-99a5-a518dd6377e5.jpg)
+
+# **For Future Teams**
+>## Implement the edit functionality
+>>* Most of the service layer for this is complete
+>>* Most of the API layer it finished
+>>* Service layer of Edit needs to be linked to API
+>>* Edit Page needs to be designed
+>>* Edit Page needs to be linked to API
+>## Add more student information
+>>* Its possible that next year more information will be needed, that information will then need to be added
+>## UP integration
+>> * Link the student page with the UP servers allows for automatic pulling of data without the student needing to upload
+
+
 
  
 # **Acceptance Criteria**
