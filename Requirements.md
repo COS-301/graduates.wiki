@@ -190,8 +190,9 @@ This includes:
     * Acceptance criteria:
         * AC1: The company name and description must be present
         * AC2: The basic company contact details need to be present
-        * AC3: The company page needs to have editing functionality present
-        * AC4: The company page needs to be public to all students as soon as a company is confirmed as legitimate.
+        * AC3: The company page needs to have selected editing functionality present
+        * AC5: The company page needs to be public to all students as soon as a company is confirmed as legitimate.
+
 
 * Company Rep Profiles (Domain: Companies):
     * Project Manager: Isheanesu Joseph Dzingirai
