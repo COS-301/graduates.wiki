@@ -44,11 +44,11 @@ returns:
 7. course
 ### getAcademicRecord()
 returns: 
-1. filesAsString<br>
+1. fileAsString<br>
 Is a stub
 ### getDegree()
 returns: 
-1. filesAsString<br>
+1. fileAsString<br>
 Is a stub
 ## Database Structure
 This feature does automatically what other features allow the user to do manually, and so it is important that the data is stored in the same place. This means that this feature will use the storage and student details features' databases. This is to allow for the data retrieved automatically to still accessible to their features.
