@@ -14,9 +14,8 @@
 > > > * The system must allow the company representative to be able to add/remove add/remove basic profile information.
 > > > * The system must allow the company representative to be able to add/remove general information on the company representative.
 > > > * The system must allow the company representative to be able to add/remove and change their profile picture.
-> > 3. The system must allow the company representative to add a prospective student to the userScouted table
-> > 4. The system must allow the the profile to be graduate oriented, thus showing information related to the representative.
-> > 5. The system must allow  the representative to explore students.
+> > 3. The system must allow the the profile to be graduate oriented, thus showing information related to the representative.
+> > 4. The system must allow  the representative to explore students.
 > ## Use Case Diagram:
 > > ![Use Case Diagram](https://user-images.githubusercontent.com/93042354/159913904-da4a37fa-a285-4c7f-b5fd-a1bc8ac11a29.PNG)
 
