@@ -171,4 +171,3 @@ Throughout the sprint we were involved three main teams that associated with our
 >   * Setup GitHub project board, updated team sheet on the wiki
 >   * Future plans: code the angular UI/Front-End based off the final designs (designs need approval)
 > [Dylan Whiteford - u19214597 - Contribution.pdf](https://github.com/COS-301/graduates/files/8535430/Dylan.Whiteford.-.u19214597.-.Contribution.pdf)
-> duates/files/8535400/u20734621.-.Contributions.pdf)
