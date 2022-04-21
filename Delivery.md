@@ -130,9 +130,10 @@ my contribution statistics:
 
 *	Monitor Pull requests.
 *	Fix pipeline issues.
-*	Currently doing research as well on how to do automated deployments for AWS.
 *	Help members with the local setup.
-
+*	Research options for automated deployments for AWS, CS server, Digital Ocean.
+*	Create github workflow for deployment.
+*	Write script to get latest containers/code on server.
 
 ### Jonathan Enslin (Tester) - u19103345
 
