@@ -186,11 +186,18 @@ Sprint 2:
 
  ### Sinothando Mabhena (UI Engineer)  - u18007547
 
+Sprint 1:
 *	Conducted research on how to do the UI using angular.
 *	Conducted research and learned tailwind to use on the project.
 *	Conducted and tried NGRX.
 *	Designed the status page components and define how they will work.
 *	Conducting research on hosting platforms to host the frond-end, at the moment Heroku and DigitalOcean seems to be good options.
+
+Sprint 2:
+*       Implemented the Status page in Angular
+*       Made use of Apollo to integrate the API
+*       Made the status page mobile responsive
+
 
 ![Status page](https://user-images.githubusercontent.com/11089799/160076726-33e41fc2-ad93-4ba0-a0d6-890b4b0288a5.png)
 
