@@ -14,6 +14,7 @@
 
 ### 1.4 User Profile
 <img src="https://drive.google.com/uc?export=view&id=1nmx89kYXH0SoOc1KmF-3LWXTTZ57eSF0">
+User tag table
 
 ## 2. Short
 <img src="https://drive.google.com/uc?export=view&id=17YqQDEApJkMabyeko0iOUtxGZHj3DFXR">
