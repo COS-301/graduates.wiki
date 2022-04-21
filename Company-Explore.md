@@ -106,19 +106,19 @@ The feature required the "created" attribute in the User table and a UserTag tab
 The created attribute in the User table records the date that the User (Company or Student) registered on the graduate portal. This information is used to display the Companies on the Company Explore page in an order relating to the date that the Company Registered. In other words, most recently registered companies appear at the top of the page. <br/>
 The UserTag table was created to record the type(Web Development company, Technical Support company, Networking Company, IT Security company, Cloud Services, and Other) of Company registered. The tag is used to provide the users with the opportunity to filter their search based on company tags. <br/><br/>
 Four Functions are used to obtain data from the database: <br/><br/>
-// Function used when searching with id of a company 
+// Function used when searching with id of a company<br/>
 async getCompanyById(IdOfCompany: string){ <br/>
          … <br/>
 }<br/><br/>
-// Function used when searching with the name of a company
+// Function used when searching with the name of a company<br/>
 async getSearchResults(nameOfCompany: string){ <br/>
  	… <br/>
 }<br/><br/>
-// Function used to display a list of companies on the default page (Most recent companies first)
+// Function used to display a list of companies on the default page (Most recent companies first)<br/>
 async getDefaultCompany(){<br/>
 … <br/>
 }<br/><br/>
-// Function used to display companies based on their tags
+// Function used to display companies based on their tags<br/>
 async getTaggedCompany(inputTag: string) {<br/>
  	…<br/>
 }<br/>
