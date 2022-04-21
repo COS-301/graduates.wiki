@@ -41,7 +41,7 @@ As documented in the following research section, the team has undergone meticulo
 
 [Proposed Testing plan (replaced by formal above)](https://github.com/orgs/COS-301/teams/delphi/discussions/9): The rough draft of the testing plan created by Johan.
 
-[Software Requirements Specification](https://docs.google.com/document/d/1inate2vT3PC9jR04g1TgZCwIIE5_DSLEsuDbFX5PsHk/view): The documentation is the rough draft of the software Requirements specification created by Damian.
+[Software Requirements Specification](https://docs.google.com/document/d/1inate2vT3PC9jR04g1TgZCwIIE5_DSLEsuDbFX5PsHk/view): The documentation is the software Requirements specification created by Damian.
 
 [Repository Data-access](https://docs.google.com/document/d/1dve-zOGic_iEy3HsTD4i4-LUm56pf1FGmGKJCTIx_qY/edit?usp=sharing): This document is the contract created by Leonardo about the functions created in the authentication features repository.
 
