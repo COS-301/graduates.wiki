@@ -36,6 +36,8 @@ My role for this sprint is organizing my team such that our mock feature is comp
 # Plans for future implementation
 ***
 ## Getting the Student Details
+In future, when access to the UP API becomes available then the student details can be fetched directly from the UP API instead of fetching only mock data from the database. 
+
 If a UP API becomes available in the future, then it may be possible to get this data from there. This data is sensitive so it may be a challenge to get permission to use the API. Some data can also be collected by parsing through their academic record, however, this would require a pdf with rich text and not an image.
 ## Verifying if Student is an IT Student
 This can be done via parsing the student's academic record. This component may fall under the responsibility of the Authentication team though.
