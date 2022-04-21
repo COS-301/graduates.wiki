@@ -144,7 +144,7 @@ My responsibilities as the person in charge of the developer operations for the 
 
 ## 8. Acceptance Criteria
 
-The storage feature provides a backbone for the entire Mini-Project as a core functional requirement is data upload/retrieval by the respective users. With this fact in mind, we have set significant acceptance criteria before the release of this feature:
+The storage feature provides a backbone for the entire Mini-Project as a core functional requirement is data upload/retrieval by the respective users. With this fact in mind, we have set mandatory acceptance criteria before the release of this feature:
 
 * File upload must have a near perfect success rate, when users use our feature there must be minimal errors when interacting with the database.  Any errors while uploading must be caught and the user must be notified. [Signed by Christian Devraj - Business Analyst of Team FORTRAN]
 * File download must be quite reliable as well. When a user attempts to download the file it must be:
