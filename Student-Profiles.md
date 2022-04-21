@@ -60,9 +60,9 @@
 > ## 3. Xander Coetzer [API Engineer]:
 > > ### Tasks:
 > > > * Responsible for creating the API for the Student Profiles feature.
-> > > > * This entailed creating an endpoint to retrieve the student profile and another endpoint to edit the data of a particular student.
-> > > > * Edit Endpoint Example: ![Edit Endpoint Example](https://user-images.githubusercontent.com/92760271/164223800-6b38e2fc-7fbc-48a0-a31d-a0ba7408928a.jpg)
-> > > * [Student Profiles API Documentation.pdf](https://github.com/COS-301/graduates/files/8525245/Student.Profiles.API.Documentation.pdf)
+> > > > * This entailed creating an endpoint to retrieve the student profile, edit the data of a particular student and delete a student profile.
+> > > > * See the pdf below for example queries and a brief overview of the student profiles api:
+> > > > > * [Student Profiles API Documentation.pdf](https://github.com/COS-301/graduates/files/8525245/Student.Profiles.API.Documentation.pdf)
 
 
 > ## 4. David Roodt [Data Engineer]:
