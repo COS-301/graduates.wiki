@@ -26,6 +26,8 @@ The current decision is to use AWS _ECS_ (Elastic Container Service) paired with
 
  * R4: Automated deployments.
 
+ * R5: Should have a status page that shows the status of the APIs.
+
 
 ## 3.The  non-functional requirements:
  ### 3.1.1.	Quality requirements
