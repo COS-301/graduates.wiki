@@ -9,12 +9,13 @@
 
 # **Functional Requirements and Use Case Diagram**
 > ## Functional Requirements:
-> > 1. The system must allow the company representative to have the ability to delete a profile.
-> > 2. The system must allow the company representative to have the ability to edit the profile.
-> > > * The system must allow the company representative to be able to add/remove add/remove basic profile information.
-> > > * The system must allow the company representative to be able to add/update their profile picture.
-> > 3. The system must allow the the profile to be graduate oriented, thus showing information related to the representative.
-> > 4. The system must allow  the representative to explore students.
+> > 1. The company representative feature must allow the company representative to have the ability to delete a profile.
+> > 2. The company representative feature must allow the company representative to have the ability to edit the profile.
+> > > * The company representative feature must allow the company representative to be able to add/remove add/remove basic profile information.
+> > > * The company representative feature must allow the company representative to be able to add/update their profile picture.
+> > 3. The company representative feature must allow the the profile to be graduate oriented, thus showing information related to the representative.
+> > 4. The company representative feature must allow  the representative to explore students.
+> > 5. The company representative feature must be mobile compatible and responsive.
 > ## Use Case Diagram:
 > > ![Use Case Diagram](https://user-images.githubusercontent.com/93042354/164556277-ac5c2865-4468-45a1-b2f3-2e9b46c89662.jpeg)
 
