@@ -34,13 +34,14 @@ The retrievals should be quick so as to not create a speed bottleneck for the wh
 ## API Documentation
 ### getStudentDetailsUP(a)
 a : String that is the student number of the individual
-returns: 1. studentNumber
-         2. userID
-         3. email
-         4. contactNumber
-         5. name
-         6. surname
-         7. course
+returns: 
+1. studentNumber
+2. userID
+3. email
+4. contactNumber
+5. name
+6. surname
+7. course
 ### getAcademicRecord()
 returns: 1. filesAsString
 Is a stub
