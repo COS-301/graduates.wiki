@@ -496,7 +496,15 @@ Document delivery process and manage the environments (development, QA and stagi
         * NFR2: (Safety Requirements) The Continuous integration/Continuous delivery system shall prevent any faulty code form being merged into the 
           develop branch
         * NFR3: (Availability) The Continuous integration/Continuous delivery system shall be available 99 percent of the time to handle pull requests
-
+    * Acceptance Criteria:
+        * The building of the system should be automated for each pull request opened.
+        * Unit testing and e2e testing should be automated.
+        * Linting of code should be automated.
+        * The correct standard for meta tags should be tested.
+        * The automation scripts should also contain manual triggers for manual testing of code.
+        * Automation scripts should run in parallel.
+        * Test the entire code base after each push commit to main branches in the repository.
+   
 * Blog
     * Project Manager: Estian Nel
     * Featured Group: The Radions
