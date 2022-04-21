@@ -67,12 +67,17 @@ Our group’s feature is “Social Features such as Student Stories”. Thus, we
 * Supported teammates throughout the timeline of the project.
 
 ### Ms Klara Meyer u20428082 - BA
-* Researched the functionalities of successful existing implementations of “stories”.
-* Formulated the functional requirement, non-functional requirements, as well as the acceptance criteria of our feature.
-* Made a detailed document explaining how our feature should respond in all use cases.
-* Created the use case diagrams of our feature.
-* Discussed how the Wiki requirements should be done with the other the BA’s. (03/14/2022)
+> **Sprint 1**
+> * Researched the functionalities of successful existing implementations of “stories”.
+> * Formulated the functional requirement, non-functional requirements, as well as the acceptance criteria of our feature.
+> * Made a detailed document explaining how our feature should respond in all use cases.
+> * Created the use case diagrams of our feature.
+> * Discussed how the Wiki requirements should be done with the other the BA’s. (03/14/2022)
 
+> **Sprint 2**
+> * Created a detailed SRS document for our feature.
+> * Updated our feature's wiki such that it contains the most up to date and complete information regarding our feature.
+> * Compared our final product's test cases to my acceptance criteria in order to determine if our feature can be considered functional and signed off on the feature by creating a sign-off document.
 
 ### Mr Kearon Foba u13312694 - Testing
 > **Sprint 1**
