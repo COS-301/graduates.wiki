@@ -29,3 +29,14 @@ These tests include:
 * Loading of valid/invalid students for desktop student cards
 * Loading of the Filter Options for the filter component
 * Ensuring that the correct search results are returned from a search query
+### Routing
+The routing to the student-explore page was set up in such a way that if anyone navigated to /student-explore, the student-explore page would be shown. This can easily be changed by changing the 'path' key in the app-routing.module.ts file in the client/src/app directory. 
+
+If routing has to be done to any sub-pages of the student-explore page, then the sub-page will have to be added to the student-explore-routing.module.ts file in the libs/client/student-explore/.../student-explore-page directory. A new path should be added to the Routes array in this file as well as the component that the path will direct the user to.
+### General Bug Fixes for First Iteration
+* Clicking on the view student button in a student card will take the user to the student-profile page
+* The search bar now allows users to press enter to perform a search query
+* Users can now search for students by tag names
+* The filter icon is now aligned with the search bar
+### What can be done for future iterations
+* A display of system status should be implemented. This can take the form of a progress wheel while the API is fetching data from the database in between filter function calls or search bar function calls 
