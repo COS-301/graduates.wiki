@@ -161,12 +161,14 @@ Throughout the sprint we were involved three main teams that associated with our
 >   * Coded a basic fuzzy search with Dylan
 
 >**Screenshots of work**
->   *[u20734621 - Matthew Gotte - Contributions.pdf](https://github.com/COS-301/graduates/files/8535400/u20734621.-.Contributions.pdf)
+>   *[u20734621 - Matthew Gotte - Contributions.pdf](https://github.com/COS-301/gra
 
 ### Mr Dylan Whiteford u19214597 - Designer, DevOp
-* Kept Up to date with information going through the DevOps discussion board
-* Assisted With First Few Pull Requests (may have broken the pipeline)
-* Made Designs based off BA’s project spec, using the UI agreed upon by the designers (collaboration with Matthew Gotte)
-* Extra:
-  * Setup GitHub project board, updated team sheet on the wiki
-  * Future plans: code the angular UI/Front-End based off the final designs (designs need approval)
+> * Kept Up to date with information going through the DevOps discussion board
+> * Assisted With First Few Pull Requests (may have broken the pipeline)
+> * Made Designs based off BA’s project spec, using the UI agreed upon by the designers (collaboration with Matthew Gotte)
+> * Extra:
+>   * Setup GitHub project board, updated team sheet on the wiki
+>   * Future plans: code the angular UI/Front-End based off the final designs (designs need approval)
+> [Dylan Whiteford - u19214597 - Contribution.pdf](https://github.com/COS-301/graduates/files/8535430/Dylan.Whiteford.-.u19214597.-.Contribution.pdf)
+> duates/files/8535400/u20734621.-.Contributions.pdf)
