@@ -760,11 +760,15 @@ user (the table that holds the information of each registered user in the system
 -       company_id (Foreign Key, an id used to determine which company (if the user is part of a company) the user is a part of)
 -       date_created
 -       suspended (a flag to determine if the user's account has been suspended)
+-       validated
 
 user_profile (the table used to hold information for the user's accounts' profile)
 -       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's profile to use)
+-       studentNumber
 -       profile_picture
 -       bio (a short description of the user)
+-       employmentStatus
+-       openToOffers
 
 user_tag 
 -       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's tag to use)
@@ -783,17 +787,10 @@ user_email
 -       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's email to use)
 -       contact email (Primary Key)
 
-user_student_profile (the table that holds student’s information)
--	UserID (Foreign Key of ID in the ‘user’ table, used to differentiate each student)
--	profile_picture (Foreign Key, A headshot of the student)
--	first_name (Foreign Key)
--	last_name (Foreign Key)
--	dob ((Foreign Key) The date of birth of the student)
--	cellphone_number (Foreign Key)
--	bio ((Foreign Key) A short paragraph that the user can use to describe themselves and/or any accomplishments they may like to highlight)
--	notable_achievements (Foreign Key of the achievement in the ‘achievements’ table -expanded below- to show the achievements of the student)
--	story (Foreign Key of story_ID in the ‘story’ table -expanded below-, to link the student to any stories they may post)
-
+user_degree
+-       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user)
+-       degreeType
+-       degreeName
 
 user_permission (a table used to determine which permissions a user has)
 -       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's permissions to use)
@@ -819,6 +816,21 @@ role_permission (table for information about users roles)
 -       permission_category (Primary Key)
 -       permission_tenant (Primary Key)
 
+user_permissions (table for information about users roles)
+-       userid (Primary Key/Foreign Key, a unique id used to differentiate the user)
+-       permission_type (Primary Key)
+-       permission_category (Primary Key)
+-       permission_tenant (Primary Key)
+
+UserProfileFile (table for information about users roles)
+-       userid (Primary Key/Foreign Key, a unique id used to differentiate the user)
+-       fileId 
+-       filePath 
+-       fileCategory
+-       fileExtension
+
+
+
 student_profile (the table that holds the student’s information)
 -	u_num (Primary Key of the user’s number in the database)
 -	UserID (Foreign Key of ID in the ‘User’ table, used to differentiate each student)
@@ -831,39 +843,24 @@ student_profile (the table that holds the student’s information)
 -	notable_achievements (Foreign Key of the achievement in the ‘achievements’ table -expanded below- to show the achievements of the student)
 -	story (Foreign Key of story_ID in the ‘story’ table -expanded below-, to link the student to any stories they may post)
 
-achievements (the table that holds the information of each students’ achievements)
--	achievement_name (Primary Key, the title of the student’s achievement – e.g., Degrees achieved)
--	achiever_ID (Primary Key, the ID linking the student to the achievement)
--	description (a short description of the student’s achievement)
-
-story (the table that holds the information and metadata of the stories posted by users)
+short (the table that holds the information and metadata of the stories posted by users)
 -	story_ID (Primary Key, an ID used to differentiate each story)
 -	user_id (Foreign Key of User_ID in ‘student_profile’)
--	media (the story itself)
--       data
+-       description
+-       link
+-       thumbnail
 -       date_posted
 -       archived (a flag used to determine if the story has been archived)
 
-story_tag
+short_tag
 -       story_id (Primary Key, Foreign Key, used to differentiate each story and determine which user posted story to use)
 -       tag (Primary Key)
 
-story report (a table used to determine if a story has been reported)
+short report (a table used to determine if a story has been reported)
 -       story_id (Primary Key, Foreign Key, used to differentiate each story and determine which user posted story to use)
 -       user_id (Primary Key/Foreign Key, a unique id used to differentiate the user as well as determine which user's story to use)
 -       reason (the reason given for reporting the story)
 
-
-Company (the table that holds the information of the various companies)
--	company_id (Primary Key to differentiate the different companies)
--	company_name
--	company_bio (a short description of the company)
--	company_logo
--	company_website (a website for the company)
--	company_office_location (the location of the company’s head office)
--	company_contact_details
--	company_filter (allows students to filter the company into categories – e.g., industry)
--	company_signed_up (the date on which the company signed up for the portal)
 
 notifications (the table that holds the information about notifications for users)
 -	notification_id (Primary Key, used to differentiate each unique notification)
