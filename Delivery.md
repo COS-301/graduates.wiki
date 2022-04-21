@@ -229,8 +229,6 @@ rm nohup.out
 
 cd graduates
 
-
-
 yarn install
 
 docker-compose up &
