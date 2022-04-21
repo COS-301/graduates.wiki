@@ -191,6 +191,7 @@ This includes:
         * AC1: The company name and description must be present
         * AC2: The basic company contact details need to be present
         * AC3: The company page needs to have selected editing functionality present
+        * AC4: The company representative list must be present
         * AC5: The company page needs to be public to all students as soon as a company is confirmed as legitimate.
 
 
