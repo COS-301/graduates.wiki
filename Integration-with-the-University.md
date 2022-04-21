@@ -121,6 +121,71 @@ Date: 2022/04/17
 Tester: Awelani Murovhi
 Developer: Thangeni Faresa
 Description: 🚚 (service engineer)- fixed paths, called get methods
+
+PR Number:1005
+Commit Hash:ddaacd2
+Status:Passed
+Date:2022/04/18
+Tester:Awelani Murovhi
+Developer:Gabriel Grobler
+Description:🎨 (up-integration):major changes to api and and attached layers
+
+PR Number:1027
+Commit Hash:7394d1d
+Status:	Passed
+Date:2022/04/18
+Tester:Awelani Murovhi
+Developer:Wesley Pachai
+Description:✨(UI): Adding UI Components
+
+PR Number:1047
+Commit Hash:3d09e83
+Status:Passed
+Date:2022/04/18
+Tester:Awelani Murovhi
+Developer:Gabriel Grobler
+Description:✅ (up-integration): added unit tests for api resolver, fixed api error
+
+PR Number:1104
+Commit Hash:43c4a1e
+Status:Passed
+Date:2022/04/18
+Tester:Awelani Murovhi
+Developer:Wesley Pachai
+Description:✨(UI): Added HTML and SCSS
+
+PR Number:1127
+Commit Hash:n/a
+Status:	Failed
+Date:2022/04/18
+Tester:Awelani Murovhi
+Developer:Wesley Pachai
+Description:The PR was not up to date with the latest branch.
+
+PR Number:1143
+Commit Hash:n/a
+Status:Failed
+Date:2022/04/18
+Tester:Awelani Murovhi
+Developer:Wesley Pachai
+Description:Includes were missing from some of the files, causing a check to fail.
+
+PR Number:1149
+Commit Hash:f49ccaa
+Status:	Passed
+Date:2022/04/19
+Tester:Awelani Murovhi
+Developer:Wesley Pachai
+Description:✨(UI): Receives Student Number and Choices
+
+PR Number:1199
+Commit Hash:02f148c
+Status:Passed
+Date:2022/04/21
+Tester:Awelani Murovhi
+Developer:Wesley Pachai
+Description:(UI): Fixes to routing Module
+
 # Roles for Sprint 2
 ***
 ## James Butler - u20437863 - Project Manager
