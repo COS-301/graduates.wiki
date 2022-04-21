@@ -136,6 +136,16 @@ my contribution statistics:
 
 ![Status page](https://user-images.githubusercontent.com/11089799/160075941-814b8d90-348c-4ef7-ab75-69c2f7a643db.png)
 
+*       Designed the mobile view of the page for the PWA/mobile team:
+![Status_Page1(mobile)](https://user-images.githubusercontent.com/93927619/164511207-0ddf460b-8dc2-4232-b8b9-dae9dc24f3ed.png)
+
+![Status_Page2(mobile)](https://user-images.githubusercontent.com/93927619/164511215-21e09b34-f79b-4fae-832b-917394eb6a37.png)
+
+Sprint 2:
+*	Was tasked, along with other designers, to set up Angular storybooks for multiple components from the design(but since the storybook version 
+        didn't match with the angular version, it was immediately ruled out by the PO).
+*       Worked with the UI Engineer to transfer the Design into UI, then review the UI afterwards
+
 
 
 
