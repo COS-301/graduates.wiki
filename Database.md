@@ -15,8 +15,44 @@
 ### 1.4 User Profile
 <img src="https://drive.google.com/uc?export=view&id=1nmx89kYXH0SoOc1KmF-3LWXTTZ57eSF0">
 
-## 2. Story
+## 2. Short
 <img src="https://drive.google.com/uc?export=view&id=17YqQDEApJkMabyeko0iOUtxGZHj3DFXR">
+
+### 2.1 short Table
+#### 2.1.1 Description
+Stores the data of all student shorts
+
+#### 2.1.2 Description of Fields
+| Field Name  | Description | Datatype |
+| --- | --- | --- |
+| short_id | Primary key, used to uniquely identify the short. | CUID |
+| user_id | Foreign key from the user table, used to identify the student that posted the short | CUID |
+| description | Text that is used as to describe the short | String? |
+| link | Contains the path to the video uploaded on the server | String? |
+| thumbnail | Contains the path to the thumbnail uploaded on the server | String? |
+| date_posted | Stores the date and time of the short creation | DateTime |
+| archived | Indicates whether the short has been archived. Only non-archived shorts are displayed | Boolean |
+
+### 2.2 short_report Table
+#### 2.2.1 Description
+Stores the data of reported shorts
+
+#### 2.2.2 Description of Fields
+| Field Name  | Description | Datatype |
+| --- | --- | --- |
+| short_id | Foreign key, used to uniquely identify the short. Forms the Primary key with the user_id | CUID |
+| user_id | Foreign key from the user table, used to identify the student that reported the short. Forms the Primary key with the short_id | CUID |
+| reason | Contains the reason for the report | String? |
+
+### 2.3 short_tag Table
+#### 2.3.1 Description
+Stores the data for the tags linked to the short
+
+#### 2.3.2 Description of Fields
+| Field Name  | Description | Datatype |
+| --- | --- | --- |
+| short_id | Foreign key, used to uniquely identify the short. Forms the Primary key with the tag | CUID |
+| tag | Stores the tag linked to the short. Forms the Primary key with the short_id | String |
 
 ## 3. Notifications
 <img src="https://drive.google.com/uc?export=view&id=1ExyU_G7hvs_2j0qz7R9s3K-ODWvWRgcY">
