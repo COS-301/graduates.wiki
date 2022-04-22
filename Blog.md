@@ -2,6 +2,25 @@ Introduction
 ------------
 The feature we are developing for the graduate's website is a blog that will allow the University of Pretoria’s (UP) administration to publish information about the graduates, such as articles, information about the capstone project, demo day, marketing material etc. The goal of this feature is to provide a centralized source of information, about the university’s graduates, to encourage potential employers to employ UP graduates.
 
+### 2022 Team Members
+* Estian Nel (u20427736)
+<br> -Project Manager
+* Ryan Healy (u20662302)
+<br> -API Engineer
+<br> -Service/Backend Engineer
+* Yaasir Barmania (u20448474)
+<br> -Data Engineer
+* Regan Shen (u20460067)
+<br> -Developer Operations
+<br> -Tester
+* Juwairiah Carrim (u20435780)
+<br> -Business Analyst
+* Mumtaz Malik (u20486783)
+<br> -Designer
+* Dylan Spies (u20432748)
+<br> -UI Engineer
+* Moloko Magwai (u18350110)
+
 ### Functional Requirements
 * FR1: Only admin can post and edit blogs. Must be viewable to anyone.
 * FR2: There should be an option to upload either a visual (pictures and videos) or textual story (with formatting-font, size, colour, bold, italics 
