@@ -1,4 +1,6 @@
 # Documentation
+**NOTE: Assignment2 JavaScript Wiki Documentation is the following:**
+* [Final_Wiki (3).pdf](https://github.com/COS-301/graduates/files/8542933/Final_Wiki.3.pdf)
 
 ## 1. Introduction
 The purpose of the Mobile Feature is to ensure that the UP Computer Science Graduates portal fulfills the main requirements of a PWA (Progressive Web App), namely installability, offline functionality and mobile friendliness in terms of UI/UX. This is being done by the JavaScript Team who will be responsible for overseeing that all other features of the Graduates portal adhere to the PWA requirements, as well as assisting the various feature teams in implementing their features accordingly using the knowledge gained throughout our research into the matter.
