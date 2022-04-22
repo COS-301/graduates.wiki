@@ -237,9 +237,7 @@ Ada team and the project owners in order to identify and fix errors to improve t
 
 > > > Developer Operations: Reviewed and made sure that all my team's pull requests passed the CI workflow tests before being merged. Also notified other devOps when there was a pipeline break or CI test issues.
 
-[Isheanesu Joseph Dzingirai - u20536951.docx](https://github.com/COS-301/graduates/files/8535762/Isheanesu.Joseph.Dzingiraiu20536951.docx)
-
-
+> > > [Isheanesu Joseph Dzingirai - u20536951.docx](https://github.com/COS-301/graduates/files/8535762/Isheanesu.Joseph.Dzingiraiu20536951.docx)
 
 2. Miss Rachel Hamilton - 
 > > > [SRS_Ada.pdf](https://github.com/COS-301/graduates/files/8535683/SRS_Ada.pdf)
