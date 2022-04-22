@@ -49,6 +49,15 @@ Our team was assigned the “Admin Interface to Manage the Site” feature upon 
 * N-FR3: Scalability - The console must able to register/create large groups of user accounts (i.e., a new year of COS students)
 * N-FR4: Performance - Administrative and user accounts should be created/suspended within a reasonable timeframe. Administrative accounts must be able to immediately archive content on the website
 
+### Architectural Requirements:
+ 
+* N-FR5: Security – Administrators should be the only type of user account able to access the admin console.
+* N-FR6: Scalability – The system should be able to administrate all future features which are added to the graduates portal.
+ 
+### Architectural Constraints:
+ 
+The system must follow Command and Query Responsibility segregation (CQRS).
+
 
 ## COMPONENTS/SERVICES OF OUR FEATURE
 
@@ -97,16 +106,53 @@ https://drive.google.com/file/d/17m1r7tR8L10-MUSm4j28lT4N7Xy7fghH/view
 
 ### User Interface:
 
-User Interface implementation under planning by team UI Engineer: Mr Bevan Slabbert (20528036). (Awaiting finalisation of UI components).
+User Interface implemented by team UI Engineer: Mr Bevan Slabbert (20528036).
+
+https://github.com/COS-301/graduates/wiki/Admin-Console#ui-for-admin-console
+
+
+### Service Layer:
+
+Service Layer implemented by team Service Engineer: Mr Neo Seefane (u19114738).
+
+https://drive.google.com/file/d/17akcWRcCTtoeOGAQSevh45X7GZjzMbC8/view?usp=sharing
+
+
+### API:
+
+API implemented by team API Engineer: Mr Thebe Kgaphola (u18371435).
+Note: the API was not merged into the release branch as a successful PR was not attained.
+
+https://drive.google.com/file/d/1ZLxmepmA6-nlmA7U_1toJ0DGt_bJQe1Y/view?usp=sharing
+https://drive.google.com/file/d/1q3Oy3-3-5Y4bIzG5As-trHob1AuIu5Ha/view?usp=sharing
+
+
+Testing:
+
+Documentation specifying protocols for software testing compiled by team Tester:Mr Joshua Young (u20442018).
+
+https://drive.google.com/file/d/1wt8iuYThBqXj1iHK41x45tqQAAAasheo/view?usp=sharing
+
+
+Usability tests conducted by team Tester: Mr Joshua Young (u20442018)
+
+https://drive.google.com/file/d/1lIangY0c8nGs08LgI4zetjLilzLt5FXt/view?usp=sharing
+
+
+Sprint 1 Presentation:
+
+The Sprint 1 demo presentation was compiled and presented by team Project Manager: Miss Sarah King (u20481218).
+
+https://drive.google.com/file/d/1lIangY0c8nGs08LgI4zetjLilzLt5FXt/view?usp=sharing
 
 
 ### Wiki Document:
 
-This Wiki document presenting work completed during Sprint 1 produced by team Project Manager: Sarah King (u20481218).
+This Wiki document presenting work completed during Sprint 1 & 2 produced by team Project Manager: Sarah King (u20481218).
 
 
 
-#UI Docs
+# #UI Docs
 ## Components used:
 * Header (UI kit)
 * Footer (UI kit; not included in feature because of wrongful positioning)
