@@ -245,6 +245,8 @@ Ada team and the project owners in order to identify and fix errors to improve t
 > > > [Meeting minutes & Other Docs.docx](https://github.com/COS-301/graduates/files/8535689/Meeting.minutes.Other.Docs.docx)
 
 3. Mr Sean Nkosi [Designer] - u19107383:
+> > > [Sean Nkosi.docx](https://github.com/COS-301/graduates/files/8535844/SeanNkosiu19107383.docx)
+
 
 4. Mr Ryan Broemer [UI Engineer] – u20519517
 > > > [UI-Engineer.docx](https://github.com/COS-301/graduates/files/8535784/UI-Engineer.u20519517.Spring.2.Documentation.docx)
