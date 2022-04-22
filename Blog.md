@@ -322,7 +322,7 @@ Description:	     The implementation of the client-blog-create.component, client
 
 Features Left Out
 ---
-Uploading and managing media for each blog
-Deleting/Managing comments
-Usernames for comments and blogs
-Integration with authentication to check if user is admin
+Uploading and managing media for each blog <br>
+Deleting/Managing comments <br>
+Usernames for comments and blogs <br>
+Integration with authentication to check if user is admin <br>
