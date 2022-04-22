@@ -1,6 +1,4 @@
-# TEAM PHP
-
-## WIKI DOCUMENT
+# WIKI DOCUMENT
 
 Formulated by Project Manager: Miss Sarah King (u20481218)
 ______________________________________________________
@@ -40,6 +38,7 @@ Our team was assigned the “Admin Interface to Manage the Site” feature upon 
 
 
 ### Use Case Diagram:
+![](https://drive.google.com/file/d/1d3LFbRDDHSA95MpUYTV_6elefLuW1tDZ/view?usp=sharing)
 
 ## NON-FUNCTIONAL REQUIREMENTS
 
@@ -107,7 +106,7 @@ This Wiki document presenting work completed during Sprint 1 produced by team Pr
 
 
 
-# UI for Admin Console
+#UI Docs
 ## Components used:
 * Header (UI kit)
 * Footer (UI kit; not included in feature because of wrongful positioning)
