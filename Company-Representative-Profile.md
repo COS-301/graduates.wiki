@@ -301,7 +301,8 @@ Ada team and the project owners in order to identify and fix errors to improve t
 > Note: All acceptance criteria listed should be enforced at the end of the second sprint.
 > 1. All information that the company representative gives our feature must be in the database and displayed on the user interface without hiccups.
 > > * E.g. contact info
-> 2. The company representative to be able to edit information
-> > * delete his/her profile.
-> > * update his/her information (profile picture).
-> 3. The company representative can explore graduates.
+> 2. The company representative to be able to:
+> > * update his/her information such as contact number.
+> > * change his/her profile picture.
+> 3. The company representative must be able to delete his/her profile.
+> 4. The company representative must be able to explore graduates/prospective students.
