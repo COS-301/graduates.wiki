@@ -320,4 +320,9 @@ Description:	     The implementation of the client-blog-create.component, client
                      feature.module tests was completed. All the tests were passed.
 ```
 
-
+Features Left Out
+---
+Uploading and managing media for each blog
+Deleting/Managing comments
+Usernames for comments and blogs
+Integration with authentication to check if user is admin
