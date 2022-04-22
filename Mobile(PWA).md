@@ -1,5 +1,5 @@
 # Documentation
-**NOTE: Assignment2 JavaScript Wiki Documentation is the following:**
+**NOTE: Assignment2 JavaScript Wiki Documentation can be found here:**
 * [Final_Wiki (3).pdf](https://github.com/COS-301/graduates/files/8542933/Final_Wiki.3.pdf)
 
 ## 1. Introduction
