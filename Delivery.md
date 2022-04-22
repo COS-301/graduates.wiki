@@ -165,6 +165,7 @@ Sprint 2:
 *	Setup Docker Hub account.
 *	Research web hooks for github and docker hub.
 *	Create github workflow for deployment. [[:page_facing_up: | https://github.com/COS-301/graduates/blob/release/1.0.x/.github/workflows/deploy.yml]]
+*	Test Docker containers on server
 *	Test workflow and webhook endpoint
 *	Write script to get latest code from the repository on the server. Also created script to pull images and restart containers.
 
