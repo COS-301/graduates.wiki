@@ -28,3 +28,8 @@ Manuals:
 
 FAQ:
 * [FAQ](https://github.com/COS-301/graduates/wiki/FAQ)
+
+Easter Egg:
+* Do you want to become a part of The Advance[d] Student Programme?
+* This involves an accelerated (paid) internship.
+* If you are interested, please add your GitHub username [HERE](https://github.com/COS-301/graduates/wiki/Advance%5Bd%5D-Students-Programme) and we will come find you.  
