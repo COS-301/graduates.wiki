@@ -158,7 +158,7 @@ The Student explore feature API is used by the Student explore feature to allow 
 ### Entity Name:
 `ApiStudentExplore`
 ### Return Values:
-```
+```GraphQL
 StudentName: String
 StudentBio: String
 StudentEmail: [String!]
