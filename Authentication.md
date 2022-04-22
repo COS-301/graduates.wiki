@@ -184,6 +184,6 @@ After completing the work of the authentication feature there are thoughts on wh
 ![PostLogin](https://user-images.githubusercontent.com/100567494/159992311-681a9f94-52f7-4198-9545-b8bc6549d9a3.jpg)
 
 ## Authentication Feature
-In the Authentication feature we aimed to create a feature that would implement a login through Google OAuth, Registration and Session Identification using JSON Web tokens. All these functionalities have been implemented by the team. 
+In the Authentication feature we aimed to create a feature that would implement a login through Google OAuth, Registration and Session Identification using JSON Web tokens. All these functionalities could not be implemented completely in the time available.
 
 Signed off by DPA Vermeulen
