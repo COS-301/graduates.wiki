@@ -175,44 +175,44 @@ StudentEmpOffer: Boolean
 Available: [String!]
 ```
 ### Return Values Details:
-StudentName: will have the students name as stored in the database.
+`StudentName`: will have the students name as stored in the database.
 
-StudentBio: the students bio
+`StudentBio`: the students bio
 
-StudentEmail: an array of emails.
+`StudentEmail`: an array of emails.
 
-StudentNumber: the numerical value of the students ID e.g. if the student has a student id “u19360498” then this will contain “19360498”
+`StudentNumber`: the numerical value of the students ID e.g. if the student has a student id “u19360498” then this will contain “19360498”
 
-StudentPic: the students profile picture.
+`StudentPic`: the students profile picture.
 
-StudentTags: an array of tags the student has.
+`StudentTags`: an array of tags the student has.
 
-StudentID: the id of the student as in the database.
+`StudentID`: the id of the student as in the database.
 
-StudentRel: a value used for searching of students, the higher the number the mor relevant.
+`StudentRel`: a value used for searching of students, the higher the number the more relevant.
 
-StudentLocation: the location of the student.
+`StudentLocation`: the location of the student.
 
-StudentDegreeType: the array of degree types the student has each corresponding to the relative student degree in “StudentDegreeName”.
+`StudentDegreeType`: the array of degree types the student has each corresponding to the relative student degree in `StudentDegreeName`.
 
-StudentDegreeName: the array of degree names the student has each corresponding to the relative student degree in “StudentDegreeType”.
+`StudentDegreeName`: the array of degree names the student has each corresponding to the relative student degree in `StudentDegreeType`.
 
 ## API Queries/Endpoints
-The API has the following available queries: “InitStudent”, “SearchStudentByTag”, “SearchStudents”, “FilterStudents”, “AllAvailable”. All of these return an array of the ApiStudentExplore entity.
+The API has the following available queries: `InitStudent`, `SearchStudentByTag`, `SearchStudents`, `FilterStudents`, `AllAvailable`. All of these return an array of the `ApiStudentExplore` entity.
 ### Details:
-AllAvailable: whitch has parameter “availableQuery”, which can be on of the following: “Location”, “Degree Type”, “Degree Name”, “Emp Status”. The “Available” value will be the only non-null returned.
+`AllAvailable`: whitch has parameter “availableQuery”, which can be on of the following: “Location”, “Degree Type”, “Degree Name”, “Emp Status”. The “Available” value will be the only non-null returned.
 * “Location”: a list of unique locations in the database
 * “Degree Type”: a list of unique Degree Types in the database
 * “Degree Name”: a list of unique Degree Names in the database
 * “Emp Status”: a list of Employment Statuses
 
-InitStudent: has no parameters and will return an array of all students.
+`InitStudent`: has no parameters and will return an array of all students.
 
-SearchStudentByTag: has a “searchTag” input parameter and will return all students with a specific tag.
+`SearchStudentByTag`: has a “searchTag” input parameter and will return all students with a specific tag.
 
-SearchStudents: has a “searchQuery” input parameter and will return all students with names that contain matches to the searchQuery.
+`SearchStudents`: has a “searchQuery” input parameter and will return all students with names that contain matches to the searchQuery.
 
-FilterStudents: has a “filterType” input parameter which can be “Location”, “Degree Type”, “Degree Name”, “Employment/Offers” which specify the filtering type. It also has a “filterQuery” input parameter which is used for searching.
+`FilterStudents`: has a “filterType” input parameter which can be “Location”, “Degree Type”, “Degree Name”, “Employment/Offers” which specify the filtering type. It also has a “filterQuery” input parameter which is used for searching.
 * filterType: “Location”: will return a list of students with locations matching the filterQuery.
 * filterType: “Degree Type”: will return a list of students that have a degree type matching the filterQuery.
 * filterType: “Degree Name”: will return a list of students that have a degree matching the filterQuery.
