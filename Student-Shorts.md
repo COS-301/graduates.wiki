@@ -190,7 +190,10 @@ Throughout the sprint we were involved three main teams that associated with our
 >   * setup search bar
 >   * setup the card component on the Explore page
 >   * Coded the initial search functionality(later improved by Matthew)
+
 >**Devop**
 >   * helped integrate some shared UI components
 >   * resolved issues regarding the integration of the API
-> [Dylan Whiteford - u19214597 - 19214597.pdf](https://github.com/COS-301/graduates/files/8538690/19214597.pdf)
+
+>**Screenshots of work**
+>   [Dylan Whiteford - u19214597 - 19214597.pdf](https://github.com/COS-301/graduates/files/8538690/19214597.pdf)
