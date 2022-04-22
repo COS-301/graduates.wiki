@@ -175,12 +175,22 @@ Throughout the sprint we were involved three main teams that associated with our
 >**Screenshots of work**
 >   * [u20734621 - Contributions.pdf](https://github.com/COS-301/graduates/files/8535509/u20734621.-.Contributions.pdf)
 
-### Mr Dylan Whiteford u19214597 - Designer, DevOp
+### Mr Dylan Whiteford u19214597 - Designer, DevOp, UI Engineer
 > * Kept Up to date with information going through the DevOps discussion board
 > * Assisted With First Few Pull Requests (may have broken the pipeline)
 > * Made Designs based off BA’s project spec, using the UI agreed upon by the designers (collaboration with Matthew Gotte)
 > * Extra:
 >   * Setup GitHub project board, updated team sheet on the wiki
 >   * Future plans: code the angular UI/Front-End based off the final designs (designs need approval)
->
-> [Dylan Whiteford - u19214597 - Contribution.pdf](https://github.com/COS-301/graduates/files/8535430/Dylan.Whiteford.-.u19214597.-.Contribution.pdf)
+
+>**Sprint 2**
+>**Took role as UI-Engineer with Mr Matthew Gotte**
+>   * setup shorts explore page
+>   * setup navigation bar
+>   * setup search bar
+>   * setup the card component on the Explore page
+>   * Coded the initial search functionality(later improved by Matthew)
+>**Devop**
+>   * helped integrate some shared UI components
+>   * resolved issues regarding the integration of the API
+> [Dylan Whiteford - u19214597 - 19214597.pdf](https://github.com/COS-301/graduates/files/8538690/19214597.pdf)
