@@ -242,3 +242,5 @@ When a query from the service layer is handled it uses what is written in the re
 ### Automatic addition
 Currently the API makes a call to the service layer where the query's are handled by the service layer. If the data that is being retrieved from the UP API is going to be stored automatically then commands will have to be added and handled to perform these tasks. This will be done in the service layer. 
 If the degree and academic record are to be retrieved and stored automatically then it should directly call the storage API for the addition of the files to the database.
+### API Endpoint Calls
+The API endpoint calls that the UI makes need to be checked for errors and be updated to retrieve the correct values.
