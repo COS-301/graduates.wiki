@@ -322,24 +322,24 @@ Description:	     The implementation of the client-blog-create.component, client
 
 For 2023 Team
 ---
-## Sub-Features we left out
+### Sub-Features we left out
 Uploading and managing media for each blog <br>
 Deleting/Managing comments <br>
 Usernames for comments and blogs <br>
 Integration with authentication to check if user is admin <br>
 
-### Media
+#### Media
 
 For the media you will need to check with storing media for each blog using the database. Also load the content as html code. This will allow you to add images within the content.
 
-### Deleting/Managing comments
+#### Deleting/Managing comments
 
 A user must be able to edit their own comments. And if user is an admin they should be able to edit/delete all comments. Using/Adding the needed API/Service calls will let you do this. Some functions already exist but will need to be implemented properly.
 
-### Usernames for comments/blogs
+#### Usernames for comments/blogs
 
 Our getUserById did not work since the authentication team changed it from User to AuthenticatedUser
 
-### Integration with Authentication
+#### Integration with Authentication
 
 This will need to be done in the client folders. Check if the current logged in user has the correct permissions to edit blogs. If they do you show the content that the "Admin" button is showing. We added an Admin button since the authentication was not done yet.
