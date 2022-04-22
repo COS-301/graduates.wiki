@@ -88,14 +88,6 @@ Link to the Database Page of the Repository Wiki:
 https://github.com/COS-301/graduates/wiki/Database
 
 
-### Testing:
-
-Documentation specifying protocols for software testing compiled by team Tester: Joshua Young (u20442018).
-
-Link to view Testing Documentation:
-https://drive.google.com/file/d/1wt8iuYThBqXj1iHK41x45tqQAAAasheo/view
-
-
 ### Contracts:
 
 Contracts discussed, compiled and finalised by team API Engineer: Mr Thebe Kgaphola (u18371435), Service Engineer: Mr Neo Seefane (u19114738), Data Engineer: Miss Kaylee Posthumus (u19062359) and Project Manager: Miss Sarah King (u20481218)
@@ -127,7 +119,7 @@ https://drive.google.com/file/d/1ZLxmepmA6-nlmA7U_1toJ0DGt_bJQe1Y/view?usp=shari
 https://drive.google.com/file/d/1q3Oy3-3-5Y4bIzG5As-trHob1AuIu5Ha/view?usp=sharing
 
 
-Testing:
+### Testing:
 
 Documentation specifying protocols for software testing compiled by team Tester:Mr Joshua Young (u20442018).
 
@@ -139,7 +131,7 @@ Usability tests conducted by team Tester: Mr Joshua Young (u20442018)
 https://drive.google.com/file/d/1lIangY0c8nGs08LgI4zetjLilzLt5FXt/view?usp=sharing
 
 
-Sprint 1 Presentation:
+### Sprint 1 Presentation:
 
 The Sprint 1 demo presentation was compiled and presented by team Project Manager: Miss Sarah King (u20481218).
 
