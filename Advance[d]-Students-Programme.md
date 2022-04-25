@@ -17,3 +17,5 @@ druha4087 (https://github.com/druha4087)
 BenjaminOsmers
 
 [KearonF](https://github.com/KearonF)
+
+Farai Chivunga (https://github.com/faraiqc/graduates)
