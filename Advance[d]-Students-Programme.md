@@ -22,4 +22,4 @@ BenjaminOsmers
 
 Farai Chivunga (https://github.com/faraiqc/graduates)
 
-Nasiphi Mjobo (NasiphiM) (https://github.com/NasiphiM/graduates)
+Nasiphi Mjobo (NasiphiM) (https://github.com/NasiphiM)
