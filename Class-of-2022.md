@@ -363,19 +363,19 @@ Welcome to the Class of 2022 Wiki!
 
     * Project Manager - Dhashin Reddy
 
-    * Business Analyst – 
+    * Business Analyst – Maryam
 
-    * API Engineer – 
+    * API Engineer – Unaizah
 
-    * Data Engineer – 
+    * Data Engineer – Markus
 
-    * Designer – 
+    * Designer – Matthew Marsden
 
-    * Developer Operations – 
+    * Developer Operations – Keelan Cross
 
-    * Service Engineer – 
+    * Service Engineer – Emmanuel
 
-    * Tester – 
+    * Tester – Jade
 
-    * UI Engineer –
+    * UI Engineer – Matthew Marsden
 
