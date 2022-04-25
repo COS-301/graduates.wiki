@@ -23,3 +23,5 @@ BenjaminOsmers
 Farai Chivunga (https://github.com/faraiqc/graduates)
 
 Nasiphi Mjobo (NasiphiM) (https://github.com/NasiphiM)
+
+[ DamianJordaan](https://github.com/DamianJordaan)
