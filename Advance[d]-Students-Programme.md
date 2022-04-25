@@ -8,6 +8,8 @@ SeePeeYou
 
 Vhulenda88 ([Vhulenda88](https://github.com/Vhulenda88))
 
+https://github.com/Kuda214/graduates/
+
 MadunaThabo(https://github.com/MadunaThabo)
 
 [evilcomrade](https://github.com/evilcomrade)
