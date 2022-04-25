@@ -9,3 +9,5 @@ SeePeeYou
 Vhulenda88 ([Vhulenda88](https://github.com/Vhulenda88))
 
 MadunaThabo(https://github.com/MadunaThabo)
+
+[evilcomrade](https://github.com/evilcomrade)
