@@ -27,3 +27,5 @@ Nasiphi Mjobo (NasiphiM) (https://github.com/NasiphiM)
 [ DamianJordaan](https://github.com/DamianJordaan)
 
 [Brett du Plessis](https://github.com/brettdup)
+
+[ricecakesreece](https://github.com/ricecakesreece)
