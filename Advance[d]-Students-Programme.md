@@ -31,3 +31,5 @@ Nasiphi Mjobo (NasiphiM) (https://github.com/NasiphiM)
 [ricecakesreece](https://github.com/ricecakesreece)
 
 brandon-c-k
+
+[dylan2894](https://github.com/dylan2894)
