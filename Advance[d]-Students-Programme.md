@@ -39,3 +39,4 @@ Nasiphi Mjobo (NasiphiM) (https://github.com/NasiphiM)
 brandon-c-k
 
 [dylan2894](https://github.com/dylan2894)
+[fffrikkie](https://github.com/fffrikkie)
